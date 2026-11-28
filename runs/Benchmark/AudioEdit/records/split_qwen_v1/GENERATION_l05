@@ -1,0 +1,6 @@
+{
+  "arm": "l05",
+  "rows": 120,
+  "cuda": "3,4",
+  "deployment": "commit=c5a7ace\ndeployed_at=2026-11-28T14:51:58+00:00\nmanifest=31031d888e69c8c9375532a07ea132f87c5253fc79cdfd53edaf00608e7f88f9\nfiles=151"
+}

@@ -1,0 +1,855 @@
+{
+  "rows": {
+    "add": {
+      "id": "edit_01_add",
+      "l0_matches_a0_pcm": true,
+      "arms": {
+        "l0": {
+          "id": "edit_01_add",
+          "seed": 37022,
+          "frames": 483328,
+          "wav_sha256": "ab3c4eae5dfd3337bbe833a14b67acea6008a1398c6a2970679ae11e442b67a8",
+          "weight": 0.0,
+          "hidden_layer": -2,
+          "mel_source_sha": "e59369f5c968c400fad2d62ace139542ebb2ab9d020261cbb21cf00ba6ba463c",
+          "mel_projection_sha": "829c5389c3b416155ca8f4da2262a755aa1b0913ec883d2e52966a880eb8c1ef",
+          "mel_mask_sha": "d0831cc3cb295b8f26be3f8c1dd8b2a0e704352a22534e4ccd49bd1d7509fedb",
+          "text_projection_sha": "0558f723a81b6f70138accbaa0d2f04981afcf88534a76bb84650102d076b133",
+          "projected_text": {
+            "shape": [
+              51,
+              768
+            ],
+            "dtype": "torch.float32",
+            "rms": 0.6959612965583801,
+            "mean": 0.021436402574181557,
+            "std": 0.6956310868263245,
+            "token_rms_min": 0.4440496861934662,
+            "token_rms_max": 1.1659132242202759
+          },
+          "conditioning_shape": [
+            1,
+            2048,
+            768
+          ],
+          "valid_fused_tokens": 51,
+          "position_strategy": "independent Thinker positions",
+          "thinker": [
+            {
+              "valid_tokens": 51,
+              "audio_tokens": 0,
+              "feature_frames": 0,
+              "feature_shape": null,
+              "instruction_present": true,
+              "thinker_hidden": {
+                "shape": [
+                  51,
+                  2048
+                ],
+                "dtype": "torch.float32",
+                "rms": 12.768988609313965,
+                "mean": -0.031505998224020004,
+                "std": 12.768951416015625,
+                "token_rms_min": 4.467713832855225,
+                "token_rms_max": 74.39169311523438
+              }
+            }
+          ]
+        },
+        "l025": {
+          "id": "edit_01_add",
+          "seed": 37022,
+          "frames": 483328,
+          "wav_sha256": "5588c334f7e53e36ba83e2cc859902949774e7322bcc2f176944f296126bc5a6",
+          "weight": 0.25,
+          "hidden_layer": -2,
+          "mel_source_sha": "e59369f5c968c400fad2d62ace139542ebb2ab9d020261cbb21cf00ba6ba463c",
+          "mel_projection_sha": "829c5389c3b416155ca8f4da2262a755aa1b0913ec883d2e52966a880eb8c1ef",
+          "mel_mask_sha": "d0831cc3cb295b8f26be3f8c1dd8b2a0e704352a22534e4ccd49bd1d7509fedb",
+          "text_projection_sha": "0558f723a81b6f70138accbaa0d2f04981afcf88534a76bb84650102d076b133",
+          "projected_text": {
+            "shape": [
+              51,
+              768
+            ],
+            "dtype": "torch.float32",
+            "rms": 0.6959612965583801,
+            "mean": 0.021436402574181557,
+            "std": 0.6956310868263245,
+            "token_rms_min": 0.4440496861934662,
+            "token_rms_max": 1.1659132242202759
+          },
+          "conditioning_shape": [
+            1,
+            2048,
+            768
+          ],
+          "valid_fused_tokens": 301,
+          "position_strategy": "independent Thinker positions",
+          "qwen_audio_sha": "081a45b02a3a63c0ab74a3dc9323d3c3cac99592518bc7ed8da48bc9007975f4",
+          "audio_projection_sha": "3931e64420c5eec146b742054f895919c7cb4861c7fb27cce31e9c0b2bb061cd",
+          "fused_context_sha": "0f6134a1a429c611cc5987fa915e939f30a3ccfaec44422cf3d6bdaf3229f2b6",
+          "projected_audio": {
+            "shape": [
+              250,
+              768
+            ],
+            "dtype": "torch.float32",
+            "rms": 0.8867613077163696,
+            "mean": 0.019893402233719826,
+            "std": 0.8865380883216858,
+            "token_rms_min": 0.5880516171455383,
+            "token_rms_max": 1.412421464920044
+          },
+          "scaled_audio": {
+            "shape": [
+              250,
+              768
+            ],
+            "dtype": "torch.float32",
+            "rms": 0.2216903269290924,
+            "mean": 0.0049733505584299564,
+            "std": 0.22163452208042145,
+            "token_rms_min": 0.14701290428638458,
+            "token_rms_max": 0.353105366230011
+          },
+          "pooled_projected_cosine": 0.1540679782629013,
+          "thinker": [
+            {
+              "valid_tokens": 51,
+              "audio_tokens": 0,
+              "feature_frames": 0,
+              "feature_shape": null,
+              "instruction_present": true,
+              "thinker_hidden": {
+                "shape": [
+                  51,
+                  2048
+                ],
+                "dtype": "torch.float32",
+                "rms": 12.768988609313965,
+                "mean": -0.031505998224020004,
+                "std": 12.768951416015625,
+                "token_rms_min": 4.467713832855225,
+                "token_rms_max": 74.39169311523438
+              }
+            },
+            {
+              "valid_tokens": 316,
+              "audio_tokens": 250,
+              "feature_frames": 1000,
+              "feature_shape": [
+                1,
+                128,
+                30000
+              ],
+              "instruction_present": false,
+              "thinker_hidden": {
+                "shape": [
+                  250,
+                  2048
+                ],
+                "dtype": "torch.float32",
+                "rms": 4.565180778503418,
+                "mean": 0.02602470852434635,
+                "std": 4.565106391906738,
+                "token_rms_min": 3.1433346271514893,
+                "token_rms_max": 14.230629920959473
+              }
+            }
+          ]
+        },
+        "l05": {
+          "id": "edit_01_add",
+          "seed": 37022,
+          "frames": 483328,
+          "wav_sha256": "9756cb7ef08b3ac72607c331a1110d6c1eb1fe6d4d4aa5341a09a975b7d6fe62",
+          "weight": 0.5,
+          "hidden_layer": -2,
+          "mel_source_sha": "e59369f5c968c400fad2d62ace139542ebb2ab9d020261cbb21cf00ba6ba463c",
+          "mel_projection_sha": "829c5389c3b416155ca8f4da2262a755aa1b0913ec883d2e52966a880eb8c1ef",
+          "mel_mask_sha": "d0831cc3cb295b8f26be3f8c1dd8b2a0e704352a22534e4ccd49bd1d7509fedb",
+          "text_projection_sha": "0558f723a81b6f70138accbaa0d2f04981afcf88534a76bb84650102d076b133",
+          "projected_text": {
+            "shape": [
+              51,
+              768
+            ],
+            "dtype": "torch.float32",
+            "rms": 0.6959612965583801,
+            "mean": 0.021436402574181557,
+            "std": 0.6956310868263245,
+            "token_rms_min": 0.4440496861934662,
+            "token_rms_max": 1.1659132242202759
+          },
+          "conditioning_shape": [
+            1,
+            2048,
+            768
+          ],
+          "valid_fused_tokens": 301,
+          "position_strategy": "independent Thinker positions",
+          "qwen_audio_sha": "081a45b02a3a63c0ab74a3dc9323d3c3cac99592518bc7ed8da48bc9007975f4",
+          "audio_projection_sha": "3931e64420c5eec146b742054f895919c7cb4861c7fb27cce31e9c0b2bb061cd",
+          "fused_context_sha": "e6626ffb09b916bb098ae1b0ed8d8433d9a405b0167cc01ed035e6074d2f18b7",
+          "projected_audio": {
+            "shape": [
+              250,
+              768
+            ],
+            "dtype": "torch.float32",
+            "rms": 0.8867613077163696,
+            "mean": 0.019893402233719826,
+            "std": 0.8865380883216858,
+            "token_rms_min": 0.5880516171455383,
+            "token_rms_max": 1.412421464920044
+          },
+          "scaled_audio": {
+            "shape": [
+              250,
+              768
+            ],
+            "dtype": "torch.float32",
+            "rms": 0.4433806538581848,
+            "mean": 0.009946701116859913,
+            "std": 0.4432690441608429,
+            "token_rms_min": 0.29402580857276917,
+            "token_rms_max": 0.706210732460022
+          },
+          "pooled_projected_cosine": 0.1540679782629013,
+          "thinker": [
+            {
+              "valid_tokens": 51,
+              "audio_tokens": 0,
+              "feature_frames": 0,
+              "feature_shape": null,
+              "instruction_present": true,
+              "thinker_hidden": {
+                "shape": [
+                  51,
+                  2048
+                ],
+                "dtype": "torch.float32",
+                "rms": 12.768988609313965,
+                "mean": -0.031505998224020004,
+                "std": 12.768951416015625,
+                "token_rms_min": 4.467713832855225,
+                "token_rms_max": 74.39169311523438
+              }
+            },
+            {
+              "valid_tokens": 316,
+              "audio_tokens": 250,
+              "feature_frames": 1000,
+              "feature_shape": [
+                1,
+                128,
+                30000
+              ],
+              "instruction_present": false,
+              "thinker_hidden": {
+                "shape": [
+                  250,
+                  2048
+                ],
+                "dtype": "torch.float32",
+                "rms": 4.565180778503418,
+                "mean": 0.02602470852434635,
+                "std": 4.565106391906738,
+                "token_rms_min": 3.1433346271514893,
+                "token_rms_max": 14.230629920959473
+              }
+            }
+          ]
+        },
+        "l1": {
+          "id": "edit_01_add",
+          "seed": 37022,
+          "frames": 483328,
+          "wav_sha256": "955a5115d8172b2d9706a28d868077cf90c2c3e5e35ce33c16d68b9cf9736ac6",
+          "weight": 1.0,
+          "hidden_layer": -2,
+          "mel_source_sha": "e59369f5c968c400fad2d62ace139542ebb2ab9d020261cbb21cf00ba6ba463c",
+          "mel_projection_sha": "829c5389c3b416155ca8f4da2262a755aa1b0913ec883d2e52966a880eb8c1ef",
+          "mel_mask_sha": "d0831cc3cb295b8f26be3f8c1dd8b2a0e704352a22534e4ccd49bd1d7509fedb",
+          "text_projection_sha": "0558f723a81b6f70138accbaa0d2f04981afcf88534a76bb84650102d076b133",
+          "projected_text": {
+            "shape": [
+              51,
+              768
+            ],
+            "dtype": "torch.float32",
+            "rms": 0.6959612965583801,
+            "mean": 0.021436402574181557,
+            "std": 0.6956310868263245,
+            "token_rms_min": 0.4440496861934662,
+            "token_rms_max": 1.1659132242202759
+          },
+          "conditioning_shape": [
+            1,
+            2048,
+            768
+          ],
+          "valid_fused_tokens": 301,
+          "position_strategy": "independent Thinker positions",
+          "qwen_audio_sha": "081a45b02a3a63c0ab74a3dc9323d3c3cac99592518bc7ed8da48bc9007975f4",
+          "audio_projection_sha": "3931e64420c5eec146b742054f895919c7cb4861c7fb27cce31e9c0b2bb061cd",
+          "fused_context_sha": "4e9facb4aaa0fd73d162c9d87e015e125a84a94dd2127b90e08b5ecbd9c8ce37",
+          "projected_audio": {
+            "shape": [
+              250,
+              768
+            ],
+            "dtype": "torch.float32",
+            "rms": 0.8867613077163696,
+            "mean": 0.019893402233719826,
+            "std": 0.8865380883216858,
+            "token_rms_min": 0.5880516171455383,
+            "token_rms_max": 1.412421464920044
+          },
+          "scaled_audio": {
+            "shape": [
+              250,
+              768
+            ],
+            "dtype": "torch.float32",
+            "rms": 0.8867613077163696,
+            "mean": 0.019893402233719826,
+            "std": 0.8865380883216858,
+            "token_rms_min": 0.5880516171455383,
+            "token_rms_max": 1.412421464920044
+          },
+          "pooled_projected_cosine": 0.1540679782629013,
+          "thinker": [
+            {
+              "valid_tokens": 51,
+              "audio_tokens": 0,
+              "feature_frames": 0,
+              "feature_shape": null,
+              "instruction_present": true,
+              "thinker_hidden": {
+                "shape": [
+                  51,
+                  2048
+                ],
+                "dtype": "torch.float32",
+                "rms": 12.768988609313965,
+                "mean": -0.031505998224020004,
+                "std": 12.768951416015625,
+                "token_rms_min": 4.467713832855225,
+                "token_rms_max": 74.39169311523438
+              }
+            },
+            {
+              "valid_tokens": 316,
+              "audio_tokens": 250,
+              "feature_frames": 1000,
+              "feature_shape": [
+                1,
+                128,
+                30000
+              ],
+              "instruction_present": false,
+              "thinker_hidden": {
+                "shape": [
+                  250,
+                  2048
+                ],
+                "dtype": "torch.float32",
+                "rms": 4.565180778503418,
+                "mean": 0.02602470852434635,
+                "std": 4.565106391906738,
+                "token_rms_min": 3.1433346271514893,
+                "token_rms_max": 14.230629920959473
+              }
+            }
+          ]
+        }
+      }
+    },
+    "remove": {
+      "id": "edit_01_remove",
+      "l0_matches_a0_pcm": true,
+      "arms": {
+        "l0": {
+          "id": "edit_01_remove",
+          "seed": 37022,
+          "frames": 483328,
+          "wav_sha256": "8f53583e336fb03980ff5e0e56c69b7972b87f4f2dc879978e2dfefe82989688",
+          "weight": 0.0,
+          "hidden_layer": -2,
+          "mel_source_sha": "e81d118c68061530c15bbdb6dcd228108ddedd61cabb9f149602e9b5f92fab14",
+          "mel_projection_sha": "d75646edfc22315377dbe5df2f037d974266efec4ff67e3a0139415ca031352b",
+          "mel_mask_sha": "d0831cc3cb295b8f26be3f8c1dd8b2a0e704352a22534e4ccd49bd1d7509fedb",
+          "text_projection_sha": "4afb10646ce2493f5fca45bce8e1810027251084d80e9e3e859ee37a5ed3bbcb",
+          "projected_text": {
+            "shape": [
+              51,
+              768
+            ],
+            "dtype": "torch.float32",
+            "rms": 0.6890206933021545,
+            "mean": 0.02110574208199978,
+            "std": 0.688697338104248,
+            "token_rms_min": 0.4356665313243866,
+            "token_rms_max": 1.171888828277588
+          },
+          "conditioning_shape": [
+            1,
+            2048,
+            768
+          ],
+          "valid_fused_tokens": 51,
+          "position_strategy": "independent Thinker positions",
+          "thinker": [
+            {
+              "valid_tokens": 51,
+              "audio_tokens": 0,
+              "feature_frames": 0,
+              "feature_shape": null,
+              "instruction_present": true,
+              "thinker_hidden": {
+                "shape": [
+                  51,
+                  2048
+                ],
+                "dtype": "torch.float32",
+                "rms": 12.747076034545898,
+                "mean": -0.04030663147568703,
+                "std": 12.747014045715332,
+                "token_rms_min": 4.467713832855225,
+                "token_rms_max": 74.39169311523438
+              }
+            }
+          ]
+        },
+        "l05": {
+          "id": "edit_01_remove",
+          "seed": 37022,
+          "frames": 483328,
+          "wav_sha256": "645cc5ebb772157640ce0e5f55d9a8647c7ce6c5ef0d432c5d974db46f27a350",
+          "weight": 0.5,
+          "hidden_layer": -2,
+          "mel_source_sha": "e81d118c68061530c15bbdb6dcd228108ddedd61cabb9f149602e9b5f92fab14",
+          "mel_projection_sha": "d75646edfc22315377dbe5df2f037d974266efec4ff67e3a0139415ca031352b",
+          "mel_mask_sha": "d0831cc3cb295b8f26be3f8c1dd8b2a0e704352a22534e4ccd49bd1d7509fedb",
+          "text_projection_sha": "4afb10646ce2493f5fca45bce8e1810027251084d80e9e3e859ee37a5ed3bbcb",
+          "projected_text": {
+            "shape": [
+              51,
+              768
+            ],
+            "dtype": "torch.float32",
+            "rms": 0.6890206933021545,
+            "mean": 0.02110574208199978,
+            "std": 0.688697338104248,
+            "token_rms_min": 0.4356665313243866,
+            "token_rms_max": 1.171888828277588
+          },
+          "conditioning_shape": [
+            1,
+            2048,
+            768
+          ],
+          "valid_fused_tokens": 301,
+          "position_strategy": "independent Thinker positions",
+          "qwen_audio_sha": "91f3ef34bf06213fc94eb727c1809fc345122d8fab24a8ad906bb2680a431ae7",
+          "audio_projection_sha": "2a4a54443915c3410db78c31fa0430489fd54418b896597b49749cd07a039fe1",
+          "fused_context_sha": "92fea1c0eb7ce634d1e4468c1d7239eee649b351aa2d43789b28051ad608a8b4",
+          "projected_audio": {
+            "shape": [
+              250,
+              768
+            ],
+            "dtype": "torch.float32",
+            "rms": 0.8867335319519043,
+            "mean": 0.014288053847849369,
+            "std": 0.886618435382843,
+            "token_rms_min": 0.5878815650939941,
+            "token_rms_max": 1.2748830318450928
+          },
+          "scaled_audio": {
+            "shape": [
+              250,
+              768
+            ],
+            "dtype": "torch.float32",
+            "rms": 0.44336676597595215,
+            "mean": 0.0071440269239246845,
+            "std": 0.4433092176914215,
+            "token_rms_min": 0.29394078254699707,
+            "token_rms_max": 0.6374415159225464
+          },
+          "pooled_projected_cosine": 0.19083358347415924,
+          "thinker": [
+            {
+              "valid_tokens": 51,
+              "audio_tokens": 0,
+              "feature_frames": 0,
+              "feature_shape": null,
+              "instruction_present": true,
+              "thinker_hidden": {
+                "shape": [
+                  51,
+                  2048
+                ],
+                "dtype": "torch.float32",
+                "rms": 12.747076034545898,
+                "mean": -0.04030663147568703,
+                "std": 12.747014045715332,
+                "token_rms_min": 4.467713832855225,
+                "token_rms_max": 74.39169311523438
+              }
+            },
+            {
+              "valid_tokens": 316,
+              "audio_tokens": 250,
+              "feature_frames": 1000,
+              "feature_shape": [
+                1,
+                128,
+                30000
+              ],
+              "instruction_present": false,
+              "thinker_hidden": {
+                "shape": [
+                  250,
+                  2048
+                ],
+                "dtype": "torch.float32",
+                "rms": 4.752287864685059,
+                "mean": 0.012684746645390987,
+                "std": 4.752270698547363,
+                "token_rms_min": 3.196248769760132,
+                "token_rms_max": 14.219305038452148
+              }
+            }
+          ]
+        }
+      }
+    },
+    "swap_instruction": {
+      "id": "edit_01_swap_instruction",
+      "l0_matches_a0_pcm": true,
+      "arms": {
+        "l0": {
+          "id": "edit_01_swap_instruction",
+          "seed": 37022,
+          "frames": 483328,
+          "wav_sha256": "2e19e9599f810e323d0bc844f03b79716b31fd16aaa42f82a1497390f0314252",
+          "weight": 0.0,
+          "hidden_layer": -2,
+          "mel_source_sha": "e59369f5c968c400fad2d62ace139542ebb2ab9d020261cbb21cf00ba6ba463c",
+          "mel_projection_sha": "829c5389c3b416155ca8f4da2262a755aa1b0913ec883d2e52966a880eb8c1ef",
+          "mel_mask_sha": "d0831cc3cb295b8f26be3f8c1dd8b2a0e704352a22534e4ccd49bd1d7509fedb",
+          "text_projection_sha": "420fd7f88efe46a0f711ee3cafb520baec349245fd995611cafeb3e4c5ca0d83",
+          "projected_text": {
+            "shape": [
+              52,
+              768
+            ],
+            "dtype": "torch.float32",
+            "rms": 0.7118015885353088,
+            "mean": 0.018218759447336197,
+            "std": 0.7115684151649475,
+            "token_rms_min": 0.443920761346817,
+            "token_rms_max": 1.294266700744629
+          },
+          "conditioning_shape": [
+            1,
+            2048,
+            768
+          ],
+          "valid_fused_tokens": 52,
+          "position_strategy": "independent Thinker positions",
+          "thinker": [
+            {
+              "valid_tokens": 52,
+              "audio_tokens": 0,
+              "feature_frames": 0,
+              "feature_shape": null,
+              "instruction_present": true,
+              "thinker_hidden": {
+                "shape": [
+                  52,
+                  2048
+                ],
+                "dtype": "torch.float32",
+                "rms": 12.697707176208496,
+                "mean": -0.032528676092624664,
+                "std": 12.69766616821289,
+                "token_rms_min": 4.467713832855225,
+                "token_rms_max": 74.39169311523438
+              }
+            }
+          ]
+        },
+        "l05": {
+          "id": "edit_01_swap_instruction",
+          "seed": 37022,
+          "frames": 483328,
+          "wav_sha256": "e3fa96b61695568dcbfa1ffa4ff9e37546d1aab703fa3f001a50ec820a67346d",
+          "weight": 0.5,
+          "hidden_layer": -2,
+          "mel_source_sha": "e59369f5c968c400fad2d62ace139542ebb2ab9d020261cbb21cf00ba6ba463c",
+          "mel_projection_sha": "829c5389c3b416155ca8f4da2262a755aa1b0913ec883d2e52966a880eb8c1ef",
+          "mel_mask_sha": "d0831cc3cb295b8f26be3f8c1dd8b2a0e704352a22534e4ccd49bd1d7509fedb",
+          "text_projection_sha": "420fd7f88efe46a0f711ee3cafb520baec349245fd995611cafeb3e4c5ca0d83",
+          "projected_text": {
+            "shape": [
+              52,
+              768
+            ],
+            "dtype": "torch.float32",
+            "rms": 0.7118015885353088,
+            "mean": 0.018218759447336197,
+            "std": 0.7115684151649475,
+            "token_rms_min": 0.443920761346817,
+            "token_rms_max": 1.294266700744629
+          },
+          "conditioning_shape": [
+            1,
+            2048,
+            768
+          ],
+          "valid_fused_tokens": 302,
+          "position_strategy": "independent Thinker positions",
+          "qwen_audio_sha": "081a45b02a3a63c0ab74a3dc9323d3c3cac99592518bc7ed8da48bc9007975f4",
+          "audio_projection_sha": "3931e64420c5eec146b742054f895919c7cb4861c7fb27cce31e9c0b2bb061cd",
+          "fused_context_sha": "7623667367bd95b859331e124cdf382e1dc566cb7362572fc6b3a87abc41f70e",
+          "projected_audio": {
+            "shape": [
+              250,
+              768
+            ],
+            "dtype": "torch.float32",
+            "rms": 0.8867613077163696,
+            "mean": 0.019893402233719826,
+            "std": 0.8865380883216858,
+            "token_rms_min": 0.5880516171455383,
+            "token_rms_max": 1.412421464920044
+          },
+          "scaled_audio": {
+            "shape": [
+              250,
+              768
+            ],
+            "dtype": "torch.float32",
+            "rms": 0.4433806538581848,
+            "mean": 0.009946701116859913,
+            "std": 0.4432690441608429,
+            "token_rms_min": 0.29402580857276917,
+            "token_rms_max": 0.706210732460022
+          },
+          "pooled_projected_cosine": 0.17422756552696228,
+          "thinker": [
+            {
+              "valid_tokens": 52,
+              "audio_tokens": 0,
+              "feature_frames": 0,
+              "feature_shape": null,
+              "instruction_present": true,
+              "thinker_hidden": {
+                "shape": [
+                  52,
+                  2048
+                ],
+                "dtype": "torch.float32",
+                "rms": 12.697707176208496,
+                "mean": -0.032528676092624664,
+                "std": 12.69766616821289,
+                "token_rms_min": 4.467713832855225,
+                "token_rms_max": 74.39169311523438
+              }
+            },
+            {
+              "valid_tokens": 316,
+              "audio_tokens": 250,
+              "feature_frames": 1000,
+              "feature_shape": [
+                1,
+                128,
+                30000
+              ],
+              "instruction_present": false,
+              "thinker_hidden": {
+                "shape": [
+                  250,
+                  2048
+                ],
+                "dtype": "torch.float32",
+                "rms": 4.565180778503418,
+                "mean": 0.02602470852434635,
+                "std": 4.565106391906738,
+                "token_rms_min": 3.1433346271514893,
+                "token_rms_max": 14.230629920959473
+              }
+            }
+          ]
+        }
+      }
+    },
+    "swap_source": {
+      "id": "edit_01_swap_source",
+      "l0_matches_a0_pcm": true,
+      "arms": {
+        "l0": {
+          "id": "edit_01_swap_source",
+          "seed": 37022,
+          "frames": 483328,
+          "wav_sha256": "c72d984a962db5260a373a8da511f9d11040c1ab88ab115fd4fd949fe9c25d24",
+          "weight": 0.0,
+          "hidden_layer": -2,
+          "mel_source_sha": "3a6808d8c2f44fba0a09243a543394cb2a28be3e571de2bf753ae3c17fd61d50",
+          "mel_projection_sha": "bfc08f11882046a2b9067f43f6f5f7a81b613b7a0bdf67241989ff268a18cb11",
+          "mel_mask_sha": "d0831cc3cb295b8f26be3f8c1dd8b2a0e704352a22534e4ccd49bd1d7509fedb",
+          "text_projection_sha": "0558f723a81b6f70138accbaa0d2f04981afcf88534a76bb84650102d076b133",
+          "projected_text": {
+            "shape": [
+              51,
+              768
+            ],
+            "dtype": "torch.float32",
+            "rms": 0.6959612965583801,
+            "mean": 0.021436402574181557,
+            "std": 0.6956310868263245,
+            "token_rms_min": 0.4440496861934662,
+            "token_rms_max": 1.1659132242202759
+          },
+          "conditioning_shape": [
+            1,
+            2048,
+            768
+          ],
+          "valid_fused_tokens": 51,
+          "position_strategy": "independent Thinker positions",
+          "thinker": [
+            {
+              "valid_tokens": 51,
+              "audio_tokens": 0,
+              "feature_frames": 0,
+              "feature_shape": null,
+              "instruction_present": true,
+              "thinker_hidden": {
+                "shape": [
+                  51,
+                  2048
+                ],
+                "dtype": "torch.float32",
+                "rms": 12.768988609313965,
+                "mean": -0.031505998224020004,
+                "std": 12.768951416015625,
+                "token_rms_min": 4.467713832855225,
+                "token_rms_max": 74.39169311523438
+              }
+            }
+          ]
+        },
+        "l05": {
+          "id": "edit_01_swap_source",
+          "seed": 37022,
+          "frames": 483328,
+          "wav_sha256": "6b00caf0605231483f918e7fd7a1124d366cac50a7ef28a92d958047f57f5814",
+          "weight": 0.5,
+          "hidden_layer": -2,
+          "mel_source_sha": "3a6808d8c2f44fba0a09243a543394cb2a28be3e571de2bf753ae3c17fd61d50",
+          "mel_projection_sha": "bfc08f11882046a2b9067f43f6f5f7a81b613b7a0bdf67241989ff268a18cb11",
+          "mel_mask_sha": "d0831cc3cb295b8f26be3f8c1dd8b2a0e704352a22534e4ccd49bd1d7509fedb",
+          "text_projection_sha": "0558f723a81b6f70138accbaa0d2f04981afcf88534a76bb84650102d076b133",
+          "projected_text": {
+            "shape": [
+              51,
+              768
+            ],
+            "dtype": "torch.float32",
+            "rms": 0.6959612965583801,
+            "mean": 0.021436402574181557,
+            "std": 0.6956310868263245,
+            "token_rms_min": 0.4440496861934662,
+            "token_rms_max": 1.1659132242202759
+          },
+          "conditioning_shape": [
+            1,
+            2048,
+            768
+          ],
+          "valid_fused_tokens": 301,
+          "position_strategy": "independent Thinker positions",
+          "qwen_audio_sha": "c5bff7477e219ccb9d632c51d74ce6a8b637275be44e7f5a658fc69790b53a0b",
+          "audio_projection_sha": "0cee9b74d182d5564d04f8715860027a29f9641c7b8749a4b22b6fc5baf4a603",
+          "fused_context_sha": "4e8eacd7588eb3a52f86efe228ba17ac870144b3ad9c67c915903d70179ca478",
+          "projected_audio": {
+            "shape": [
+              250,
+              768
+            ],
+            "dtype": "torch.float32",
+            "rms": 0.8894379138946533,
+            "mean": 0.009976532310247421,
+            "std": 0.8893819451332092,
+            "token_rms_min": 0.5789437890052795,
+            "token_rms_max": 1.2847387790679932
+          },
+          "scaled_audio": {
+            "shape": [
+              250,
+              768
+            ],
+            "dtype": "torch.float32",
+            "rms": 0.44471895694732666,
+            "mean": 0.004988266155123711,
+            "std": 0.4446909725666046,
+            "token_rms_min": 0.28947189450263977,
+            "token_rms_max": 0.6423693895339966
+          },
+          "pooled_projected_cosine": 0.2698010504245758,
+          "thinker": [
+            {
+              "valid_tokens": 51,
+              "audio_tokens": 0,
+              "feature_frames": 0,
+              "feature_shape": null,
+              "instruction_present": true,
+              "thinker_hidden": {
+                "shape": [
+                  51,
+                  2048
+                ],
+                "dtype": "torch.float32",
+                "rms": 12.768988609313965,
+                "mean": -0.031505998224020004,
+                "std": 12.768951416015625,
+                "token_rms_min": 4.467713832855225,
+                "token_rms_max": 74.39169311523438
+              }
+            },
+            {
+              "valid_tokens": 316,
+              "audio_tokens": 250,
+              "feature_frames": 1000,
+              "feature_shape": [
+                1,
+                128,
+                30000
+              ],
+              "instruction_present": false,
+              "thinker_hidden": {
+                "shape": [
+                  250,
+                  2048
+                ],
+                "dtype": "torch.float32",
+                "rms": 4.9320969581604,
+                "mean": -0.026649465784430504,
+                "std": 4.932024955749512,
+                "token_rms_min": 3.3349273204803467,
+                "token_rms_max": 14.381086349487305
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "reused_l0": true
+}

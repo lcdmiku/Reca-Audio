@@ -1,0 +1,32 @@
+{
+  "config_sha": "7ff9f60a6df943f03d86f6a8979910ef58524c192d1daba159ad17df2ffa1d62",
+  "sample_rate": 44100,
+  "input_frames": 441000,
+  "requested_frames": 485100,
+  "expected_frames": 483328,
+  "steps": 100,
+  "cfg": 7,
+  "dtype": "float16",
+  "manifest_sha": "5e1760d86105bbf31f2934beace88ea045199f9c1445c7c7686c47928882672a",
+  "qwen_snapshot": "/home/linchudeng/.cache/huggingface/hub/models--Qwen--Qwen2.5-Omni-3B/snapshots/f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "checkpoint": {
+    "path": "Audio-Omni/model/model.ckpt",
+    "sha256": "8ddfdd6c965b7b1fc5c5af01e306cdfd78e44f56fd584789b8987233438e65b3",
+    "bytes": 22220882720
+  },
+  "sampler": "RF Euler",
+  "weights": {
+    "l0": 0.0,
+    "l025": 0.25,
+    "l05": 0.5,
+    "l1": 1.0
+  },
+  "audio_downsample": 4,
+  "audio_prompt": "<|im_start|>system\nYou are an expert in audio understanding. Focus on the high-level semantic content of the input audio, including sound sources, events, actions, and their temporal relationships. Use this understanding to guide audio reconstruction.<|im_end|>\n<|im_start|>user\n<|AUDIO|>\nReconstruct the input audio based on its semantic content.<|im_end|>\n<|im_start|>assistant\n",
+  "audio_selection": "audio payload tokens only",
+  "fusion_stage": "after frozen OmniConditioner RMSNorm and projection",
+  "zero_weight": "omit audio tokens and reuse A0 after waveform parity check",
+  "archive": "runs/Benchmark/output/AudioEdit_joint_qwen_v1",
+  "archive_results_sha": "fe6c8b347a2ce5b2b7bd3423cfe28106c2631d5768eb8181a294b41f4362c7c8",
+  "deployment": "commit=c5a7ace\ndeployed_at=2026-11-28T14:51:58+00:00\nmanifest=31031d888e69c8c9375532a07ea132f87c5253fc79cdfd53edaf00608e7f88f9\nfiles=151"
+}
