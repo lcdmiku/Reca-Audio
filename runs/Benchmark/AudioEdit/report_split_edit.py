@@ -21,12 +21,15 @@ METRICS = (
 )
 
 
-def copy_diagnostic(out, rows, result, archive, contrasts):
+def copy_diagnostic(out, rows, result, archive, contrasts, *, active=ACTIVE, aliases=None):
     sources = {row["id"]: (row["span"], waveform_part(read_audio(row["source"])[0], row["span"], "event"))
                for row in rows if row["kind"] in ("add", "remove")}
     controls = dict(archive["source_copy_check"]["rows"])
-    controls["l0"] = controls["a0"]
-    for arm in ACTIVE:
+    if aliases is None:
+        aliases = {"l0": "a0"}
+    for name, original in aliases.items():
+        controls[name] = controls[original]
+    for arm in active:
         controls[arm] = []
         for item in result["detail"][arm]:
             if item["id"] not in sources:

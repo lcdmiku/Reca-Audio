@@ -117,16 +117,18 @@ def thinker_trace(omni, row, capture_hidden):
         hook.remove()
 
 
-def edit_and_trace(api, row, weight, *, capture_hidden=False):
+def split_edit_session(api, row, *, capture_hidden=False):
+    """Reuse the native conditioning and one audio payload across a row's edit variants."""
     conditioner = api.model.conditioner
     omni = conditioner.conditioners["omni_prompt"]
     if getattr(omni, "zip_features", False):
         raise ValueError("This ablation requires individually addressable OmniConditioner tokens")
-    evidence = dict(weight=weight, hidden_layer=omni.layer_idx)
     original = conditioner.forward
+    prepared = None
 
-    with thinker_trace(omni, row, capture_hidden) as calls:
-        def condition(metadata, device):
+    def prepare(metadata, device, include_audio):
+        evidence = dict(hidden_layer=omni.layer_idx)
+        with thinker_trace(omni, row, capture_hidden) as calls:
             (native,) = metadata
             prompt = native["omni_prompt"]
             if (native["text_prompt"] != row["instruction"] or prompt["audio_prompt"] is not None
@@ -145,39 +147,64 @@ def edit_and_trace(api, row, weight, *, capture_hidden=False):
                             mel_mask_sha=tensor_digest(mel_mask), text_projection_sha=tensor_digest(text),
                             projected_text=tensor_stats(text[0, :n_text]), conditioning_shape=list(text.shape),
                             valid_fused_tokens=n_text, position_strategy="independent Thinker positions")
-            if not weight:
-                return output
+            audio = None
+            if include_audio:
+                wave = _apply_bottleneck(resample(unfiltered.detach().cpu(), 44100, 16000), downsample=4)
+                if wave.numel() != 160000 or not torch.isfinite(wave).all() or wave.abs().max() <= 1e-8:
+                    raise ValueError(f"Invalid 4x low-pass waveform for {row['id']}")
+                separate = dict(text_prompt=build_reconstruct_prompt(), audio_prompt=wave.numpy(), video_prompt=None)
+                projected, audio_mask = omni([separate], device)
+                if len(calls) != 2 or calls[1]["instruction_present"] or not calls[1]["feature_frames"]:
+                    raise ValueError("Audio route did not use its own Qwen prompt and waveform")
+                n_audio = packed_length(audio_mask)
+                if n_audio != calls[1]["valid_tokens"] or not calls[1]["audio_tokens"]:
+                    raise ValueError("Audio payload positions do not match its projected mask")
+                audio = projected[0, :n_audio][calls[1]["payload_mask"]]
+                evidence.update(qwen_audio_sha=tensor_digest(wave), audio_projection_sha=tensor_digest(audio),
+                                projected_audio=tensor_stats(audio))
+        evidence["thinker"] = [{k: v for k, v in call.items() if k != "payload_mask"} for call in calls]
+        return output, audio, evidence
 
-            wave = _apply_bottleneck(resample(unfiltered.detach().cpu(), 44100, 16000), downsample=4)
-            if wave.numel() != 160000 or not torch.isfinite(wave).all() or wave.abs().max() <= 1e-8:
-                raise ValueError(f"Invalid 4x low-pass waveform for {row['id']}")
-            separate = dict(text_prompt=build_reconstruct_prompt(), audio_prompt=wave.numpy(), video_prompt=None)
-            projected, audio_mask = omni([separate], device)
-            if len(calls) != 2 or calls[1]["instruction_present"] or not calls[1]["feature_frames"]:
-                raise ValueError("Audio route did not use its own Qwen prompt and waveform")
-            n_audio = packed_length(audio_mask)
-            if n_audio != calls[1]["valid_tokens"] or not calls[1]["audio_tokens"]:
-                raise ValueError("Audio payload positions do not match its projected mask")
-            audio = projected[0, :n_audio][calls[1]["payload_mask"]]
-            fused, mask = splice(text, text_mask, audio, weight)
-            end = n_text + len(audio)
+    def generate(weight, *, transform_audio=None):
+        trace = {}
+
+        def condition(metadata, device):
+            nonlocal prepared
+            if prepared is None:
+                prepared = prepare(metadata, device, include_audio=bool(weight))
+            output, audio, shared = prepared
+            trace.update(shared, weight=weight)
+            if not weight:
+                if audio is not None:
+                    raise ValueError("Use a separate native text session for λ=0")
+                return output
+            if audio is None:
+                raise ValueError("Audio variants require an audio-enabled session")
+            active = audio if transform_audio is None else transform_audio(audio)
+            text, text_mask = output["omni_prompt"]
+            fused, mask = splice(text, text_mask, active, weight)
+            n_text = shared["valid_fused_tokens"]
+            end = n_text + len(active)
             native_prefix = text[0, :n_text]
             if packed_length(mask) != end or not torch.equal(fused[0, :n_text], native_prefix):
                 raise ValueError("Fusion disturbed the native text prefix or the context mask")
-            evidence.update(qwen_audio_sha=tensor_digest(wave), audio_projection_sha=tensor_digest(audio),
-                            fused_context_sha=tensor_digest(fused), valid_fused_tokens=end,
-                            projected_audio=tensor_stats(audio), scaled_audio=tensor_stats(fused[0, n_text:end]),
-                            pooled_projected_cosine=float(torch.nn.functional.cosine_similarity(
-                                native_prefix.float().mean(0), audio.float().mean(0), dim=0)))
-            output["omni_prompt"] = (fused, mask)
-            return output
+            trace.update(fused_context_sha=tensor_digest(fused), valid_fused_tokens=end,
+                         scaled_audio=tensor_stats(fused[0, n_text:end]),
+                         pooled_projected_cosine=float(torch.nn.functional.cosine_similarity(
+                             native_prefix.float().mean(0), active.float().mean(0), dim=0)))
+            return dict(output, omni_prompt=(fused, mask))
 
         with patch.object(conditioner, "forward", side_effect=condition):
             wave = edit(api, row, steps=100)
-    if len(calls) != (2 if weight else 1):
-        raise ValueError("Unexpected Thinker call count")
-    evidence["thinker"] = [{k: v for k, v in call.items() if k != "payload_mask"} for call in calls]
-    return wave, evidence
+        if not trace:
+            raise ValueError("Edit did not consume the prepared conditions")
+        return wave, trace
+
+    return generate
+
+
+def edit_and_trace(api, row, weight, *, capture_hidden=False):
+    return split_edit_session(api, row, capture_hidden=capture_hidden)(weight)
 
 
 def generate_case(api, row, root, arm, *, capture_hidden=False):
