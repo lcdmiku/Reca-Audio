@@ -1,0 +1,63 @@
+{
+  "config_sha": "7ff9f60a6df943f03d86f6a8979910ef58524c192d1daba159ad17df2ffa1d62",
+  "sample_rate": 44100,
+  "input_frames": 441000,
+  "requested_frames": 485100,
+  "expected_frames": 483328,
+  "steps": 100,
+  "cfg": 7,
+  "dtype": "float16",
+  "manifest_sha": "5e1760d86105bbf31f2934beace88ea045199f9c1445c7c7686c47928882672a",
+  "qwen_snapshot": "/home/linchudeng/.cache/huggingface/hub/models--Qwen--Qwen2.5-Omni-3B/snapshots/f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+  "checkpoint": {
+    "path": "Audio-Omni/model/model.ckpt",
+    "sha256": "8ddfdd6c965b7b1fc5c5af01e306cdfd78e44f56fd584789b8987233438e65b3",
+    "bytes": 22220882720
+  },
+  "sampler": "RF Euler",
+  "weights": {
+    "l0": 0.0,
+    "l025": 0.25,
+    "l05": 0.5,
+    "l1": 1.0
+  },
+  "audio_downsample": 4,
+  "audio_prompt": "<|im_start|>system\nYou are an expert in audio understanding. Focus on the high-level semantic content of the input audio, including sound sources, events, actions, and their temporal relationships. Use this understanding to guide audio reconstruction.<|im_end|>\n<|im_start|>user\n<|AUDIO|>\nReconstruct the input audio based on its semantic content.<|im_end|>\n<|im_start|>assistant\n",
+  "audio_selection": "audio payload tokens only",
+  "fusion_stage": "after frozen OmniConditioner RMSNorm and projection",
+  "zero_weight": "omit audio tokens and reuse A0 after waveform parity check",
+  "archive": "runs/Benchmark/output/AudioEdit_joint_qwen_v1",
+  "archive_results_sha": "fe6c8b347a2ce5b2b7bd3423cfe28106c2631d5768eb8181a294b41f4362c7c8",
+  "deployment": "commit=8122c9c\ndeployed_at=2026-11-28T16:23:23+00:00\nmanifest=aca0fed3389cfa3acb894799570eb9aec0b19ffc1ba6a8a0062521b6338cc45c\nfiles=165",
+  "token_pool": {
+    "b0": [
+      250,
+      0.5
+    ],
+    "b1": [
+      125,
+      0.5
+    ],
+    "b2": [
+      50,
+      0.5
+    ],
+    "b3": [
+      50,
+      1.0
+    ],
+    "b4": [
+      25,
+      1.0
+    ]
+  },
+  "archive_token_pool_source": "runs/Benchmark/output/AudioEdit_split_qwen_v1",
+  "archive_token_pool_scores_sha256": "aa43fc7e914cd99caf1760c808a6ce6735fefcdadb67b77f29cd73c18f5bb542",
+  "pool_method": "contiguous uniform temporal means in FP32, cast back before scaling",
+  "shards": 3,
+  "baselines": {
+    "a0": "a0",
+    "a1": "a1",
+    "b0": "l05"
+  }
+}
