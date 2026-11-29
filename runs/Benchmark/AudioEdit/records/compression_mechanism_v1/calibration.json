@@ -1,0 +1,16 @@
+{
+  "deployment": "commit=1eb9574\ndeployed_at=2026-11-29T00:48:46+00:00\nmanifest=01694975b5c4478ee6ea8b16c9a29e23a17c94d26e0f2956e05e9d7e2594ff3b\nfiles=179",
+  "manifest_sha": "5e1760d86105bbf31f2934beace88ea045199f9c1445c7c7686c47928882672a",
+  "rows": 120,
+  "features_sha": "ecca7df938fc3285d53ec45c12204b1b4dff5310c858eb88381aa62e67fc3f79",
+  "token_counts": {
+    "c0": 30000,
+    "c1": 6000
+  },
+  "median_token_rms": {
+    "c0": 0.8607454895973206,
+    "c1": 0.5880361199378967
+  },
+  "global_scale": 1.463762956752087,
+  "uses_generation_or_scores": false
+}
