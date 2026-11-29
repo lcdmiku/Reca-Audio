@@ -6,10 +6,33 @@ import torch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "runs/Benchmark/AudioEdit"))
 
-from token_pool import pool_diagnostics, uniform_time_pool
+from token_pool import center_time_samples, median_rms_alignment, pool_diagnostics, token_rms, uniform_time_pool
 
 
 class TokenPoolTest(unittest.TestCase):
+    def test_center_sampling_returns_only_unmodified_original_positions(self):
+        tokens = torch.arange(750, dtype=torch.float32).reshape(250, 3)
+        sampled = center_time_samples(tokens, 50)
+        self.assertTrue(torch.equal(sampled, tokens[2:248:5]))
+        self.assertFalse(torch.equal(center_time_samples(tokens.square(), 50),
+                                     uniform_time_pool(tokens.square(), 50)))
+        with self.assertRaises(ValueError):
+            center_time_samples(tokens, 49)
+
+    def test_global_calibration_matches_token_median_and_preserves_direction(self):
+        # Neither row in isolation calls for the common cohort-level factor.
+        reference = torch.tensor([[[1., 0.], [1., 0.]], [[3., 0.], [3., 0.]]])
+        pooled = torch.tensor([[[0.25, 0.], [0.25, 0.]], [[1.75, 0.], [1.75, 0.]]])
+        scale = median_rms_alignment(token_rms(reference.flatten(0, 1)), token_rms(pooled.flatten(0, 1)))
+        self.assertAlmostEqual(scale, 2., places=6)
+        restored = pooled * scale
+        self.assertFalse(torch.equal(restored, reference))
+        torch.testing.assert_close(restored / scale, pooled)
+        for a, b in zip(pooled, restored, strict=True):
+            torch.testing.assert_close(torch.nn.functional.cosine_similarity(a, b), torch.ones(2))
+        with self.assertRaises(ValueError):
+            median_rms_alignment(torch.ones(2), torch.zeros(2))
+
     def test_contiguous_uniform_groups_cover_first_to_last_token(self):
         timeline = torch.arange(250, dtype=torch.float32)
         tokens = torch.stack((timeline, 2 * timeline + 1000), dim=1)

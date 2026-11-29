@@ -165,7 +165,7 @@ def split_edit_session(api, row, *, capture_hidden=False):
         evidence["thinker"] = [{k: v for k, v in call.items() if k != "payload_mask"} for call in calls]
         return output, audio, evidence
 
-    def generate(weight, *, transform_audio=None):
+    def generate(weight, *, transform_audio=None, condition_only=False):
         trace = {}
 
         def condition(metadata, device):
@@ -194,8 +194,18 @@ def split_edit_session(api, row, *, capture_hidden=False):
                              native_prefix.float().mean(0), active.float().mean(0), dim=0)))
             return dict(output, omni_prompt=(fused, mask))
 
-        with patch.object(conditioner, "forward", side_effect=condition):
-            wave = edit(api, row, steps=100)
+        if condition_only:
+            def capture(_model, *, conditioning, conditioner_device, **_):
+                condition(conditioning, conditioner_device)
+                return torch.empty((1, 1, 0))
+
+            with patch("audio_omni.api.generate_diffusion_cond", side_effect=capture), patch(
+                    "evaluate_transfer.generate_diffusion_cond", side_effect=capture):
+                edit(api, row, steps=100)
+            wave = None
+        else:
+            with patch.object(conditioner, "forward", side_effect=condition):
+                wave = edit(api, row, steps=100)
         if not trace:
             raise ValueError("Edit did not consume the prepared conditions")
         return wave, trace
