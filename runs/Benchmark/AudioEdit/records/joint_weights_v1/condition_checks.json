@@ -1,0 +1,173 @@
+{
+  "available": [
+    "base",
+    "pure_7070",
+    "t2a_7070",
+    "mix_7070",
+    "mix_pool4_7070",
+    "text_slots_7070"
+  ],
+  "arms": {
+    "base": {
+      "status": "passed",
+      "strict_load": true,
+      "rows": {
+        "add": {
+          "id": "edit_01_add",
+          "seed": 37022,
+          "frames": 483328,
+          "wav_sha256": "209d79fba1a1b33cb54b9b1655379871bc4f712726f4891f38a8fac0e2bba203",
+          "checkpoint_sha256": "8ddfdd6c965b7b1fc5c5af01e306cdfd78e44f56fd584789b8987233438e65b3",
+          "mel_source_sha": "e59369f5c968c400fad2d62ace139542ebb2ab9d020261cbb21cf00ba6ba463c",
+          "mel_source_frames": 441000,
+          "qwen_audio_sha": "081a45b02a3a63c0ab74a3dc9323d3c3cac99592518bc7ed8da48bc9007975f4",
+          "qwen_waveform_samples": 160000,
+          "mel_projection_sha": "829c5389c3b416155ca8f4da2262a755aa1b0913ec883d2e52966a880eb8c1ef",
+          "qwen_projection_sha": "2c9ec8c7d97fa6a0cc6cd1e68f3fc22539dffccea6fdab285701c7c611094910",
+          "audio_tokens": 250,
+          "audio_feature_frames": 1000,
+          "instruction_present": true,
+          "same_thinker_call": true
+        },
+        "remove": {
+          "id": "edit_01_remove",
+          "seed": 37022,
+          "frames": 483328,
+          "wav_sha256": "a51fffb95855786392a760ef7f6d40391d1375f8ff2a970337a8ff09903acfe4",
+          "checkpoint_sha256": "8ddfdd6c965b7b1fc5c5af01e306cdfd78e44f56fd584789b8987233438e65b3",
+          "mel_source_sha": "e81d118c68061530c15bbdb6dcd228108ddedd61cabb9f149602e9b5f92fab14",
+          "mel_source_frames": 441000,
+          "qwen_audio_sha": "91f3ef34bf06213fc94eb727c1809fc345122d8fab24a8ad906bb2680a431ae7",
+          "qwen_waveform_samples": 160000,
+          "mel_projection_sha": "d75646edfc22315377dbe5df2f037d974266efec4ff67e3a0139415ca031352b",
+          "qwen_projection_sha": "91caf145b96dd4673922e220079b00cd15631d8ccd280560e734fe1c3af1e678",
+          "audio_tokens": 250,
+          "audio_feature_frames": 1000,
+          "instruction_present": true,
+          "same_thinker_call": true
+        }
+      },
+      "archive_pcm_parity": {
+        "edit_01_add": true,
+        "edit_01_remove": true
+      }
+    },
+    "pure_7070": {
+      "status": "passed",
+      "strict_load": true,
+      "rows": {
+        "add": {
+          "id": "edit_01_add",
+          "seed": 37022,
+          "frames": 483328,
+          "wav_sha256": "6c662fc10f736c181771d31898bc80948ddfff5623a5662afac3e26295bacb00",
+          "checkpoint_sha256": "e2047677c252ffe7d9f7d45349171d904388dda1cd2eeaaaaede6d6aa2d8890b",
+          "mel_source_sha": "e59369f5c968c400fad2d62ace139542ebb2ab9d020261cbb21cf00ba6ba463c",
+          "mel_source_frames": 441000,
+          "qwen_audio_sha": "081a45b02a3a63c0ab74a3dc9323d3c3cac99592518bc7ed8da48bc9007975f4",
+          "qwen_waveform_samples": 160000,
+          "mel_projection_sha": "829c5389c3b416155ca8f4da2262a755aa1b0913ec883d2e52966a880eb8c1ef",
+          "qwen_projection_sha": "2c9ec8c7d97fa6a0cc6cd1e68f3fc22539dffccea6fdab285701c7c611094910",
+          "audio_tokens": 250,
+          "audio_feature_frames": 1000,
+          "instruction_present": true,
+          "same_thinker_call": true
+        }
+      }
+    },
+    "t2a_7070": {
+      "status": "passed",
+      "strict_load": true,
+      "rows": {
+        "add": {
+          "id": "edit_01_add",
+          "seed": 37022,
+          "frames": 483328,
+          "wav_sha256": "e55540b03ba32c07c7d43da2530d9473bfb61208d7f22076d544cdea3a87984d",
+          "checkpoint_sha256": "35283133c171a2f39b9aef4acb9e8df6c57a5d0b1e4203902b899f538597e0c2",
+          "mel_source_sha": "e59369f5c968c400fad2d62ace139542ebb2ab9d020261cbb21cf00ba6ba463c",
+          "mel_source_frames": 441000,
+          "qwen_audio_sha": "081a45b02a3a63c0ab74a3dc9323d3c3cac99592518bc7ed8da48bc9007975f4",
+          "qwen_waveform_samples": 160000,
+          "mel_projection_sha": "829c5389c3b416155ca8f4da2262a755aa1b0913ec883d2e52966a880eb8c1ef",
+          "qwen_projection_sha": "2c9ec8c7d97fa6a0cc6cd1e68f3fc22539dffccea6fdab285701c7c611094910",
+          "audio_tokens": 250,
+          "audio_feature_frames": 1000,
+          "instruction_present": true,
+          "same_thinker_call": true
+        }
+      }
+    },
+    "mix_7070": {
+      "status": "passed",
+      "strict_load": true,
+      "rows": {
+        "add": {
+          "id": "edit_01_add",
+          "seed": 37022,
+          "frames": 483328,
+          "wav_sha256": "49d58bae25dc9305e88706eb6fdb4e7e20b90adc797c04c9f56a517269d80741",
+          "checkpoint_sha256": "88901b9b6f52d8f9f6061782f7b0a196c12d8207c03fbc728911d7b0ac08587e",
+          "mel_source_sha": "e59369f5c968c400fad2d62ace139542ebb2ab9d020261cbb21cf00ba6ba463c",
+          "mel_source_frames": 441000,
+          "qwen_audio_sha": "081a45b02a3a63c0ab74a3dc9323d3c3cac99592518bc7ed8da48bc9007975f4",
+          "qwen_waveform_samples": 160000,
+          "mel_projection_sha": "829c5389c3b416155ca8f4da2262a755aa1b0913ec883d2e52966a880eb8c1ef",
+          "qwen_projection_sha": "2c9ec8c7d97fa6a0cc6cd1e68f3fc22539dffccea6fdab285701c7c611094910",
+          "audio_tokens": 250,
+          "audio_feature_frames": 1000,
+          "instruction_present": true,
+          "same_thinker_call": true
+        }
+      }
+    },
+    "mix_pool4_7070": {
+      "status": "passed",
+      "strict_load": true,
+      "rows": {
+        "add": {
+          "id": "edit_01_add",
+          "seed": 37022,
+          "frames": 483328,
+          "wav_sha256": "7e668a43059b4b06051941cc7bd31a16fdf1d3c6555ceed8d7470a01a02159f3",
+          "checkpoint_sha256": "208806160cde769e87aa9dcdc269ac59939639c47f5ac3445a713f6aa3e7c241",
+          "mel_source_sha": "e59369f5c968c400fad2d62ace139542ebb2ab9d020261cbb21cf00ba6ba463c",
+          "mel_source_frames": 441000,
+          "qwen_audio_sha": "081a45b02a3a63c0ab74a3dc9323d3c3cac99592518bc7ed8da48bc9007975f4",
+          "qwen_waveform_samples": 160000,
+          "mel_projection_sha": "829c5389c3b416155ca8f4da2262a755aa1b0913ec883d2e52966a880eb8c1ef",
+          "qwen_projection_sha": "2c9ec8c7d97fa6a0cc6cd1e68f3fc22539dffccea6fdab285701c7c611094910",
+          "audio_tokens": 250,
+          "audio_feature_frames": 1000,
+          "instruction_present": true,
+          "same_thinker_call": true
+        }
+      }
+    },
+    "text_slots_7070": {
+      "status": "passed",
+      "strict_load": true,
+      "rows": {
+        "add": {
+          "id": "edit_01_add",
+          "seed": 37022,
+          "frames": 483328,
+          "wav_sha256": "315a1678c6bb455b77adab7de9143ca5966ca484a38bbe0850182191868f447c",
+          "checkpoint_sha256": "ee905bd85d4ec5dbe1078105bfba342d6917d62c442423d694d3c0a368972e6b",
+          "mel_source_sha": "e59369f5c968c400fad2d62ace139542ebb2ab9d020261cbb21cf00ba6ba463c",
+          "mel_source_frames": 441000,
+          "qwen_audio_sha": "081a45b02a3a63c0ab74a3dc9323d3c3cac99592518bc7ed8da48bc9007975f4",
+          "qwen_waveform_samples": 160000,
+          "mel_projection_sha": "829c5389c3b416155ca8f4da2262a755aa1b0913ec883d2e52966a880eb8c1ef",
+          "qwen_projection_sha": "2c9ec8c7d97fa6a0cc6cd1e68f3fc22539dffccea6fdab285701c7c611094910",
+          "audio_tokens": 250,
+          "audio_feature_frames": 1000,
+          "instruction_present": true,
+          "same_thinker_call": true
+        }
+      }
+    }
+  },
+  "reuse_base_a1": true,
+  "deployment": "commit=dcb1f36\ndeployed_at=2026-11-29T03:30:28+00:00\nmanifest=33d769f932e6ec7086484fc7112d7d00071c2e6533e15bdf6d3f3f62b7deabae\nfiles=196"
+}

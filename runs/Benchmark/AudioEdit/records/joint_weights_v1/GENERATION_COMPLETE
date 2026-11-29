@@ -1,0 +1,19 @@
+{
+  "rows": 120,
+  "arms": [
+    "pure_7070",
+    "t2a_7070",
+    "mix_7070",
+    "mix_pool4_7070",
+    "text_slots_7070"
+  ],
+  "available": [
+    "base",
+    "pure_7070",
+    "t2a_7070",
+    "mix_7070",
+    "mix_pool4_7070",
+    "text_slots_7070"
+  ],
+  "reused_base_a1": true
+}
