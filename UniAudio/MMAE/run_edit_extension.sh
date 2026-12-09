@@ -10,6 +10,7 @@ check="$root/mmae/lora_transfer_v1"
 assets=$(cat "$check/scratch.path")
 prior="$root/posttrain/t2a_restoration_aux_development_v1"
 trained="$root/posttrain/t2a_restoration_aux_v1/source"
+pooled="$root/posttrain/lora_audio_v1/source"
 exports=$(cat "$prior/scratch.path")
 shared="$root/baselines/base_v1_10s/source_v1"
 py="$root/venv/bin/python"
@@ -18,7 +19,7 @@ manifest="$run/data/editor.jsonl"
 arms=(t2a t2a_restore_aux)
 export OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1
 export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
-export PYTHONPATH="$source:$prior/source:$trained:$check/source:$first/source:$shared"
+export PYTHONPATH="$source:$prior/source:$trained:$pooled:$check/source:$first/source:$shared"
 cd "$run"
 exec 9>"$run/evaluation.lock"
 flock -n 9
@@ -62,9 +63,31 @@ for arm in ("t2a", "t2a_restore_aux"):
 PY
 
 common=(--upstream "$root/upstream" --weights "$weights")
-CUDA_VISIBLE_DEVICES="${cards[0]}" "$py" "$shared/run_base_stage.py" encode "${common[@]}" \
-    --task reconstruction --manifest "$manifest" --out "$scratch/codec" --legacy-fairseq \
-    > "$run/logs/encode.log" 2>&1
+"$py" "$prior/source/full_generation_inference_smoke.py" --help > "$run/logs/editor_interface.log"
+if [[ ! -s "$scratch/codec/summary.json" ]]; then
+    CUDA_VISIBLE_DEVICES="${cards[0]}" "$py" "$shared/run_base_stage.py" encode "${common[@]}" \
+        --task reconstruction --manifest "$manifest" --out "$scratch/codec" --legacy-fairseq \
+        > "$run/logs/encode.log" 2>&1
+fi
+"$py" - "$scratch/codec" "$manifest" <<'PY'
+import json
+from pathlib import Path
+import sys
+from paired_metrics import check_coverage, index
+from run_base_stage import file_sha, jsonl, key
+
+codec, manifest = map(Path, sys.argv[1:])
+protocol = json.loads((codec/"protocol.json").read_text())
+assert protocol["stage"] == "encode" and protocol["task"] == "reconstruction"
+assert protocol["manifest_sha256"] == file_sha(manifest)
+encoded = index(jsonl(codec/"results.jsonl"), "source tokens")
+check_coverage(index(jsonl(manifest), "editor"), encoded, "source tokens")
+for sample, row in encoded.items():
+    assert row["status"] == "ok", row
+    for stream in ("reason", "semantic"):
+        assert (codec/"tokens"/f"{key(sample)}_{stream}.pt").stat().st_size > 0
+print(f"Verified source tokens for {len(encoded)} samples")
+PY
 
 part() (
     arm=$1 shard=$2
