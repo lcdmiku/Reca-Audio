@@ -1,0 +1,77 @@
+{
+  "items": 60,
+  "strata": {
+    "other": 20,
+    "removal": 20,
+    "addition": 20
+  },
+  "operations": {
+    "alteration": 5,
+    "background change": 3,
+    "extraction": 5,
+    "removal": 20,
+    "replacement": 5,
+    "foreground change": 2,
+    "addition": 20
+  },
+  "seed": 260607229,
+  "metadata_revision": "65c06372aa3f4bfd5a6131be0078de10377200a0",
+  "dataset_revision": "9c5de09799dcabe124f62bc8dd4e5f936709608f",
+  "metadata_sha256": "933e235a46c3409277d26234daeee27d18c42aafc6190b497d35eb4463607ae0",
+  "excluded_manifest_sha256": "2cabd389b54dbe9e0510789839ae5396859a1143a4a03c77c44a0b1b7b7f5200",
+  "training_manifest_sha256": "d61dc30ae8fe85cc8d9a74519b259bf06772155db6468969b81aae8fedc66428",
+  "skipped": [
+    {
+      "id": "69e898013a050f39ac55bf11",
+      "reason": "duration"
+    },
+    {
+      "id": "69e898013a050f39ac55bf46",
+      "reason": "duration"
+    },
+    {
+      "id": "69e898073a050f39ac56080e",
+      "reason": "sha_overlap"
+    },
+    {
+      "id": "69e89804cb139bd822d106be",
+      "reason": "duration"
+    },
+    {
+      "id": "69e8981d1b20a5f95709b3c8",
+      "reason": "duration"
+    },
+    {
+      "id": "69e8981d1b20a5f95709b3d6",
+      "reason": "duration"
+    },
+    {
+      "id": "69e898191e675a73b8e216cc",
+      "reason": "duration"
+    },
+    {
+      "id": "69e898013a050f39ac55bf65",
+      "reason": "duration"
+    },
+    {
+      "id": "69e898013a050f39ac55bf5f",
+      "reason": "duration"
+    },
+    {
+      "id": "69e898013a050f39ac55bf0f",
+      "reason": "duration"
+    },
+    {
+      "id": "69e898191e675a73b8e2169b",
+      "reason": "duration"
+    },
+    {
+      "id": "69e89814cb139bd822d1408c",
+      "reason": "duration"
+    }
+  ],
+  "manifest_hashes": {
+    "editor.jsonl": "f562e028286432b2f054f85aa4ffa2a7d639ef70c2a930944c1cb524abd15964",
+    "judge_meta.json": "9444b9dfbcde61040b56b26a628f4f44615b709c120dbbbd270456072d1d4f15"
+  }
+}

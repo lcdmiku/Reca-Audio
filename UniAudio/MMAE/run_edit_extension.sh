@@ -37,7 +37,7 @@ free_gpus() {
 }
 mapfile -t cards < <(free_gpus)
 while (( ${#cards[@]} < 2 )); do sleep 20; mapfile -t cards < <(free_gpus); done
-mkdir "$run/logs" "$run/shards"
+mkdir -p "$run/logs" "$run/shards"
 "$py" - "$run" "$prior" "$exports" <<'PY'
 import json
 from pathlib import Path
@@ -62,17 +62,22 @@ for arm in ("t2a", "t2a_restore_aux"):
 PY
 
 common=(--upstream "$root/upstream" --weights "$weights")
-CUDA_VISIBLE_DEVICES="${cards[0]}" "$py" "$shared/run_base_stage.py" encode "${common[@]}" +    --task reconstruction --manifest "$manifest" --out "$scratch/codec" --legacy-fairseq +    > "$run/logs/encode.log" 2>&1
+CUDA_VISIBLE_DEVICES="${cards[0]}" "$py" "$shared/run_base_stage.py" encode "${common[@]}" \
+    --task reconstruction --manifest "$manifest" --out "$scratch/codec" --legacy-fairseq \
+    > "$run/logs/encode.log" 2>&1
 
 part() (
     arm=$1 shard=$2
     export CUDA_VISIBLE_DEVICES="$3"
     out="$scratch/editor/$arm/shard$shard"
     inputs="$run/shards/$shard.jsonl"
-    "$py" "$prior/source/full_generation_inference_smoke.py" "${common[@]}" --task edit +        --manifest "$inputs" --generation "$exports/$arm/generation_fp32.pt" +        --source-tokens "$scratch/codec/tokens" --out "$out/ar"
+    "$py" "$prior/source/full_generation_inference_smoke.py" "${common[@]}" --task edit \
+        --manifest "$inputs" --generation "$exports/$arm/generation_fp32.pt" \
+        --source-tokens "$scratch/codec/tokens" --out "$out/ar"
     "$py" "$check/source/inspect_codec_tokens.py" --manifest "$inputs" --ar "$out/ar" --out "$out/check"
     if [[ -s "$out/check/valid.jsonl" ]]; then
-        "$py" "$shared/run_base_stage.py" decode "${common[@]}" --task reconstruction --manifest "$out/check/valid.jsonl" +            --input-tokens "$out/ar/tokens" --out "$out/decode" --codec-steps 25 --legacy-fairseq ||
+        "$py" "$shared/run_base_stage.py" decode "${common[@]}" --task reconstruction --manifest "$out/check/valid.jsonl" \
+            --input-tokens "$out/ar/tokens" --out "$out/decode" --codec-steps 25 --legacy-fairseq ||
             test -s "$out/decode/summary.json"
     else
         mkdir "$out/decode"
@@ -94,7 +99,8 @@ for shard in 0 1; do
     for pid in "${pids[@]}"; do wait "$pid" || failed=1; done
     (( failed == 0 ))
 done
-"$py" "$prior/source/make_predictions.py" --work "$scratch/editor" --editor "$manifest" +    --judge-meta "$run/data/judge_meta.json" --audio-out "$scratch/scored" --out "$run/predictions" --modes "${arms[@]}"
+"$py" "$prior/source/make_predictions.py" --work "$scratch/editor" --editor "$manifest" \
+    --judge-meta "$run/data/judge_meta.json" --audio-out "$scratch/scored" --out "$run/predictions" --modes "${arms[@]}"
 date -Is > "$run/GENERATION_COMPLETE"
 
 mapfile -t cards < <(free_gpus)
@@ -102,6 +108,9 @@ while (( ${#cards[@]} < 4 )); do sleep 30; mapfile -t cards < <(free_gpus); done
 export CUDA_VISIBLE_DEVICES
 CUDA_VISIBLE_DEVICES=$(IFS=,; echo "${cards[*]:0:7}")
 export OMP_NUM_THREADS=4 MKL_NUM_THREADS=4
-"$py" "$source/run_judge.py" --checkpoint "$assets/qwen3_omni" --official "$assets/official" +    --meta "$run/data/judge_meta.json" --audio-root "$scratch/dataset" --predictions "$run/predictions" +    --preflight-report "$first/judge_interface/summary.json" --out "$run/judge" --limit "$(wc -l < "$manifest")" +    --batch 8 --concurrency 8 --timeout 1800 --modes "${arms[@]}" > "$run/logs/edit_judge.log" 2>&1
+"$py" "$source/run_judge.py" --checkpoint "$assets/qwen3_omni" --official "$assets/official" \
+    --meta "$run/data/judge_meta.json" --audio-root "$scratch/dataset" --predictions "$run/predictions" \
+    --preflight-report "$first/judge_interface/summary.json" --out "$run/judge" --limit "$(wc -l < "$manifest")" \
+    --batch 8 --concurrency 8 --timeout 1800 --modes "${arms[@]}" > "$run/logs/edit_judge.log" 2>&1
 "$py" "$source/report_edit_extension.py" "$run" "$prior"
 date -Is > "$run/EVALUATION_COMPLETE"

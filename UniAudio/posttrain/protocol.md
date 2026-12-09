@@ -269,4 +269,4 @@ B 成功生成了 A 的失败样本 `69e897fc1e675a73b8e1a41c`。B 在另一条 
 
 固定上一轮的 A、B 终点与推理协议，使用相同冻结 MMAE 版本下另外 60 条环境声编辑。预先按 Add、Remove 和其他编辑各取 20 条。沿用单任务、单音源和 0.5–20 秒筛选，并按固定 seed 排序。按 ID 和音频文件 SHA256 排除前一轮 20 条、2,048 条训练样本及本轮重复项。文件 SHA256 可检出字节相同的音源。
 
-两组共享编解码器、源 Token、编辑前缀、时长及逐样本 seed。沿用 Qwen3-Omni FP16 和同样的 MMAE Rubric 判分参数。报告整体及分项的出音覆盖，并对 IFR、CR、EMR 分别给出官方失败计零和共同出音的配对区间。按三类任务等额抽样，因此整体均值对应这个诊断集的组成。结果在独立服务器目录 `~/Reca-Audio/UniAudio/posttrain/t2a_restoration_aux_edit_extension_v1` 留存。 [评测入口](../MMAE/run_edit_extension.sh) · [配对分析](../MMAE/report_edit_extension.py)
+两组共享编解码器、源 Token、编辑前缀、时长及逐样本 seed。沿用 Qwen3-Omni FP16 和同样的 MMAE Rubric 判分参数。报告整体及分项的出音覆盖，并对 IFR、CR、EMR 分别给出官方失败计零和共同出音的配对区间。按三类任务等额抽样，因此整体均值对应这个诊断集的组成。结果在独立服务器目录 `~/Reca-Audio/UniAudio/posttrain/t2a_restoration_aux_edit_extension_v1` 留存。 [评测入口](../MMAE/run_edit_extension.sh) · [配对分析](../MMAE/report_edit_extension.py) · [冻结清单](results/t2a_restoration_aux_edit_extension_v1/editor.jsonl) · [筛选与哈希回执](results/t2a_restoration_aux_edit_extension_v1/selection.json)
