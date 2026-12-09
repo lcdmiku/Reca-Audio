@@ -1,0 +1,41 @@
+{
+  "identical_t2a_batches": true,
+  "t2a_input_sha256": "412e770c2bcdaf4feea4fee3a1f697b8cd98e7d5e62afb2ed1f76bd584d5318a",
+  "identical_per_update_t2a_token_counts": true,
+  "identical_frozen_parameter_hashes": true,
+  "arms": {
+    "t2a": {
+      "t2a_exposures": 2048,
+      "task_counts": {
+        "t2a": 2048
+      },
+      "updates": 256,
+      "native_first_update": {
+        "reason_tokens": 3376,
+        "reconstruction_tokens": 8152,
+        "reason_nll": 4.620725441882961,
+        "reconstruction_nll": 6.133751986188205
+      },
+      "median_unclipped_norm": 3.1657274961471558,
+      "clipped": 256,
+      "final": "/dev/shm/uniaudio_t2a_aux.3JExa002/t2a/step_0256-5d04ab49"
+    },
+    "t2a_restore_aux": {
+      "t2a_exposures": 2048,
+      "task_counts": {
+        "t2a": 2048,
+        "restore_both": 2048
+      },
+      "updates": 256,
+      "native_first_update": {
+        "reason_tokens": 3376,
+        "reconstruction_tokens": 8152,
+        "reason_nll": 4.620725441882961,
+        "reconstruction_nll": 6.133751986188205
+      },
+      "median_unclipped_norm": 3.721094846725464,
+      "clipped": 256,
+      "final": "/dev/shm/uniaudio_t2a_aux.3JExa002/t2a_restore_aux/step_0256-a6254ec0"
+    }
+  }
+}

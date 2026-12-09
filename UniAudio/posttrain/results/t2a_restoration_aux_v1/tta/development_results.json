@@ -1,0 +1,2273 @@
+{
+  "expected": 100,
+  "jointly_scored": 100,
+  "arms": {
+    "base": {
+      "rows": 100,
+      "ar_ok": 100,
+      "audio_ok": 100,
+      "failure_ids": [],
+      "reason_eos": 100,
+      "reconstruction_eos": 5,
+      "reason_invalid_samples": 0,
+      "reconstruction_invalid_samples": 0,
+      "mean_reason_frames": 118.03,
+      "mean_reconstruction_frames": 124.35,
+      "generated": {
+        "clap_nonfusion": 0.1406544923517922,
+        "clap_checkpoint_sha256": "8053c9775516af2f4902e1e8281e356cc1bf7a85e8b761908170767b77c3f037",
+        "passt_checkpoint_sha256": "302903fa8c4aee817b11dc982da0b29aaf8d11a3e722420476d0a12c9db70c2c",
+        "kl_passt_stable_audio": 3.4336208842694758,
+        "passt_source_sha256": "92f965e53c405a42d45fee37e9e213e5b63af5601729bda830f5753f388bbff8",
+        "fd_cnn14": 72.02070684052748,
+        "checkpoint_sha256": "0dc499e40e9761ef5ea061ffc77697697f277f6a960894903df3ada000e34b31"
+      },
+      "teacher_forced": {
+        "t2a": {
+          "reason": {
+            "tokens": 41792,
+            "nll": 4.7173555134631595,
+            "accuracy": 0.14933480091883614
+          },
+          "reconstruction": {
+            "tokens": 100912,
+            "nll": 5.895613244998581,
+            "accuracy": 0.08924607578880608
+          }
+        },
+        "reca": {
+          "reconstruction": {
+            "tokens": 100912,
+            "nll": 9.374566768454507,
+            "accuracy": 0.0215831615665134
+          }
+        }
+      }
+    },
+    "t2a": {
+      "rows": 100,
+      "ar_ok": 100,
+      "audio_ok": 100,
+      "failure_ids": [],
+      "reason_eos": 100,
+      "reconstruction_eos": 2,
+      "reason_invalid_samples": 0,
+      "reconstruction_invalid_samples": 0,
+      "mean_reason_frames": 50.96,
+      "mean_reconstruction_frames": 124.93,
+      "generated": {
+        "clap_nonfusion": 0.1235084259858908,
+        "clap_checkpoint_sha256": "8053c9775516af2f4902e1e8281e356cc1bf7a85e8b761908170767b77c3f037",
+        "passt_checkpoint_sha256": "302903fa8c4aee817b11dc982da0b29aaf8d11a3e722420476d0a12c9db70c2c",
+        "kl_passt_stable_audio": 3.5615287443995474,
+        "passt_source_sha256": "92f965e53c405a42d45fee37e9e213e5b63af5601729bda830f5753f388bbff8",
+        "fd_cnn14": 72.12858891928822,
+        "checkpoint_sha256": "0dc499e40e9761ef5ea061ffc77697697f277f6a960894903df3ada000e34b31"
+      },
+      "teacher_forced": {
+        "t2a": {
+          "reason": {
+            "tokens": 41792,
+            "nll": 4.739486153969173,
+            "accuracy": 0.14770769525267993
+          },
+          "reconstruction": {
+            "tokens": 100912,
+            "nll": 5.953684180062982,
+            "accuracy": 0.08603535753924212
+          }
+        },
+        "reca": {
+          "reconstruction": {
+            "tokens": 100912,
+            "nll": 8.834186699720425,
+            "accuracy": 0.02354526716346916
+          }
+        }
+      }
+    },
+    "t2a_restore_aux": {
+      "rows": 100,
+      "ar_ok": 100,
+      "audio_ok": 100,
+      "failure_ids": [],
+      "reason_eos": 100,
+      "reconstruction_eos": 1,
+      "reason_invalid_samples": 0,
+      "reconstruction_invalid_samples": 0,
+      "mean_reason_frames": 51.84,
+      "mean_reconstruction_frames": 124.99,
+      "generated": {
+        "clap_nonfusion": 0.1299535898166093,
+        "clap_checkpoint_sha256": "8053c9775516af2f4902e1e8281e356cc1bf7a85e8b761908170767b77c3f037",
+        "passt_checkpoint_sha256": "302903fa8c4aee817b11dc982da0b29aaf8d11a3e722420476d0a12c9db70c2c",
+        "kl_passt_stable_audio": 3.4057365414500236,
+        "passt_source_sha256": "92f965e53c405a42d45fee37e9e213e5b63af5601729bda830f5753f388bbff8",
+        "fd_cnn14": 72.7515545976878,
+        "checkpoint_sha256": "0dc499e40e9761ef5ea061ffc77697697f277f6a960894903df3ada000e34b31"
+      },
+      "teacher_forced": {
+        "t2a": {
+          "reason": {
+            "tokens": 41792,
+            "nll": 4.746895822230013,
+            "accuracy": 0.14732484686064318
+          },
+          "reconstruction": {
+            "tokens": 100912,
+            "nll": 5.949730143222715,
+            "accuracy": 0.08643174250832408
+          }
+        },
+        "reca": {
+          "reconstruction": {
+            "tokens": 100912,
+            "nll": 7.569209299470083,
+            "accuracy": 0.03316751228793404
+          }
+        }
+      }
+    }
+  },
+  "paired_clap": {
+    "t2a_minus_base": {
+      "metric": "clap_nonfusion",
+      "pairs": 100,
+      "independent_groups": 100,
+      "seed": 260204683,
+      "mean_delta": -0.0171460663659014,
+      "ci95": [
+        -0.053839872913616985,
+        0.018447819384499003
+      ],
+      "scores": [
+        {
+          "id": "audiocaps:108798",
+          "source_group": "youtube:uzQnlJXBbOM:50",
+          "base": 0.08603048164829595,
+          "candidate": -0.0003774567615715993,
+          "delta": -0.08640793840986755
+        },
+        {
+          "id": "audiocaps:109563",
+          "source_group": "youtube:s6DESzUTGjY:16",
+          "base": 0.21246996779328398,
+          "candidate": 0.33614467472210546,
+          "delta": 0.12367470692882149
+        },
+        {
+          "id": "audiocaps:109335",
+          "source_group": "youtube:vBslzh7saPw:90",
+          "base": 0.2758926468984031,
+          "candidate": 0.29736188191790286,
+          "delta": 0.021469235019499766
+        },
+        {
+          "id": "audiocaps:108970",
+          "source_group": "youtube:sQwlkXjQabo:10",
+          "base": 0.35533876990855634,
+          "candidate": 0.1731767786334163,
+          "delta": -0.18216199127514004
+        },
+        {
+          "id": "audiocaps:107672",
+          "source_group": "youtube:sd7x_Vssqlw:50",
+          "base": -0.06784842312883534,
+          "candidate": -0.12194389319610344,
+          "delta": -0.0540954700672681
+        },
+        {
+          "id": "audiocaps:109238",
+          "source_group": "youtube:w5W_5Kqtc8E:100",
+          "base": 0.032883414340142525,
+          "candidate": 0.07798916381286036,
+          "delta": 0.04510574947271784
+        },
+        {
+          "id": "audiocaps:109732",
+          "source_group": "youtube:tOS_WIURC-4:0",
+          "base": 0.4165878852626486,
+          "candidate": 0.416234943173069,
+          "delta": -0.0003529420895795887
+        },
+        {
+          "id": "audiocaps:108799",
+          "source_group": "youtube:tDlfY3nmx1A:160",
+          "base": 0.08009623464713143,
+          "candidate": -0.10228316537795443,
+          "delta": -0.18237940002508585
+        },
+        {
+          "id": "audiocaps:107897",
+          "source_group": "youtube:yVPZ2MNWpms:0",
+          "base": 0.33043909374590447,
+          "candidate": 0.2577060954672583,
+          "delta": -0.07273299827864615
+        },
+        {
+          "id": "audiocaps:108570",
+          "source_group": "youtube:sa6TLVbooCc:240",
+          "base": 0.0034772622192521707,
+          "candidate": -0.03604477405231732,
+          "delta": -0.03952203627156949
+        },
+        {
+          "id": "audiocaps:108899",
+          "source_group": "youtube:yVumC9TGknc:30",
+          "base": 0.07789858254359541,
+          "candidate": 0.2344262742576797,
+          "delta": 0.1565276917140843
+        },
+        {
+          "id": "audiocaps:107628",
+          "source_group": "youtube:sMC07Ucy7kg:10",
+          "base": 0.06224804310257586,
+          "candidate": 0.2536299597671316,
+          "delta": 0.19138191666455573
+        },
+        {
+          "id": "audiocaps:108731",
+          "source_group": "youtube:spJCm8tD9Zo:90",
+          "base": 0.34458437654068214,
+          "candidate": 0.2046452672699682,
+          "delta": -0.13993910927071393
+        },
+        {
+          "id": "audiocaps:109422",
+          "source_group": "youtube:sSMl2vc3e_k:20",
+          "base": 0.42702357407237634,
+          "candidate": 0.42256864990328996,
+          "delta": -0.004454924169086383
+        },
+        {
+          "id": "audiocaps:108643",
+          "source_group": "youtube:tgbONvsP47Y:0",
+          "base": 0.23590586025753532,
+          "candidate": 0.17234301339504574,
+          "delta": -0.06356284686248959
+        },
+        {
+          "id": "audiocaps:109589",
+          "source_group": "youtube:sLkeqCDJIyw:120",
+          "base": 0.4645677881768457,
+          "candidate": 0.33243633119549304,
+          "delta": -0.13213145698135265
+        },
+        {
+          "id": "audiocaps:108150",
+          "source_group": "youtube:zj2R0XoFr5k:50",
+          "base": 0.25035295211884234,
+          "candidate": 0.07074073204813018,
+          "delta": -0.17961222007071215
+        },
+        {
+          "id": "audiocaps:99096",
+          "source_group": "youtube:x6ijhqRY38s:250",
+          "base": 0.13719047568358952,
+          "candidate": 0.13595031961859855,
+          "delta": -0.001240156064990977
+        },
+        {
+          "id": "audiocaps:108803",
+          "source_group": "youtube:wRV8yMk886E:0",
+          "base": 0.005140126055583215,
+          "candidate": 0.2675338293191857,
+          "delta": 0.26239370326360245
+        },
+        {
+          "id": "audiocaps:108451",
+          "source_group": "youtube:vr8ZXjEBhMQ:150",
+          "base": 0.21190883690067294,
+          "candidate": 0.42556192028939094,
+          "delta": 0.213653083388718
+        },
+        {
+          "id": "audiocaps:108456",
+          "source_group": "youtube:vveS8HT7Uog:100",
+          "base": 0.02336007839927035,
+          "candidate": 0.15841320336875087,
+          "delta": 0.13505312496948052
+        },
+        {
+          "id": "audiocaps:109739",
+          "source_group": "youtube:wPz6QRAkEb4:60",
+          "base": -0.10762205033635631,
+          "candidate": 0.0794140391614955,
+          "delta": 0.18703608949785183
+        },
+        {
+          "id": "audiocaps:107555",
+          "source_group": "youtube:zNRCh_LjqcU:220",
+          "base": 0.17176465039494904,
+          "candidate": 0.20423835866057732,
+          "delta": 0.03247370826562829
+        },
+        {
+          "id": "audiocaps:108435",
+          "source_group": "youtube:sCeWURVHfOM:30",
+          "base": 0.3250023647775283,
+          "candidate": 0.06738607185456046,
+          "delta": -0.25761629292296784
+        },
+        {
+          "id": "audiocaps:109500",
+          "source_group": "youtube:w9lpbUn0hPc:30",
+          "base": 0.1546791444441607,
+          "candidate": 0.1751971085986172,
+          "delta": 0.020517964154456503
+        },
+        {
+          "id": "audiocaps:109272",
+          "source_group": "youtube:vz8868znkVQ:60",
+          "base": 0.10571011290722729,
+          "candidate": 0.10828656372868338,
+          "delta": 0.0025764508214560916
+        },
+        {
+          "id": "audiocaps:107761",
+          "source_group": "youtube:uC9dtII1KDI:150",
+          "base": 0.15899648159399987,
+          "candidate": 0.20652898386335106,
+          "delta": 0.047532502269351184
+        },
+        {
+          "id": "audiocaps:109019",
+          "source_group": "youtube:sjlVMgdGSK0:30",
+          "base": 0.07677665167951854,
+          "candidate": 0.06762878457087178,
+          "delta": -0.009147867108646762
+        },
+        {
+          "id": "audiocaps:101323",
+          "source_group": "youtube:yswmmRZFItk:0",
+          "base": 0.26625558783241715,
+          "candidate": -0.011380297549636204,
+          "delta": -0.27763588538205336
+        },
+        {
+          "id": "audiocaps:108663",
+          "source_group": "youtube:s7knHCFW82w:30",
+          "base": 0.02654065325602409,
+          "candidate": 0.1320028726300952,
+          "delta": 0.1054622193740711
+        },
+        {
+          "id": "audiocaps:108216",
+          "source_group": "youtube:wTjoRj1se3U:390",
+          "base": 0.4788700685731962,
+          "candidate": -0.08817841277620439,
+          "delta": -0.5670484813494006
+        },
+        {
+          "id": "audiocaps:109574",
+          "source_group": "youtube:yDoT73BWsdA:10",
+          "base": 0.044825689799382624,
+          "candidate": 0.06451116847036506,
+          "delta": 0.019685478670982436
+        },
+        {
+          "id": "audiocaps:107705",
+          "source_group": "youtube:x5cuQjOdM3E:30",
+          "base": 0.2545642266138188,
+          "candidate": -0.08563177276599686,
+          "delta": -0.34019599937981565
+        },
+        {
+          "id": "audiocaps:108742",
+          "source_group": "youtube:sYITalLZjj4:30",
+          "base": 0.17897486218675127,
+          "candidate": 0.19954662128762815,
+          "delta": 0.020571759100876885
+        },
+        {
+          "id": "audiocaps:107938",
+          "source_group": "youtube:uqFtmnhuqA8:30",
+          "base": 0.02889919241438695,
+          "candidate": 0.1371357738253545,
+          "delta": 0.10823658141096755
+        },
+        {
+          "id": "audiocaps:108516",
+          "source_group": "youtube:yPUYU6t3rwo:370",
+          "base": -0.18609864674052368,
+          "candidate": 0.03001582692334918,
+          "delta": 0.21611447366387285
+        },
+        {
+          "id": "audiocaps:108744",
+          "source_group": "youtube:sncRqQ67iJU:460",
+          "base": 0.29310871907152813,
+          "candidate": 0.05193240998123666,
+          "delta": -0.24117630909029147
+        },
+        {
+          "id": "audiocaps:107949",
+          "source_group": "youtube:tB7hWb9gTuQ:30",
+          "base": 0.3670609736928865,
+          "candidate": -0.0052927045252789545,
+          "delta": -0.37235367821816545
+        },
+        {
+          "id": "audiocaps:107677",
+          "source_group": "youtube:vdoxuJn9lTc:40",
+          "base": 0.16957354889857432,
+          "candidate": -0.07791538013859596,
+          "delta": -0.2474889290371703
+        },
+        {
+          "id": "audiocaps:108509",
+          "source_group": "youtube:vSeGhaZt-aI:50",
+          "base": -0.2105519896802023,
+          "candidate": -0.13387912437190835,
+          "delta": 0.07667286530829395
+        },
+        {
+          "id": "audiocaps:109276",
+          "source_group": "youtube:xOZfdgAgJ9o:40",
+          "base": 0.31787256147404025,
+          "candidate": 0.1287300639538446,
+          "delta": -0.18914249752019566
+        },
+        {
+          "id": "audiocaps:108319",
+          "source_group": "youtube:yFB25fqfU8I:300",
+          "base": -0.039819729544412596,
+          "candidate": 0.02353577699412697,
+          "delta": 0.06335550653853957
+        },
+        {
+          "id": "audiocaps:108398",
+          "source_group": "youtube:vlS6YMeWAPo:40",
+          "base": -0.09496093961476602,
+          "candidate": 0.2083190670614973,
+          "delta": 0.3032800066762633
+        },
+        {
+          "id": "audiocaps:107719",
+          "source_group": "youtube:tK4VlLsNxak:120",
+          "base": 0.16743777561775433,
+          "candidate": 0.3703849215024723,
+          "delta": 0.202947145884718
+        },
+        {
+          "id": "audiocaps:109009",
+          "source_group": "youtube:vimzuGQvdcU:30",
+          "base": 0.19767199987937664,
+          "candidate": 0.2072593473633879,
+          "delta": 0.009587347484011272
+        },
+        {
+          "id": "audiocaps:108808",
+          "source_group": "youtube:zfvPRf3ch_Y:290",
+          "base": 0.4586003569763704,
+          "candidate": 0.15981569532684964,
+          "delta": -0.2987846616495208
+        },
+        {
+          "id": "audiocaps:108840",
+          "source_group": "youtube:s59PfAghdkM:0",
+          "base": 0.008618123797025107,
+          "candidate": -0.10245107765566208,
+          "delta": -0.11106920145268719
+        },
+        {
+          "id": "audiocaps:107917",
+          "source_group": "youtube:zF_jIWfSD-4:410",
+          "base": -0.07510556236227031,
+          "candidate": 0.04650385449949796,
+          "delta": 0.12160941686176827
+        },
+        {
+          "id": "audiocaps:108538",
+          "source_group": "youtube:v5tqYBzowxI:4",
+          "base": -0.09871989397155692,
+          "candidate": -0.08508553759479599,
+          "delta": 0.013634356376760928
+        },
+        {
+          "id": "audiocaps:109743",
+          "source_group": "youtube:xfaoyyzw2WU:180",
+          "base": 0.3026364910682506,
+          "candidate": 0.11455895140131644,
+          "delta": -0.18807753966693413
+        },
+        {
+          "id": "audiocaps:108630",
+          "source_group": "youtube:z5iUE5h0EPs:30",
+          "base": -0.09707566690309877,
+          "candidate": -0.044010910094775285,
+          "delta": 0.05306475680832348
+        },
+        {
+          "id": "audiocaps:108368",
+          "source_group": "youtube:yW6FWLSLkx4:40",
+          "base": 0.2404625840380408,
+          "candidate": 0.4316695841277299,
+          "delta": 0.19120700008968908
+        },
+        {
+          "id": "audiocaps:108161",
+          "source_group": "youtube:xPiVrZL4qek:10",
+          "base": -0.04104765377682506,
+          "candidate": -0.07968880138641979,
+          "delta": -0.03864114760959473
+        },
+        {
+          "id": "audiocaps:109564",
+          "source_group": "youtube:sZvwOuuPGP0:50",
+          "base": 0.05830020232498898,
+          "candidate": 0.11393603021666532,
+          "delta": 0.055635827891676336
+        },
+        {
+          "id": "audiocaps:107873",
+          "source_group": "youtube:t69a8aRKhmc:30",
+          "base": -0.04693741450964042,
+          "candidate": 0.13706413565033684,
+          "delta": 0.18400155015997727
+        },
+        {
+          "id": "audiocaps:108635",
+          "source_group": "youtube:xmiUIOhtZyQ:60",
+          "base": 0.4194374465252312,
+          "candidate": 0.2858031060677531,
+          "delta": -0.13363434045747807
+        },
+        {
+          "id": "audiocaps:107907",
+          "source_group": "youtube:ryFDPxgDOGc:570",
+          "base": 0.25720988639791775,
+          "candidate": 0.4100578751890028,
+          "delta": 0.15284798879108502
+        },
+        {
+          "id": "audiocaps:109506",
+          "source_group": "youtube:vuUVPzd2FXw:160",
+          "base": -0.05985266578204926,
+          "candidate": -0.02455093696361767,
+          "delta": 0.03530172881843159
+        },
+        {
+          "id": "audiocaps:109016",
+          "source_group": "youtube:zk-xJGQU8-4:130",
+          "base": 0.46030179075927047,
+          "candidate": 0.04125099604162798,
+          "delta": -0.4190507947176425
+        },
+        {
+          "id": "audiocaps:96987",
+          "source_group": "youtube:vYkA3cfXp5Q:30",
+          "base": 0.11735570059571418,
+          "candidate": 0.09701330197346295,
+          "delta": -0.020342398622251234
+        },
+        {
+          "id": "audiocaps:107731",
+          "source_group": "youtube:yRx9txMcBl0:40",
+          "base": -0.1381581203761581,
+          "candidate": 0.04778941027586603,
+          "delta": 0.18594753065202413
+        },
+        {
+          "id": "audiocaps:109363",
+          "source_group": "youtube:sQGXqGcwOTc:3",
+          "base": -0.06539556262565058,
+          "candidate": -0.0076819403658830755,
+          "delta": 0.057713622259767505
+        },
+        {
+          "id": "audiocaps:109392",
+          "source_group": "youtube:ugHJF0hfYkg:10",
+          "base": 0.2294810573715393,
+          "candidate": 0.13256618907516354,
+          "delta": -0.09691486829637574
+        },
+        {
+          "id": "audiocaps:108390",
+          "source_group": "youtube:wqN6IIHw3po:30",
+          "base": 0.08675410717435404,
+          "candidate": 0.11151320994434698,
+          "delta": 0.024759102769992936
+        },
+        {
+          "id": "audiocaps:108184",
+          "source_group": "youtube:vJvryTwuAV8:16",
+          "base": 0.22621832029426767,
+          "candidate": 0.04325542567251222,
+          "delta": -0.18296289462175544
+        },
+        {
+          "id": "audiocaps:109734",
+          "source_group": "youtube:vms5XGTDVQc:220",
+          "base": 0.2699788144802572,
+          "candidate": 0.06296511099677013,
+          "delta": -0.20701370348348705
+        },
+        {
+          "id": "audiocaps:109110",
+          "source_group": "youtube:wjsXBsc7M40:10",
+          "base": 0.21011061461038621,
+          "candidate": 0.027399351239280067,
+          "delta": -0.18271126337110616
+        },
+        {
+          "id": "audiocaps:107915",
+          "source_group": "youtube:zjTG0gaGCUI:80",
+          "base": 0.09971600057123517,
+          "candidate": 0.12116235812825275,
+          "delta": 0.021446357557017584
+        },
+        {
+          "id": "audiocaps:108213",
+          "source_group": "youtube:tHyNqRyK34A:24",
+          "base": 0.09054998396814586,
+          "candidate": 0.15657816733187163,
+          "delta": 0.06602818336372578
+        },
+        {
+          "id": "audiocaps:108885",
+          "source_group": "youtube:xvDdE3zNf8Y:120",
+          "base": 0.13225933147972976,
+          "candidate": 0.06948555255866037,
+          "delta": -0.06277377892106939
+        },
+        {
+          "id": "audiocaps:108665",
+          "source_group": "youtube:zALy31PjDl0:21",
+          "base": 0.06911265711122073,
+          "candidate": 0.2942586591858425,
+          "delta": 0.22514600207462176
+        },
+        {
+          "id": "audiocaps:109746",
+          "source_group": "youtube:vH4z5OI5aNY:30",
+          "base": 0.21778155436867386,
+          "candidate": -0.11901075172439136,
+          "delta": -0.3367923060930652
+        },
+        {
+          "id": "audiocaps:109165",
+          "source_group": "youtube:wNZ5thZM7XU:20",
+          "base": -0.08732934912244904,
+          "candidate": 0.07333242199043695,
+          "delta": 0.160661771112886
+        },
+        {
+          "id": "audiocaps:94071",
+          "source_group": "youtube:tH17JPjDPnc:260",
+          "base": -0.04699660858891058,
+          "candidate": 0.011650149529569722,
+          "delta": 0.0586467581184803
+        },
+        {
+          "id": "audiocaps:109359",
+          "source_group": "youtube:u21-Z5gJCB8:30",
+          "base": 0.025046257099196938,
+          "candidate": -0.0941442145114808,
+          "delta": -0.11919047161067775
+        },
+        {
+          "id": "audiocaps:98672",
+          "source_group": "youtube:wnNNcxAPwGQ:0",
+          "base": -0.1262646344869253,
+          "candidate": 0.08760457584218374,
+          "delta": 0.21386921032910905
+        },
+        {
+          "id": "audiocaps:109117",
+          "source_group": "youtube:u5RmF3c3_Aw:60",
+          "base": -0.00820243884574831,
+          "candidate": 0.0304565147099272,
+          "delta": 0.03865895355567551
+        },
+        {
+          "id": "audiocaps:107674",
+          "source_group": "youtube:vD6lYD1l0BY:330",
+          "base": 0.2565776210848646,
+          "candidate": 0.20055982192409436,
+          "delta": -0.05601779916077024
+        },
+        {
+          "id": "audiocaps:107549",
+          "source_group": "youtube:sTpirNYo8vQ:30",
+          "base": -0.1079937267116243,
+          "candidate": -0.06913998369023924,
+          "delta": 0.03885374302138506
+        },
+        {
+          "id": "audiocaps:108004",
+          "source_group": "youtube:xBxDz0CFVn0:30",
+          "base": 0.31703349711739903,
+          "candidate": 0.16452681450373816,
+          "delta": -0.15250668261366088
+        },
+        {
+          "id": "audiocaps:109397",
+          "source_group": "youtube:uRExseg-0XI:210",
+          "base": 0.035440968196522725,
+          "candidate": 0.14975624326797157,
+          "delta": 0.11431527507144884
+        },
+        {
+          "id": "audiocaps:93280",
+          "source_group": "youtube:sdv_I1mHAsc:20",
+          "base": 0.07460988840320726,
+          "candidate": 0.12548682068820835,
+          "delta": 0.05087693228500109
+        },
+        {
+          "id": "audiocaps:107872",
+          "source_group": "youtube:wSV_hSdj0F0:10",
+          "base": -0.05076558062609746,
+          "candidate": 0.2023589179328083,
+          "delta": 0.2531244985589058
+        },
+        {
+          "id": "audiocaps:109733",
+          "source_group": "youtube:wnpJndXuxLc:50",
+          "base": 0.4038929166713884,
+          "candidate": -0.009781310746486468,
+          "delta": -0.41367422741787485
+        },
+        {
+          "id": "audiocaps:108313",
+          "source_group": "youtube:u6BnG6YZqJ4:0",
+          "base": 0.6103899919709133,
+          "candidate": 0.6578778184435857,
+          "delta": 0.04748782647267247
+        },
+        {
+          "id": "audiocaps:108296",
+          "source_group": "youtube:xjvTpk2Zpr8:70",
+          "base": 0.17061237583642413,
+          "candidate": 0.2551907160684228,
+          "delta": 0.08457834023199867
+        },
+        {
+          "id": "audiocaps:108399",
+          "source_group": "youtube:y2ZBGpgbhHM:30",
+          "base": -0.009839044749282346,
+          "candidate": -0.07942456472294901,
+          "delta": -0.06958551997366666
+        },
+        {
+          "id": "audiocaps:107479",
+          "source_group": "youtube:yI-KvObbDoY:260",
+          "base": 0.16972763857626394,
+          "candidate": 0.17743771980757161,
+          "delta": 0.007710081231307675
+        },
+        {
+          "id": "audiocaps:107802",
+          "source_group": "youtube:ylpYOorfH4o:410",
+          "base": 0.38137830517186194,
+          "candidate": 0.041547572413110544,
+          "delta": -0.3398307327587514
+        },
+        {
+          "id": "audiocaps:108461",
+          "source_group": "youtube:vbr9mHKc8WM:40",
+          "base": 0.335880640220657,
+          "candidate": 0.3091020712930162,
+          "delta": -0.0267785689276408
+        },
+        {
+          "id": "audiocaps:109428",
+          "source_group": "youtube:xO-Q2BlIIPU:30",
+          "base": 0.1088918345599591,
+          "candidate": 0.3268322279524985,
+          "delta": 0.2179403933925394
+        },
+        {
+          "id": "audiocaps:108639",
+          "source_group": "youtube:y8dSeubCN_I:4",
+          "base": 0.03522278650191123,
+          "candidate": 0.06125104535902007,
+          "delta": 0.02602825885710884
+        },
+        {
+          "id": "audiocaps:109368",
+          "source_group": "youtube:yNtRmrn0io8:210",
+          "base": 0.3539991763996081,
+          "candidate": 0.12424631333665455,
+          "delta": -0.22975286306295356
+        },
+        {
+          "id": "audiocaps:109501",
+          "source_group": "youtube:vKrYfzleLB8:110",
+          "base": 0.509740849122259,
+          "candidate": 0.1602363201503513,
+          "delta": -0.34950452897190776
+        },
+        {
+          "id": "audiocaps:108312",
+          "source_group": "youtube:vzxHnu-SFEw:80",
+          "base": 0.19727182428196008,
+          "candidate": 0.31612064752069025,
+          "delta": 0.11884882323873017
+        },
+        {
+          "id": "audiocaps:109470",
+          "source_group": "youtube:xM4joTqDVp4:160",
+          "base": 0.04181167826135158,
+          "candidate": -0.1694346349663911,
+          "delta": -0.21124631322774268
+        },
+        {
+          "id": "audiocaps:109536",
+          "source_group": "youtube:uP_Dn2BFTHk:140",
+          "base": -0.14347591620370118,
+          "candidate": 0.11012426381573728,
+          "delta": 0.25360018001943846
+        },
+        {
+          "id": "audiocaps:109657",
+          "source_group": "youtube:xC8kbrKJmco:0",
+          "base": 0.23540276301546012,
+          "candidate": 0.16779480544794365,
+          "delta": -0.06760795756751647
+        },
+        {
+          "id": "audiocaps:109775",
+          "source_group": "youtube:s-T9OVOiMLo:330",
+          "base": 0.006552502864491866,
+          "candidate": 0.3066096615076684,
+          "delta": 0.3000571586431765
+        },
+        {
+          "id": "audiocaps:109635",
+          "source_group": "youtube:wDVMhEdTiVw:30",
+          "base": -0.06683940082472435,
+          "candidate": 0.23450701752892952,
+          "delta": 0.3013464183536539
+        }
+      ]
+    },
+    "t2a_restore_aux_minus_base": {
+      "metric": "clap_nonfusion",
+      "pairs": 100,
+      "independent_groups": 100,
+      "seed": 260204683,
+      "mean_delta": -0.010700902535182896,
+      "ci95": [
+        -0.04558034872345024,
+        0.024264631298500424
+      ],
+      "scores": [
+        {
+          "id": "audiocaps:108798",
+          "source_group": "youtube:uzQnlJXBbOM:50",
+          "base": 0.08603048164829595,
+          "candidate": 0.27985794653792934,
+          "delta": 0.19382746488963337
+        },
+        {
+          "id": "audiocaps:109563",
+          "source_group": "youtube:s6DESzUTGjY:16",
+          "base": 0.21246996779328398,
+          "candidate": 0.21555006182979844,
+          "delta": 0.0030800940365144636
+        },
+        {
+          "id": "audiocaps:109335",
+          "source_group": "youtube:vBslzh7saPw:90",
+          "base": 0.2758926468984031,
+          "candidate": 0.22905330728776035,
+          "delta": -0.04683933961064274
+        },
+        {
+          "id": "audiocaps:108970",
+          "source_group": "youtube:sQwlkXjQabo:10",
+          "base": 0.35533876990855634,
+          "candidate": 0.21616728890790982,
+          "delta": -0.13917148100064652
+        },
+        {
+          "id": "audiocaps:107672",
+          "source_group": "youtube:sd7x_Vssqlw:50",
+          "base": -0.06784842312883534,
+          "candidate": 0.038790869959490624,
+          "delta": 0.10663929308832595
+        },
+        {
+          "id": "audiocaps:109238",
+          "source_group": "youtube:w5W_5Kqtc8E:100",
+          "base": 0.032883414340142525,
+          "candidate": 0.0466270698950383,
+          "delta": 0.013743655554895776
+        },
+        {
+          "id": "audiocaps:109732",
+          "source_group": "youtube:tOS_WIURC-4:0",
+          "base": 0.4165878852626486,
+          "candidate": 0.34935100652045775,
+          "delta": -0.06723687874219086
+        },
+        {
+          "id": "audiocaps:108799",
+          "source_group": "youtube:tDlfY3nmx1A:160",
+          "base": 0.08009623464713143,
+          "candidate": -0.06606714244692966,
+          "delta": -0.14616337709406108
+        },
+        {
+          "id": "audiocaps:107897",
+          "source_group": "youtube:yVPZ2MNWpms:0",
+          "base": 0.33043909374590447,
+          "candidate": 0.21450171757916187,
+          "delta": -0.1159373761667426
+        },
+        {
+          "id": "audiocaps:108570",
+          "source_group": "youtube:sa6TLVbooCc:240",
+          "base": 0.0034772622192521707,
+          "candidate": -0.10845802187866449,
+          "delta": -0.11193528409791666
+        },
+        {
+          "id": "audiocaps:108899",
+          "source_group": "youtube:yVumC9TGknc:30",
+          "base": 0.07789858254359541,
+          "candidate": 0.11112945205882512,
+          "delta": 0.0332308695152297
+        },
+        {
+          "id": "audiocaps:107628",
+          "source_group": "youtube:sMC07Ucy7kg:10",
+          "base": 0.06224804310257586,
+          "candidate": 0.4510417652386539,
+          "delta": 0.38879372213607805
+        },
+        {
+          "id": "audiocaps:108731",
+          "source_group": "youtube:spJCm8tD9Zo:90",
+          "base": 0.34458437654068214,
+          "candidate": 0.4204691297905091,
+          "delta": 0.07588475324982696
+        },
+        {
+          "id": "audiocaps:109422",
+          "source_group": "youtube:sSMl2vc3e_k:20",
+          "base": 0.42702357407237634,
+          "candidate": 0.1565096818101641,
+          "delta": -0.27051389226221223
+        },
+        {
+          "id": "audiocaps:108643",
+          "source_group": "youtube:tgbONvsP47Y:0",
+          "base": 0.23590586025753532,
+          "candidate": 0.24607090052336952,
+          "delta": 0.010165040265834202
+        },
+        {
+          "id": "audiocaps:109589",
+          "source_group": "youtube:sLkeqCDJIyw:120",
+          "base": 0.4645677881768457,
+          "candidate": 0.06941686081629461,
+          "delta": -0.3951509273605511
+        },
+        {
+          "id": "audiocaps:108150",
+          "source_group": "youtube:zj2R0XoFr5k:50",
+          "base": 0.25035295211884234,
+          "candidate": 0.20466455619893426,
+          "delta": -0.04568839591990809
+        },
+        {
+          "id": "audiocaps:99096",
+          "source_group": "youtube:x6ijhqRY38s:250",
+          "base": 0.13719047568358952,
+          "candidate": 0.1875843277873681,
+          "delta": 0.050393852103778586
+        },
+        {
+          "id": "audiocaps:108803",
+          "source_group": "youtube:wRV8yMk886E:0",
+          "base": 0.005140126055583215,
+          "candidate": 0.14285522685066046,
+          "delta": 0.13771510079507723
+        },
+        {
+          "id": "audiocaps:108451",
+          "source_group": "youtube:vr8ZXjEBhMQ:150",
+          "base": 0.21190883690067294,
+          "candidate": 0.28161668268003315,
+          "delta": 0.0697078457793602
+        },
+        {
+          "id": "audiocaps:108456",
+          "source_group": "youtube:vveS8HT7Uog:100",
+          "base": 0.02336007839927035,
+          "candidate": -0.1105820352081501,
+          "delta": -0.13394211360742045
+        },
+        {
+          "id": "audiocaps:109739",
+          "source_group": "youtube:wPz6QRAkEb4:60",
+          "base": -0.10762205033635631,
+          "candidate": 0.051094730916625614,
+          "delta": 0.15871678125298194
+        },
+        {
+          "id": "audiocaps:107555",
+          "source_group": "youtube:zNRCh_LjqcU:220",
+          "base": 0.17176465039494904,
+          "candidate": 0.34441241924156385,
+          "delta": 0.1726477688466148
+        },
+        {
+          "id": "audiocaps:108435",
+          "source_group": "youtube:sCeWURVHfOM:30",
+          "base": 0.3250023647775283,
+          "candidate": 0.3168016241840852,
+          "delta": -0.008200740593443112
+        },
+        {
+          "id": "audiocaps:109500",
+          "source_group": "youtube:w9lpbUn0hPc:30",
+          "base": 0.1546791444441607,
+          "candidate": -0.0541845876538295,
+          "delta": -0.2088637320979902
+        },
+        {
+          "id": "audiocaps:109272",
+          "source_group": "youtube:vz8868znkVQ:60",
+          "base": 0.10571011290722729,
+          "candidate": 0.04766766348902376,
+          "delta": -0.05804244941820353
+        },
+        {
+          "id": "audiocaps:107761",
+          "source_group": "youtube:uC9dtII1KDI:150",
+          "base": 0.15899648159399987,
+          "candidate": 0.10619549083933483,
+          "delta": -0.052800990754665045
+        },
+        {
+          "id": "audiocaps:109019",
+          "source_group": "youtube:sjlVMgdGSK0:30",
+          "base": 0.07677665167951854,
+          "candidate": 0.16700367301099492,
+          "delta": 0.09022702133147638
+        },
+        {
+          "id": "audiocaps:101323",
+          "source_group": "youtube:yswmmRZFItk:0",
+          "base": 0.26625558783241715,
+          "candidate": 0.2049254495909937,
+          "delta": -0.06133013824142344
+        },
+        {
+          "id": "audiocaps:108663",
+          "source_group": "youtube:s7knHCFW82w:30",
+          "base": 0.02654065325602409,
+          "candidate": 0.030578804446181867,
+          "delta": 0.004038151190157775
+        },
+        {
+          "id": "audiocaps:108216",
+          "source_group": "youtube:wTjoRj1se3U:390",
+          "base": 0.4788700685731962,
+          "candidate": 0.05604109354325038,
+          "delta": -0.4228289750299458
+        },
+        {
+          "id": "audiocaps:109574",
+          "source_group": "youtube:yDoT73BWsdA:10",
+          "base": 0.044825689799382624,
+          "candidate": 0.18402453903331925,
+          "delta": 0.13919884923393663
+        },
+        {
+          "id": "audiocaps:107705",
+          "source_group": "youtube:x5cuQjOdM3E:30",
+          "base": 0.2545642266138188,
+          "candidate": 0.24269430603534414,
+          "delta": -0.011869920578474635
+        },
+        {
+          "id": "audiocaps:108742",
+          "source_group": "youtube:sYITalLZjj4:30",
+          "base": 0.17897486218675127,
+          "candidate": 0.3029416740112035,
+          "delta": 0.12396681182445221
+        },
+        {
+          "id": "audiocaps:107938",
+          "source_group": "youtube:uqFtmnhuqA8:30",
+          "base": 0.02889919241438695,
+          "candidate": 0.40993967066797304,
+          "delta": 0.3810404782535861
+        },
+        {
+          "id": "audiocaps:108516",
+          "source_group": "youtube:yPUYU6t3rwo:370",
+          "base": -0.18609864674052368,
+          "candidate": -0.15059222790775245,
+          "delta": 0.035506418832771225
+        },
+        {
+          "id": "audiocaps:108744",
+          "source_group": "youtube:sncRqQ67iJU:460",
+          "base": 0.29310871907152813,
+          "candidate": 0.1066682191778022,
+          "delta": -0.18644049989372594
+        },
+        {
+          "id": "audiocaps:107949",
+          "source_group": "youtube:tB7hWb9gTuQ:30",
+          "base": 0.3670609736928865,
+          "candidate": 0.031182432842281307,
+          "delta": -0.3358785408506052
+        },
+        {
+          "id": "audiocaps:107677",
+          "source_group": "youtube:vdoxuJn9lTc:40",
+          "base": 0.16957354889857432,
+          "candidate": 0.1647146643847507,
+          "delta": -0.00485888451382363
+        },
+        {
+          "id": "audiocaps:108509",
+          "source_group": "youtube:vSeGhaZt-aI:50",
+          "base": -0.2105519896802023,
+          "candidate": -0.06303995010167103,
+          "delta": 0.14751203957853126
+        },
+        {
+          "id": "audiocaps:109276",
+          "source_group": "youtube:xOZfdgAgJ9o:40",
+          "base": 0.31787256147404025,
+          "candidate": 0.14883260321418673,
+          "delta": -0.16903995825985352
+        },
+        {
+          "id": "audiocaps:108319",
+          "source_group": "youtube:yFB25fqfU8I:300",
+          "base": -0.039819729544412596,
+          "candidate": -0.0985557284355939,
+          "delta": -0.05873599889118131
+        },
+        {
+          "id": "audiocaps:108398",
+          "source_group": "youtube:vlS6YMeWAPo:40",
+          "base": -0.09496093961476602,
+          "candidate": 0.19979443890405668,
+          "delta": 0.2947553785188227
+        },
+        {
+          "id": "audiocaps:107719",
+          "source_group": "youtube:tK4VlLsNxak:120",
+          "base": 0.16743777561775433,
+          "candidate": 0.2803965726166113,
+          "delta": 0.11295879699885694
+        },
+        {
+          "id": "audiocaps:109009",
+          "source_group": "youtube:vimzuGQvdcU:30",
+          "base": 0.19767199987937664,
+          "candidate": 0.4053165755420901,
+          "delta": 0.20764457566271347
+        },
+        {
+          "id": "audiocaps:108808",
+          "source_group": "youtube:zfvPRf3ch_Y:290",
+          "base": 0.4586003569763704,
+          "candidate": 0.247458270636457,
+          "delta": -0.2111420863399134
+        },
+        {
+          "id": "audiocaps:108840",
+          "source_group": "youtube:s59PfAghdkM:0",
+          "base": 0.008618123797025107,
+          "candidate": -0.06342660810416832,
+          "delta": -0.07204473190119343
+        },
+        {
+          "id": "audiocaps:107917",
+          "source_group": "youtube:zF_jIWfSD-4:410",
+          "base": -0.07510556236227031,
+          "candidate": 0.10909981702737186,
+          "delta": 0.18420537938964215
+        },
+        {
+          "id": "audiocaps:108538",
+          "source_group": "youtube:v5tqYBzowxI:4",
+          "base": -0.09871989397155692,
+          "candidate": 0.01601100260977248,
+          "delta": 0.1147308965813294
+        },
+        {
+          "id": "audiocaps:109743",
+          "source_group": "youtube:xfaoyyzw2WU:180",
+          "base": 0.3026364910682506,
+          "candidate": 0.08679461749578517,
+          "delta": -0.21584187357246543
+        },
+        {
+          "id": "audiocaps:108630",
+          "source_group": "youtube:z5iUE5h0EPs:30",
+          "base": -0.09707566690309877,
+          "candidate": -0.09901339046003779,
+          "delta": -0.001937723556939025
+        },
+        {
+          "id": "audiocaps:108368",
+          "source_group": "youtube:yW6FWLSLkx4:40",
+          "base": 0.2404625840380408,
+          "candidate": 0.4107783519321951,
+          "delta": 0.17031576789415429
+        },
+        {
+          "id": "audiocaps:108161",
+          "source_group": "youtube:xPiVrZL4qek:10",
+          "base": -0.04104765377682506,
+          "candidate": 0.1260635712269114,
+          "delta": 0.16711122500373646
+        },
+        {
+          "id": "audiocaps:109564",
+          "source_group": "youtube:sZvwOuuPGP0:50",
+          "base": 0.05830020232498898,
+          "candidate": 0.20769038248360394,
+          "delta": 0.14939018015861497
+        },
+        {
+          "id": "audiocaps:107873",
+          "source_group": "youtube:t69a8aRKhmc:30",
+          "base": -0.04693741450964042,
+          "candidate": 0.12210893855053943,
+          "delta": 0.16904635306017984
+        },
+        {
+          "id": "audiocaps:108635",
+          "source_group": "youtube:xmiUIOhtZyQ:60",
+          "base": 0.4194374465252312,
+          "candidate": 0.40478438185396726,
+          "delta": -0.014653064671263927
+        },
+        {
+          "id": "audiocaps:107907",
+          "source_group": "youtube:ryFDPxgDOGc:570",
+          "base": 0.25720988639791775,
+          "candidate": 0.0734811052408025,
+          "delta": -0.18372878115711527
+        },
+        {
+          "id": "audiocaps:109506",
+          "source_group": "youtube:vuUVPzd2FXw:160",
+          "base": -0.05985266578204926,
+          "candidate": -0.16872595419596967,
+          "delta": -0.10887328841392041
+        },
+        {
+          "id": "audiocaps:109016",
+          "source_group": "youtube:zk-xJGQU8-4:130",
+          "base": 0.46030179075927047,
+          "candidate": 0.05446259844316444,
+          "delta": -0.40583919231610605
+        },
+        {
+          "id": "audiocaps:96987",
+          "source_group": "youtube:vYkA3cfXp5Q:30",
+          "base": 0.11735570059571418,
+          "candidate": 0.09674877913790673,
+          "delta": -0.020606921457807445
+        },
+        {
+          "id": "audiocaps:107731",
+          "source_group": "youtube:yRx9txMcBl0:40",
+          "base": -0.1381581203761581,
+          "candidate": -0.06024131565921839,
+          "delta": 0.07791680471693971
+        },
+        {
+          "id": "audiocaps:109363",
+          "source_group": "youtube:sQGXqGcwOTc:3",
+          "base": -0.06539556262565058,
+          "candidate": -0.21420098650254776,
+          "delta": -0.14880542387689719
+        },
+        {
+          "id": "audiocaps:109392",
+          "source_group": "youtube:ugHJF0hfYkg:10",
+          "base": 0.2294810573715393,
+          "candidate": 0.36661922128765473,
+          "delta": 0.13713816391611544
+        },
+        {
+          "id": "audiocaps:108390",
+          "source_group": "youtube:wqN6IIHw3po:30",
+          "base": 0.08675410717435404,
+          "candidate": -0.004918011268614429,
+          "delta": -0.09167211844296846
+        },
+        {
+          "id": "audiocaps:108184",
+          "source_group": "youtube:vJvryTwuAV8:16",
+          "base": 0.22621832029426767,
+          "candidate": 0.2491024283687813,
+          "delta": 0.02288410807451363
+        },
+        {
+          "id": "audiocaps:109734",
+          "source_group": "youtube:vms5XGTDVQc:220",
+          "base": 0.2699788144802572,
+          "candidate": 0.15674599970922026,
+          "delta": -0.11323281477103692
+        },
+        {
+          "id": "audiocaps:109110",
+          "source_group": "youtube:wjsXBsc7M40:10",
+          "base": 0.21011061461038621,
+          "candidate": 0.2791926154708555,
+          "delta": 0.06908200086046928
+        },
+        {
+          "id": "audiocaps:107915",
+          "source_group": "youtube:zjTG0gaGCUI:80",
+          "base": 0.09971600057123517,
+          "candidate": 0.12090498427318808,
+          "delta": 0.021188983701952907
+        },
+        {
+          "id": "audiocaps:108213",
+          "source_group": "youtube:tHyNqRyK34A:24",
+          "base": 0.09054998396814586,
+          "candidate": 0.00869734666391739,
+          "delta": -0.08185263730422847
+        },
+        {
+          "id": "audiocaps:108885",
+          "source_group": "youtube:xvDdE3zNf8Y:120",
+          "base": 0.13225933147972976,
+          "candidate": 0.4301333898775872,
+          "delta": 0.2978740583978574
+        },
+        {
+          "id": "audiocaps:108665",
+          "source_group": "youtube:zALy31PjDl0:21",
+          "base": 0.06911265711122073,
+          "candidate": 0.09813619818597674,
+          "delta": 0.029023541074756007
+        },
+        {
+          "id": "audiocaps:109746",
+          "source_group": "youtube:vH4z5OI5aNY:30",
+          "base": 0.21778155436867386,
+          "candidate": -0.1528869013893179,
+          "delta": -0.3706684557579918
+        },
+        {
+          "id": "audiocaps:109165",
+          "source_group": "youtube:wNZ5thZM7XU:20",
+          "base": -0.08732934912244904,
+          "candidate": 0.03458333050071397,
+          "delta": 0.12191267962316302
+        },
+        {
+          "id": "audiocaps:94071",
+          "source_group": "youtube:tH17JPjDPnc:260",
+          "base": -0.04699660858891058,
+          "candidate": 0.21089805332191086,
+          "delta": 0.25789466191082144
+        },
+        {
+          "id": "audiocaps:109359",
+          "source_group": "youtube:u21-Z5gJCB8:30",
+          "base": 0.025046257099196938,
+          "candidate": 0.035041668889434247,
+          "delta": 0.009995411790237309
+        },
+        {
+          "id": "audiocaps:98672",
+          "source_group": "youtube:wnNNcxAPwGQ:0",
+          "base": -0.1262646344869253,
+          "candidate": 0.07773392825617034,
+          "delta": 0.20399856274309563
+        },
+        {
+          "id": "audiocaps:109117",
+          "source_group": "youtube:u5RmF3c3_Aw:60",
+          "base": -0.00820243884574831,
+          "candidate": 0.1794489835877504,
+          "delta": 0.18765142243349872
+        },
+        {
+          "id": "audiocaps:107674",
+          "source_group": "youtube:vD6lYD1l0BY:330",
+          "base": 0.2565776210848646,
+          "candidate": 0.05705130060050003,
+          "delta": -0.19952632048436456
+        },
+        {
+          "id": "audiocaps:107549",
+          "source_group": "youtube:sTpirNYo8vQ:30",
+          "base": -0.1079937267116243,
+          "candidate": -0.04316729301338819,
+          "delta": 0.06482643369823611
+        },
+        {
+          "id": "audiocaps:108004",
+          "source_group": "youtube:xBxDz0CFVn0:30",
+          "base": 0.31703349711739903,
+          "candidate": 0.05911316448794651,
+          "delta": -0.2579203326294525
+        },
+        {
+          "id": "audiocaps:109397",
+          "source_group": "youtube:uRExseg-0XI:210",
+          "base": 0.035440968196522725,
+          "candidate": 0.08043012359422687,
+          "delta": 0.04498915539770414
+        },
+        {
+          "id": "audiocaps:93280",
+          "source_group": "youtube:sdv_I1mHAsc:20",
+          "base": 0.07460988840320726,
+          "candidate": -0.09849142889051404,
+          "delta": -0.1731013172937213
+        },
+        {
+          "id": "audiocaps:107872",
+          "source_group": "youtube:wSV_hSdj0F0:10",
+          "base": -0.05076558062609746,
+          "candidate": -0.02455610887748872,
+          "delta": 0.026209471748608743
+        },
+        {
+          "id": "audiocaps:109733",
+          "source_group": "youtube:wnpJndXuxLc:50",
+          "base": 0.4038929166713884,
+          "candidate": -0.02008957022880762,
+          "delta": -0.423982486900196
+        },
+        {
+          "id": "audiocaps:108313",
+          "source_group": "youtube:u6BnG6YZqJ4:0",
+          "base": 0.6103899919709133,
+          "candidate": 0.5490685892897007,
+          "delta": -0.061321402681212556
+        },
+        {
+          "id": "audiocaps:108296",
+          "source_group": "youtube:xjvTpk2Zpr8:70",
+          "base": 0.17061237583642413,
+          "candidate": 0.20910019695132936,
+          "delta": 0.03848782111490523
+        },
+        {
+          "id": "audiocaps:108399",
+          "source_group": "youtube:y2ZBGpgbhHM:30",
+          "base": -0.009839044749282346,
+          "candidate": 0.07376847189569542,
+          "delta": 0.08360751664497777
+        },
+        {
+          "id": "audiocaps:107479",
+          "source_group": "youtube:yI-KvObbDoY:260",
+          "base": 0.16972763857626394,
+          "candidate": 0.3705698139096063,
+          "delta": 0.20084217533334237
+        },
+        {
+          "id": "audiocaps:107802",
+          "source_group": "youtube:ylpYOorfH4o:410",
+          "base": 0.38137830517186194,
+          "candidate": 0.3022241593942769,
+          "delta": -0.07915414577758506
+        },
+        {
+          "id": "audiocaps:108461",
+          "source_group": "youtube:vbr9mHKc8WM:40",
+          "base": 0.335880640220657,
+          "candidate": 0.404348731255669,
+          "delta": 0.068468091035012
+        },
+        {
+          "id": "audiocaps:109428",
+          "source_group": "youtube:xO-Q2BlIIPU:30",
+          "base": 0.1088918345599591,
+          "candidate": 0.29548152609587863,
+          "delta": 0.18658969153591953
+        },
+        {
+          "id": "audiocaps:108639",
+          "source_group": "youtube:y8dSeubCN_I:4",
+          "base": 0.03522278650191123,
+          "candidate": 0.03329949137378273,
+          "delta": -0.0019232951281284993
+        },
+        {
+          "id": "audiocaps:109368",
+          "source_group": "youtube:yNtRmrn0io8:210",
+          "base": 0.3539991763996081,
+          "candidate": 0.0008878243082782575,
+          "delta": -0.3531113520913298
+        },
+        {
+          "id": "audiocaps:109501",
+          "source_group": "youtube:vKrYfzleLB8:110",
+          "base": 0.509740849122259,
+          "candidate": 0.14594769400319396,
+          "delta": -0.36379315511906507
+        },
+        {
+          "id": "audiocaps:108312",
+          "source_group": "youtube:vzxHnu-SFEw:80",
+          "base": 0.19727182428196008,
+          "candidate": -0.012503928197277235,
+          "delta": -0.20977575247923733
+        },
+        {
+          "id": "audiocaps:109470",
+          "source_group": "youtube:xM4joTqDVp4:160",
+          "base": 0.04181167826135158,
+          "candidate": -0.2015037607133204,
+          "delta": -0.24331543897467198
+        },
+        {
+          "id": "audiocaps:109536",
+          "source_group": "youtube:uP_Dn2BFTHk:140",
+          "base": -0.14347591620370118,
+          "candidate": 0.1812120347180643,
+          "delta": 0.3246879509217655
+        },
+        {
+          "id": "audiocaps:109657",
+          "source_group": "youtube:xC8kbrKJmco:0",
+          "base": 0.23540276301546012,
+          "candidate": 0.24540560808304848,
+          "delta": 0.010002845067588362
+        },
+        {
+          "id": "audiocaps:109775",
+          "source_group": "youtube:s-T9OVOiMLo:330",
+          "base": 0.006552502864491866,
+          "candidate": 0.037031201298581826,
+          "delta": 0.03047869843408996
+        },
+        {
+          "id": "audiocaps:109635",
+          "source_group": "youtube:wDVMhEdTiVw:30",
+          "base": -0.06683940082472435,
+          "candidate": -0.09958046146125767,
+          "delta": -0.032741060636533315
+        }
+      ]
+    },
+    "t2a_restore_aux_minus_t2a": {
+      "metric": "clap_nonfusion",
+      "pairs": 100,
+      "independent_groups": 100,
+      "seed": 260204683,
+      "mean_delta": 0.006445163830718502,
+      "ci95": [
+        -0.024237270773829325,
+        0.0370770721177315
+      ],
+      "scores": [
+        {
+          "id": "audiocaps:108798",
+          "source_group": "youtube:uzQnlJXBbOM:50",
+          "base": -0.0003774567615715993,
+          "candidate": 0.27985794653792934,
+          "delta": 0.2802354032995009
+        },
+        {
+          "id": "audiocaps:109563",
+          "source_group": "youtube:s6DESzUTGjY:16",
+          "base": 0.33614467472210546,
+          "candidate": 0.21555006182979844,
+          "delta": -0.12059461289230702
+        },
+        {
+          "id": "audiocaps:109335",
+          "source_group": "youtube:vBslzh7saPw:90",
+          "base": 0.29736188191790286,
+          "candidate": 0.22905330728776035,
+          "delta": -0.0683085746301425
+        },
+        {
+          "id": "audiocaps:108970",
+          "source_group": "youtube:sQwlkXjQabo:10",
+          "base": 0.1731767786334163,
+          "candidate": 0.21616728890790982,
+          "delta": 0.04299051027449352
+        },
+        {
+          "id": "audiocaps:107672",
+          "source_group": "youtube:sd7x_Vssqlw:50",
+          "base": -0.12194389319610344,
+          "candidate": 0.038790869959490624,
+          "delta": 0.16073476315559407
+        },
+        {
+          "id": "audiocaps:109238",
+          "source_group": "youtube:w5W_5Kqtc8E:100",
+          "base": 0.07798916381286036,
+          "candidate": 0.0466270698950383,
+          "delta": -0.03136209391782206
+        },
+        {
+          "id": "audiocaps:109732",
+          "source_group": "youtube:tOS_WIURC-4:0",
+          "base": 0.416234943173069,
+          "candidate": 0.34935100652045775,
+          "delta": -0.06688393665261128
+        },
+        {
+          "id": "audiocaps:108799",
+          "source_group": "youtube:tDlfY3nmx1A:160",
+          "base": -0.10228316537795443,
+          "candidate": -0.06606714244692966,
+          "delta": 0.03621602293102477
+        },
+        {
+          "id": "audiocaps:107897",
+          "source_group": "youtube:yVPZ2MNWpms:0",
+          "base": 0.2577060954672583,
+          "candidate": 0.21450171757916187,
+          "delta": -0.043204377888096446
+        },
+        {
+          "id": "audiocaps:108570",
+          "source_group": "youtube:sa6TLVbooCc:240",
+          "base": -0.03604477405231732,
+          "candidate": -0.10845802187866449,
+          "delta": -0.07241324782634717
+        },
+        {
+          "id": "audiocaps:108899",
+          "source_group": "youtube:yVumC9TGknc:30",
+          "base": 0.2344262742576797,
+          "candidate": 0.11112945205882512,
+          "delta": -0.12329682219885459
+        },
+        {
+          "id": "audiocaps:107628",
+          "source_group": "youtube:sMC07Ucy7kg:10",
+          "base": 0.2536299597671316,
+          "candidate": 0.4510417652386539,
+          "delta": 0.19741180547152232
+        },
+        {
+          "id": "audiocaps:108731",
+          "source_group": "youtube:spJCm8tD9Zo:90",
+          "base": 0.2046452672699682,
+          "candidate": 0.4204691297905091,
+          "delta": 0.2158238625205409
+        },
+        {
+          "id": "audiocaps:109422",
+          "source_group": "youtube:sSMl2vc3e_k:20",
+          "base": 0.42256864990328996,
+          "candidate": 0.1565096818101641,
+          "delta": -0.2660589680931259
+        },
+        {
+          "id": "audiocaps:108643",
+          "source_group": "youtube:tgbONvsP47Y:0",
+          "base": 0.17234301339504574,
+          "candidate": 0.24607090052336952,
+          "delta": 0.07372788712832379
+        },
+        {
+          "id": "audiocaps:109589",
+          "source_group": "youtube:sLkeqCDJIyw:120",
+          "base": 0.33243633119549304,
+          "candidate": 0.06941686081629461,
+          "delta": -0.26301947037919843
+        },
+        {
+          "id": "audiocaps:108150",
+          "source_group": "youtube:zj2R0XoFr5k:50",
+          "base": 0.07074073204813018,
+          "candidate": 0.20466455619893426,
+          "delta": 0.13392382415080406
+        },
+        {
+          "id": "audiocaps:99096",
+          "source_group": "youtube:x6ijhqRY38s:250",
+          "base": 0.13595031961859855,
+          "candidate": 0.1875843277873681,
+          "delta": 0.05163400816876956
+        },
+        {
+          "id": "audiocaps:108803",
+          "source_group": "youtube:wRV8yMk886E:0",
+          "base": 0.2675338293191857,
+          "candidate": 0.14285522685066046,
+          "delta": -0.12467860246852522
+        },
+        {
+          "id": "audiocaps:108451",
+          "source_group": "youtube:vr8ZXjEBhMQ:150",
+          "base": 0.42556192028939094,
+          "candidate": 0.28161668268003315,
+          "delta": -0.1439452376093578
+        },
+        {
+          "id": "audiocaps:108456",
+          "source_group": "youtube:vveS8HT7Uog:100",
+          "base": 0.15841320336875087,
+          "candidate": -0.1105820352081501,
+          "delta": -0.268995238576901
+        },
+        {
+          "id": "audiocaps:109739",
+          "source_group": "youtube:wPz6QRAkEb4:60",
+          "base": 0.0794140391614955,
+          "candidate": 0.051094730916625614,
+          "delta": -0.02831930824486989
+        },
+        {
+          "id": "audiocaps:107555",
+          "source_group": "youtube:zNRCh_LjqcU:220",
+          "base": 0.20423835866057732,
+          "candidate": 0.34441241924156385,
+          "delta": 0.14017406058098653
+        },
+        {
+          "id": "audiocaps:108435",
+          "source_group": "youtube:sCeWURVHfOM:30",
+          "base": 0.06738607185456046,
+          "candidate": 0.3168016241840852,
+          "delta": 0.24941555232952473
+        },
+        {
+          "id": "audiocaps:109500",
+          "source_group": "youtube:w9lpbUn0hPc:30",
+          "base": 0.1751971085986172,
+          "candidate": -0.0541845876538295,
+          "delta": -0.2293816962524467
+        },
+        {
+          "id": "audiocaps:109272",
+          "source_group": "youtube:vz8868znkVQ:60",
+          "base": 0.10828656372868338,
+          "candidate": 0.04766766348902376,
+          "delta": -0.06061890023965962
+        },
+        {
+          "id": "audiocaps:107761",
+          "source_group": "youtube:uC9dtII1KDI:150",
+          "base": 0.20652898386335106,
+          "candidate": 0.10619549083933483,
+          "delta": -0.10033349302401623
+        },
+        {
+          "id": "audiocaps:109019",
+          "source_group": "youtube:sjlVMgdGSK0:30",
+          "base": 0.06762878457087178,
+          "candidate": 0.16700367301099492,
+          "delta": 0.09937488844012314
+        },
+        {
+          "id": "audiocaps:101323",
+          "source_group": "youtube:yswmmRZFItk:0",
+          "base": -0.011380297549636204,
+          "candidate": 0.2049254495909937,
+          "delta": 0.21630574714062992
+        },
+        {
+          "id": "audiocaps:108663",
+          "source_group": "youtube:s7knHCFW82w:30",
+          "base": 0.1320028726300952,
+          "candidate": 0.030578804446181867,
+          "delta": -0.10142406818391332
+        },
+        {
+          "id": "audiocaps:108216",
+          "source_group": "youtube:wTjoRj1se3U:390",
+          "base": -0.08817841277620439,
+          "candidate": 0.05604109354325038,
+          "delta": 0.14421950631945477
+        },
+        {
+          "id": "audiocaps:109574",
+          "source_group": "youtube:yDoT73BWsdA:10",
+          "base": 0.06451116847036506,
+          "candidate": 0.18402453903331925,
+          "delta": 0.11951337056295419
+        },
+        {
+          "id": "audiocaps:107705",
+          "source_group": "youtube:x5cuQjOdM3E:30",
+          "base": -0.08563177276599686,
+          "candidate": 0.24269430603534414,
+          "delta": 0.328326078801341
+        },
+        {
+          "id": "audiocaps:108742",
+          "source_group": "youtube:sYITalLZjj4:30",
+          "base": 0.19954662128762815,
+          "candidate": 0.3029416740112035,
+          "delta": 0.10339505272357533
+        },
+        {
+          "id": "audiocaps:107938",
+          "source_group": "youtube:uqFtmnhuqA8:30",
+          "base": 0.1371357738253545,
+          "candidate": 0.40993967066797304,
+          "delta": 0.2728038968426185
+        },
+        {
+          "id": "audiocaps:108516",
+          "source_group": "youtube:yPUYU6t3rwo:370",
+          "base": 0.03001582692334918,
+          "candidate": -0.15059222790775245,
+          "delta": -0.18060805483110162
+        },
+        {
+          "id": "audiocaps:108744",
+          "source_group": "youtube:sncRqQ67iJU:460",
+          "base": 0.05193240998123666,
+          "candidate": 0.1066682191778022,
+          "delta": 0.05473580919656554
+        },
+        {
+          "id": "audiocaps:107949",
+          "source_group": "youtube:tB7hWb9gTuQ:30",
+          "base": -0.0052927045252789545,
+          "candidate": 0.031182432842281307,
+          "delta": 0.036475137367560265
+        },
+        {
+          "id": "audiocaps:107677",
+          "source_group": "youtube:vdoxuJn9lTc:40",
+          "base": -0.07791538013859596,
+          "candidate": 0.1647146643847507,
+          "delta": 0.24263004452334663
+        },
+        {
+          "id": "audiocaps:108509",
+          "source_group": "youtube:vSeGhaZt-aI:50",
+          "base": -0.13387912437190835,
+          "candidate": -0.06303995010167103,
+          "delta": 0.07083917427023732
+        },
+        {
+          "id": "audiocaps:109276",
+          "source_group": "youtube:xOZfdgAgJ9o:40",
+          "base": 0.1287300639538446,
+          "candidate": 0.14883260321418673,
+          "delta": 0.02010253926034214
+        },
+        {
+          "id": "audiocaps:108319",
+          "source_group": "youtube:yFB25fqfU8I:300",
+          "base": 0.02353577699412697,
+          "candidate": -0.0985557284355939,
+          "delta": -0.12209150542972087
+        },
+        {
+          "id": "audiocaps:108398",
+          "source_group": "youtube:vlS6YMeWAPo:40",
+          "base": 0.2083190670614973,
+          "candidate": 0.19979443890405668,
+          "delta": -0.008524628157440622
+        },
+        {
+          "id": "audiocaps:107719",
+          "source_group": "youtube:tK4VlLsNxak:120",
+          "base": 0.3703849215024723,
+          "candidate": 0.2803965726166113,
+          "delta": -0.08998834888586105
+        },
+        {
+          "id": "audiocaps:109009",
+          "source_group": "youtube:vimzuGQvdcU:30",
+          "base": 0.2072593473633879,
+          "candidate": 0.4053165755420901,
+          "delta": 0.1980572281787022
+        },
+        {
+          "id": "audiocaps:108808",
+          "source_group": "youtube:zfvPRf3ch_Y:290",
+          "base": 0.15981569532684964,
+          "candidate": 0.247458270636457,
+          "delta": 0.08764257530960737
+        },
+        {
+          "id": "audiocaps:108840",
+          "source_group": "youtube:s59PfAghdkM:0",
+          "base": -0.10245107765566208,
+          "candidate": -0.06342660810416832,
+          "delta": 0.03902446955149376
+        },
+        {
+          "id": "audiocaps:107917",
+          "source_group": "youtube:zF_jIWfSD-4:410",
+          "base": 0.04650385449949796,
+          "candidate": 0.10909981702737186,
+          "delta": 0.06259596252787389
+        },
+        {
+          "id": "audiocaps:108538",
+          "source_group": "youtube:v5tqYBzowxI:4",
+          "base": -0.08508553759479599,
+          "candidate": 0.01601100260977248,
+          "delta": 0.10109654020456847
+        },
+        {
+          "id": "audiocaps:109743",
+          "source_group": "youtube:xfaoyyzw2WU:180",
+          "base": 0.11455895140131644,
+          "candidate": 0.08679461749578517,
+          "delta": -0.027764333905531277
+        },
+        {
+          "id": "audiocaps:108630",
+          "source_group": "youtube:z5iUE5h0EPs:30",
+          "base": -0.044010910094775285,
+          "candidate": -0.09901339046003779,
+          "delta": -0.05500248036526251
+        },
+        {
+          "id": "audiocaps:108368",
+          "source_group": "youtube:yW6FWLSLkx4:40",
+          "base": 0.4316695841277299,
+          "candidate": 0.4107783519321951,
+          "delta": -0.020891232195534792
+        },
+        {
+          "id": "audiocaps:108161",
+          "source_group": "youtube:xPiVrZL4qek:10",
+          "base": -0.07968880138641979,
+          "candidate": 0.1260635712269114,
+          "delta": 0.20575237261333118
+        },
+        {
+          "id": "audiocaps:109564",
+          "source_group": "youtube:sZvwOuuPGP0:50",
+          "base": 0.11393603021666532,
+          "candidate": 0.20769038248360394,
+          "delta": 0.09375435226693862
+        },
+        {
+          "id": "audiocaps:107873",
+          "source_group": "youtube:t69a8aRKhmc:30",
+          "base": 0.13706413565033684,
+          "candidate": 0.12210893855053943,
+          "delta": -0.01495519709979741
+        },
+        {
+          "id": "audiocaps:108635",
+          "source_group": "youtube:xmiUIOhtZyQ:60",
+          "base": 0.2858031060677531,
+          "candidate": 0.40478438185396726,
+          "delta": 0.11898127578621415
+        },
+        {
+          "id": "audiocaps:107907",
+          "source_group": "youtube:ryFDPxgDOGc:570",
+          "base": 0.4100578751890028,
+          "candidate": 0.0734811052408025,
+          "delta": -0.3365767699482003
+        },
+        {
+          "id": "audiocaps:109506",
+          "source_group": "youtube:vuUVPzd2FXw:160",
+          "base": -0.02455093696361767,
+          "candidate": -0.16872595419596967,
+          "delta": -0.144175017232352
+        },
+        {
+          "id": "audiocaps:109016",
+          "source_group": "youtube:zk-xJGQU8-4:130",
+          "base": 0.04125099604162798,
+          "candidate": 0.05446259844316444,
+          "delta": 0.01321160240153646
+        },
+        {
+          "id": "audiocaps:96987",
+          "source_group": "youtube:vYkA3cfXp5Q:30",
+          "base": 0.09701330197346295,
+          "candidate": 0.09674877913790673,
+          "delta": -0.0002645228355562107
+        },
+        {
+          "id": "audiocaps:107731",
+          "source_group": "youtube:yRx9txMcBl0:40",
+          "base": 0.04778941027586603,
+          "candidate": -0.06024131565921839,
+          "delta": -0.10803072593508442
+        },
+        {
+          "id": "audiocaps:109363",
+          "source_group": "youtube:sQGXqGcwOTc:3",
+          "base": -0.0076819403658830755,
+          "candidate": -0.21420098650254776,
+          "delta": -0.2065190461366647
+        },
+        {
+          "id": "audiocaps:109392",
+          "source_group": "youtube:ugHJF0hfYkg:10",
+          "base": 0.13256618907516354,
+          "candidate": 0.36661922128765473,
+          "delta": 0.23405303221249119
+        },
+        {
+          "id": "audiocaps:108390",
+          "source_group": "youtube:wqN6IIHw3po:30",
+          "base": 0.11151320994434698,
+          "candidate": -0.004918011268614429,
+          "delta": -0.1164312212129614
+        },
+        {
+          "id": "audiocaps:108184",
+          "source_group": "youtube:vJvryTwuAV8:16",
+          "base": 0.04325542567251222,
+          "candidate": 0.2491024283687813,
+          "delta": 0.20584700269626907
+        },
+        {
+          "id": "audiocaps:109734",
+          "source_group": "youtube:vms5XGTDVQc:220",
+          "base": 0.06296511099677013,
+          "candidate": 0.15674599970922026,
+          "delta": 0.09378088871245013
+        },
+        {
+          "id": "audiocaps:109110",
+          "source_group": "youtube:wjsXBsc7M40:10",
+          "base": 0.027399351239280067,
+          "candidate": 0.2791926154708555,
+          "delta": 0.25179326423157544
+        },
+        {
+          "id": "audiocaps:107915",
+          "source_group": "youtube:zjTG0gaGCUI:80",
+          "base": 0.12116235812825275,
+          "candidate": 0.12090498427318808,
+          "delta": -0.000257373855064677
+        },
+        {
+          "id": "audiocaps:108213",
+          "source_group": "youtube:tHyNqRyK34A:24",
+          "base": 0.15657816733187163,
+          "candidate": 0.00869734666391739,
+          "delta": -0.14788082066795424
+        },
+        {
+          "id": "audiocaps:108885",
+          "source_group": "youtube:xvDdE3zNf8Y:120",
+          "base": 0.06948555255866037,
+          "candidate": 0.4301333898775872,
+          "delta": 0.3606478373189268
+        },
+        {
+          "id": "audiocaps:108665",
+          "source_group": "youtube:zALy31PjDl0:21",
+          "base": 0.2942586591858425,
+          "candidate": 0.09813619818597674,
+          "delta": -0.19612246099986574
+        },
+        {
+          "id": "audiocaps:109746",
+          "source_group": "youtube:vH4z5OI5aNY:30",
+          "base": -0.11901075172439136,
+          "candidate": -0.1528869013893179,
+          "delta": -0.03387614966492654
+        },
+        {
+          "id": "audiocaps:109165",
+          "source_group": "youtube:wNZ5thZM7XU:20",
+          "base": 0.07333242199043695,
+          "candidate": 0.03458333050071397,
+          "delta": -0.03874909148972298
+        },
+        {
+          "id": "audiocaps:94071",
+          "source_group": "youtube:tH17JPjDPnc:260",
+          "base": 0.011650149529569722,
+          "candidate": 0.21089805332191086,
+          "delta": 0.19924790379234114
+        },
+        {
+          "id": "audiocaps:109359",
+          "source_group": "youtube:u21-Z5gJCB8:30",
+          "base": -0.0941442145114808,
+          "candidate": 0.035041668889434247,
+          "delta": 0.12918588340091505
+        },
+        {
+          "id": "audiocaps:98672",
+          "source_group": "youtube:wnNNcxAPwGQ:0",
+          "base": 0.08760457584218374,
+          "candidate": 0.07773392825617034,
+          "delta": -0.0098706475860134
+        },
+        {
+          "id": "audiocaps:109117",
+          "source_group": "youtube:u5RmF3c3_Aw:60",
+          "base": 0.0304565147099272,
+          "candidate": 0.1794489835877504,
+          "delta": 0.14899246887782322
+        },
+        {
+          "id": "audiocaps:107674",
+          "source_group": "youtube:vD6lYD1l0BY:330",
+          "base": 0.20055982192409436,
+          "candidate": 0.05705130060050003,
+          "delta": -0.14350852132359432
+        },
+        {
+          "id": "audiocaps:107549",
+          "source_group": "youtube:sTpirNYo8vQ:30",
+          "base": -0.06913998369023924,
+          "candidate": -0.04316729301338819,
+          "delta": 0.025972690676851054
+        },
+        {
+          "id": "audiocaps:108004",
+          "source_group": "youtube:xBxDz0CFVn0:30",
+          "base": 0.16452681450373816,
+          "candidate": 0.05911316448794651,
+          "delta": -0.10541365001579164
+        },
+        {
+          "id": "audiocaps:109397",
+          "source_group": "youtube:uRExseg-0XI:210",
+          "base": 0.14975624326797157,
+          "candidate": 0.08043012359422687,
+          "delta": -0.0693261196737447
+        },
+        {
+          "id": "audiocaps:93280",
+          "source_group": "youtube:sdv_I1mHAsc:20",
+          "base": 0.12548682068820835,
+          "candidate": -0.09849142889051404,
+          "delta": -0.2239782495787224
+        },
+        {
+          "id": "audiocaps:107872",
+          "source_group": "youtube:wSV_hSdj0F0:10",
+          "base": 0.2023589179328083,
+          "candidate": -0.02455610887748872,
+          "delta": -0.22691502681029702
+        },
+        {
+          "id": "audiocaps:109733",
+          "source_group": "youtube:wnpJndXuxLc:50",
+          "base": -0.009781310746486468,
+          "candidate": -0.02008957022880762,
+          "delta": -0.010308259482321152
+        },
+        {
+          "id": "audiocaps:108313",
+          "source_group": "youtube:u6BnG6YZqJ4:0",
+          "base": 0.6578778184435857,
+          "candidate": 0.5490685892897007,
+          "delta": -0.10880922915388502
+        },
+        {
+          "id": "audiocaps:108296",
+          "source_group": "youtube:xjvTpk2Zpr8:70",
+          "base": 0.2551907160684228,
+          "candidate": 0.20910019695132936,
+          "delta": -0.04609051911709344
+        },
+        {
+          "id": "audiocaps:108399",
+          "source_group": "youtube:y2ZBGpgbhHM:30",
+          "base": -0.07942456472294901,
+          "candidate": 0.07376847189569542,
+          "delta": 0.15319303661864442
+        },
+        {
+          "id": "audiocaps:107479",
+          "source_group": "youtube:yI-KvObbDoY:260",
+          "base": 0.17743771980757161,
+          "candidate": 0.3705698139096063,
+          "delta": 0.1931320941020347
+        },
+        {
+          "id": "audiocaps:107802",
+          "source_group": "youtube:ylpYOorfH4o:410",
+          "base": 0.041547572413110544,
+          "candidate": 0.3022241593942769,
+          "delta": 0.26067658698116636
+        },
+        {
+          "id": "audiocaps:108461",
+          "source_group": "youtube:vbr9mHKc8WM:40",
+          "base": 0.3091020712930162,
+          "candidate": 0.404348731255669,
+          "delta": 0.0952466599626528
+        },
+        {
+          "id": "audiocaps:109428",
+          "source_group": "youtube:xO-Q2BlIIPU:30",
+          "base": 0.3268322279524985,
+          "candidate": 0.29548152609587863,
+          "delta": -0.03135070185661987
+        },
+        {
+          "id": "audiocaps:108639",
+          "source_group": "youtube:y8dSeubCN_I:4",
+          "base": 0.06125104535902007,
+          "candidate": 0.03329949137378273,
+          "delta": -0.02795155398523734
+        },
+        {
+          "id": "audiocaps:109368",
+          "source_group": "youtube:yNtRmrn0io8:210",
+          "base": 0.12424631333665455,
+          "candidate": 0.0008878243082782575,
+          "delta": -0.12335848902837629
+        },
+        {
+          "id": "audiocaps:109501",
+          "source_group": "youtube:vKrYfzleLB8:110",
+          "base": 0.1602363201503513,
+          "candidate": 0.14594769400319396,
+          "delta": -0.01428862614715734
+        },
+        {
+          "id": "audiocaps:108312",
+          "source_group": "youtube:vzxHnu-SFEw:80",
+          "base": 0.31612064752069025,
+          "candidate": -0.012503928197277235,
+          "delta": -0.3286245757179675
+        },
+        {
+          "id": "audiocaps:109470",
+          "source_group": "youtube:xM4joTqDVp4:160",
+          "base": -0.1694346349663911,
+          "candidate": -0.2015037607133204,
+          "delta": -0.0320691257469293
+        },
+        {
+          "id": "audiocaps:109536",
+          "source_group": "youtube:uP_Dn2BFTHk:140",
+          "base": 0.11012426381573728,
+          "candidate": 0.1812120347180643,
+          "delta": 0.07108777090232701
+        },
+        {
+          "id": "audiocaps:109657",
+          "source_group": "youtube:xC8kbrKJmco:0",
+          "base": 0.16779480544794365,
+          "candidate": 0.24540560808304848,
+          "delta": 0.07761080263510484
+        },
+        {
+          "id": "audiocaps:109775",
+          "source_group": "youtube:s-T9OVOiMLo:330",
+          "base": 0.3066096615076684,
+          "candidate": 0.037031201298581826,
+          "delta": -0.26957846020908655
+        },
+        {
+          "id": "audiocaps:109635",
+          "source_group": "youtube:wDVMhEdTiVw:30",
+          "base": 0.23450701752892952,
+          "candidate": -0.09958046146125767,
+          "delta": -0.3340874789901872
+        }
+      ]
+    }
+  }
+}

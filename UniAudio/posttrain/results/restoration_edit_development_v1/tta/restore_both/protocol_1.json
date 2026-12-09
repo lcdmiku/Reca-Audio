@@ -1,0 +1,14 @@
+{
+  "arm": "restore_both",
+  "upstream": "dea57db2ee7cc5416dc5ef4f8ce08eb923a0a61c",
+  "base_sha256": "2f71136c7410e3958bc32abe7f82854f36f874a06f3fcd7a4a1eb84aa1801330",
+  "generation_sha256": "21a646f38f2f0b1a5b9e63dd5bb54f350e93beac57204b9ba6a9c59911e219c2",
+  "tta_sha256": "5d32ca1482f520add67d14dc50a5f04a09a6b977d7ee45a41bda27a25840ded7",
+  "edit_sha256": "86898317aa67a7c04ee5badb3b25509189de0e0ea9a8b38261ac884e0648476a",
+  "cfg": 1.0,
+  "topk": 50,
+  "temperature": 0.9,
+  "dtype": "float16",
+  "max_tta_reconstruction_frames": 125,
+  "edit_max_frames": 500
+}

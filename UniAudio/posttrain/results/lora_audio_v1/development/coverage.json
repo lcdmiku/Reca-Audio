@@ -1,0 +1,50 @@
+{
+  "base": {
+    "rows": 100,
+    "ar_ok": 100,
+    "audio_ok": 100,
+    "failure_ids": [],
+    "reason_eos": 100,
+    "reconstruction_eos": 5,
+    "reason_invalid_samples": 0,
+    "reconstruction_invalid_samples": 0,
+    "mean_reason_frames": 118.03,
+    "mean_reconstruction_frames": 124.35
+  },
+  "reca": {
+    "rows": 100,
+    "ar_ok": 100,
+    "audio_ok": 100,
+    "failure_ids": [],
+    "reason_eos": 100,
+    "reconstruction_eos": 2,
+    "reason_invalid_samples": 0,
+    "reconstruction_invalid_samples": 0,
+    "mean_reason_frames": 119.79,
+    "mean_reconstruction_frames": 124.48
+  },
+  "t2a": {
+    "rows": 100,
+    "ar_ok": 100,
+    "audio_ok": 100,
+    "failure_ids": [],
+    "reason_eos": 100,
+    "reconstruction_eos": 6,
+    "reason_invalid_samples": 0,
+    "reconstruction_invalid_samples": 0,
+    "mean_reason_frames": 54.11,
+    "mean_reconstruction_frames": 124.77
+  },
+  "mix": {
+    "rows": 100,
+    "ar_ok": 100,
+    "audio_ok": 100,
+    "failure_ids": [],
+    "reason_eos": 100,
+    "reconstruction_eos": 7,
+    "reason_invalid_samples": 0,
+    "reconstruction_invalid_samples": 0,
+    "mean_reason_frames": 106.31,
+    "mean_reconstruction_frames": 123.04
+  }
+}

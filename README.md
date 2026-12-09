@@ -47,6 +47,10 @@ separately; it is not another training process.
 
 全部数字与协议说明见 **[docs/result.md](docs/result.md)**。
 
+## UniAudio 2.0 实验
+
+UniAudio 2.0 的冻结基线、跨模态诊断和生成侧后训练记录见 [UniAudio/README.md](UniAudio/README.md)。最近一轮比较了原生 T2A 与相同 T2A 曝光加低通恢复辅助监督，使用 AudioCaps 与 MMAE 开发集。训练和配对评测协议见 [后训练报告](UniAudio/posttrain/protocol.md#保留-t2a-曝光的恢复辅助损失对照)。
+
 ---
 
 ## 快速开始（服务器）

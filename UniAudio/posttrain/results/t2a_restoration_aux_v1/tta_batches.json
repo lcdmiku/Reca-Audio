@@ -1,0 +1,11 @@
+{
+  "world_size": 4,
+  "effective_batch": 8,
+  "t2a_exposures": 2048,
+  "rank_sha256": [
+    "2e2750ffb017b57ef0ed044cf39e4041ffb8da4581937cd349f84af7e6895eeb",
+    "ee149ac72969e230d4669af040cae54ccffebd7331a4e752370535e788c0f90e",
+    "34cfaea9441b1892cf3fee490f737b719fc258c30409e320a1db3653f123771d",
+    "6044d5d8fdfc5319c4c7ab5d48723016c1a3eec484ac87bd09cb4be35a22684f"
+  ]
+}

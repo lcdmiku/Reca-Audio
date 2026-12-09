@@ -1,0 +1,611 @@
+{
+  "world_size": 8,
+  "micro_batch_per_rank": 1,
+  "exposures": 64,
+  "successful_updates": 8,
+  "resume_update": 0,
+  "updates_this_process": 8,
+  "training_protocol": {
+    "world_size": 8,
+    "total_updates": 8,
+    "layout": "full_shard/use_orig_params/block_wrap",
+    "upstream": "dea57db2ee7cc5416dc5ef4f8ce08eb923a0a61c",
+    "base_sha256": "2f71136c7410e3958bc32abe7f82854f36f874a06f3fcd7a4a1eb84aa1801330",
+    "codec_sha256": "bbbf67435108466f7f36fd098238372148d5cb8d4e10e615a6ed83da1f1a9f45",
+    "manifest_sha256": "d61dc30ae8fe85cc8d9a74519b259bf06772155db6468969b81aae8fedc66428",
+    "config_sha256": "e0501123a254dddc65f3099434977478f9ec7263cc2bd8d060d6c2d8f44f56a5",
+    "token_files_sha256": "43258953f8ab5becbf2dfad9f1594a0bc36d6068f447e877d244da55aa97b200",
+    "trainable_counts": {
+      "audio_generation_expert": 201341952,
+      "projection": 6291456,
+      "decoder": 243288064,
+      "audio_head": 201785344
+    },
+    "lr": 2e-05,
+    "optimizer": "adamw/fp32/foreach_false",
+    "seed": 26061207
+  },
+  "condition": "ReCA / true Reasoning to Reconstruction",
+  "lr": 2e-05,
+  "torch_version": "2.6.0+cu124",
+  "upstream": "dea57db2ee7cc5416dc5ef4f8ce08eb923a0a61c",
+  "base_sha256": "2f71136c7410e3958bc32abe7f82854f36f874a06f3fcd7a4a1eb84aa1801330",
+  "codec_sha256": "bbbf67435108466f7f36fd098238372148d5cb8d4e10e615a6ed83da1f1a9f45",
+  "manifest_sha256": "d61dc30ae8fe85cc8d9a74519b259bf06772155db6468969b81aae8fedc66428",
+  "trainable_counts": {
+    "audio_generation_expert": 201341952,
+    "projection": 6291456,
+    "decoder": 243288064,
+    "audio_head": 201785344
+  },
+  "frozen_counts": {
+    "backbone_excluding_text_embedding": 3212749824,
+    "text_embedding": 394002432,
+    "audio_embeddings": 302678016,
+    "audio_understanding_expert": 302011392
+  },
+  "scope_audit": {
+    "audio_generation_expert": {
+      "grad_l2_after_clip": 0.7677119291733967,
+      "delta_l2": 0.9575879907780319,
+      "nonzero_gradient_entries": 201340605,
+      "changed_entries": 201340021
+    },
+    "projection": {
+      "grad_l2_after_clip": 0.21762888133525848,
+      "delta_l2": 0.16527898609638214,
+      "nonzero_gradient_entries": 6291404,
+      "changed_entries": 6291407
+    },
+    "decoder": {
+      "grad_l2_after_clip": 0.5959384055713056,
+      "delta_l2": 0.9790415320684309,
+      "nonzero_gradient_entries": 243285792,
+      "changed_entries": 243285697
+    },
+    "audio_head": {
+      "grad_l2_after_clip": 0.09007351892707419,
+      "delta_l2": 0.9651103235337122,
+      "nonzero_gradient_entries": 198840925,
+      "changed_entries": 201781729
+    }
+  },
+  "steps": [
+    {
+      "update": 1,
+      "supervised_reconstruction_tokens": 8152,
+      "reconstruction_nll": 9.324964109651006,
+      "gradient_norm_before_clip": 89.77904510498047,
+      "scale": 128.0
+    },
+    {
+      "update": 2,
+      "supervised_reconstruction_tokens": 8112,
+      "reconstruction_nll": 7.472242306440305,
+      "gradient_norm_before_clip": 11.70718002319336,
+      "scale": 128.0
+    },
+    {
+      "update": 3,
+      "supervised_reconstruction_tokens": 8120,
+      "reconstruction_nll": 7.727167259178725,
+      "gradient_norm_before_clip": 8.73522663116455,
+      "scale": 128.0
+    },
+    {
+      "update": 4,
+      "supervised_reconstruction_tokens": 8192,
+      "reconstruction_nll": 7.231659173965454,
+      "gradient_norm_before_clip": 9.098873138427734,
+      "scale": 128.0
+    },
+    {
+      "update": 5,
+      "supervised_reconstruction_tokens": 8192,
+      "reconstruction_nll": 7.218995451927185,
+      "gradient_norm_before_clip": 6.884514808654785,
+      "scale": 128.0
+    },
+    {
+      "update": 6,
+      "supervised_reconstruction_tokens": 8152,
+      "reconstruction_nll": 7.34086134202113,
+      "gradient_norm_before_clip": 6.129851818084717,
+      "scale": 128.0
+    },
+    {
+      "update": 7,
+      "supervised_reconstruction_tokens": 8192,
+      "reconstruction_nll": 7.317436635494232,
+      "gradient_norm_before_clip": 7.3316426277160645,
+      "scale": 128.0
+    },
+    {
+      "update": 8,
+      "supervised_reconstruction_tokens": 7552,
+      "reconstruction_nll": 7.021424180370266,
+      "gradient_norm_before_clip": 7.338749885559082,
+      "scale": 128.0
+    }
+  ],
+  "ranks": [
+    {
+      "rank": 0,
+      "gpu": "Tesla V100-SXM2-32GB",
+      "samples": [
+        "8517",
+        "7429",
+        "101455",
+        "100271",
+        "26942",
+        "35511",
+        "35137",
+        "33812"
+      ],
+      "frozen_sha256_before": {
+        "backbone_excluding_text_embedding": "3971eece19c8eb047f8e859c6cffdc4d632a7c4930904dd17b049d7d9e3488a7",
+        "text_embedding": "f5eb10ca563a595c23989394f9944c0e6851fc4ab550483aeba3187b3bc5f7ed",
+        "audio_embeddings": "c33fe976e0674e40a40adf8491bad49ed68cd8cc95ab5e8ebf358e07c79b870d",
+        "audio_understanding_expert": "11f3b2c1cb721d2de0d2f11adede4af3640ccfacc7a1db392d96983cac16c6ac"
+      },
+      "frozen_sha256_after": {
+        "backbone_excluding_text_embedding": "3971eece19c8eb047f8e859c6cffdc4d632a7c4930904dd17b049d7d9e3488a7",
+        "text_embedding": "f5eb10ca563a595c23989394f9944c0e6851fc4ab550483aeba3187b3bc5f7ed",
+        "audio_embeddings": "c33fe976e0674e40a40adf8491bad49ed68cd8cc95ab5e8ebf358e07c79b870d",
+        "audio_understanding_expert": "11f3b2c1cb721d2de0d2f11adede4af3640ccfacc7a1db392d96983cac16c6ac"
+      },
+      "frozen_gradients": 0,
+      "trainable_sha256_after": {
+        "audio_generation_expert": "8ba1b837343e0cfe8417b7f2b649c647496b8e4098fb86693c936502f8d0f291",
+        "projection": "01f2a99bbe760bc60578310c3a55477ddb9d6b2736f50e64c2afc538c9043f3e",
+        "decoder": "d64f823921dabaf5ba6c2d31a353b1f53e78b4c2d4dfba290c4ffa0b2080288d",
+        "audio_head": "f657701241f8490d4232d227626757cfffacd38b7b9152f6a1a840e466c5701b"
+      },
+      "optimizer_sha256_after": {
+        "audio_generation_expert": "6ef5a78479c31ddd325271ed09035f7c179c827e1d3af674d47e311be6584563",
+        "decoder": "45b09bac97854911698fd130747bd7a601cc38be5509fd05733c9c63ced724d3",
+        "audio_head/step": "a896fcd3a9ebc6dc6e3e6a5b4c19065c978f13aec6b7641c3963e893eee0d3d3",
+        "audio_head/exp_avg": "35efadc0858f904e63ddef5eb4f352982a40bbb95791e526958de26541ed6802",
+        "audio_head/exp_avg_sq": "2277da0fba138e98d290a76a28fbef49d9b05f7656844a3d79736fd2422fbc96"
+      },
+      "scaler_state_after": {
+        "scale": 128.0,
+        "growth_factor": 2.0,
+        "backoff_factor": 0.5,
+        "growth_interval": 2000,
+        "_growth_tracker": 8
+      },
+      "peak_load_allocated": 20717244416,
+      "peak_train_allocated": 11882167808,
+      "peak_train_reserved": 15007219712,
+      "load_seconds": 110.76420222097659
+    },
+    {
+      "rank": 1,
+      "gpu": "Tesla V100-SXM2-32GB",
+      "samples": [
+        "49640",
+        "100819",
+        "8354",
+        "1735",
+        "90801",
+        "1651",
+        "23722",
+        "87117"
+      ],
+      "frozen_sha256_before": {
+        "backbone_excluding_text_embedding": "3971eece19c8eb047f8e859c6cffdc4d632a7c4930904dd17b049d7d9e3488a7",
+        "text_embedding": "f5eb10ca563a595c23989394f9944c0e6851fc4ab550483aeba3187b3bc5f7ed",
+        "audio_embeddings": "c33fe976e0674e40a40adf8491bad49ed68cd8cc95ab5e8ebf358e07c79b870d",
+        "audio_understanding_expert": "11f3b2c1cb721d2de0d2f11adede4af3640ccfacc7a1db392d96983cac16c6ac"
+      },
+      "frozen_sha256_after": {
+        "backbone_excluding_text_embedding": "3971eece19c8eb047f8e859c6cffdc4d632a7c4930904dd17b049d7d9e3488a7",
+        "text_embedding": "f5eb10ca563a595c23989394f9944c0e6851fc4ab550483aeba3187b3bc5f7ed",
+        "audio_embeddings": "c33fe976e0674e40a40adf8491bad49ed68cd8cc95ab5e8ebf358e07c79b870d",
+        "audio_understanding_expert": "11f3b2c1cb721d2de0d2f11adede4af3640ccfacc7a1db392d96983cac16c6ac"
+      },
+      "frozen_gradients": 0,
+      "trainable_sha256_after": {
+        "audio_generation_expert": "1712f71ca8c1c0974cb00326846b13e924a418bc19b222c01e73f8d93051385c",
+        "projection": "01f2a99bbe760bc60578310c3a55477ddb9d6b2736f50e64c2afc538c9043f3e",
+        "decoder": "260bd4e6ddc01ffa3d23dda7623e39d2066027f11c31c926f0c05400ccdb5c11",
+        "audio_head": "62fcb440e2cbd90f5eb3bbbaa57b5d878055e268c84a6234843cd7e20a825800"
+      },
+      "optimizer_sha256_after": {
+        "audio_generation_expert": "6ecb44393f9c962d9c19801aff3304859b268bda24ea2feb86ec21006ed671b6",
+        "decoder": "480f573054b505a671795394f7c4e76f9bdbce9c83f1a5a5c899469dc8ce28ca",
+        "audio_head/step": "a896fcd3a9ebc6dc6e3e6a5b4c19065c978f13aec6b7641c3963e893eee0d3d3",
+        "audio_head/exp_avg": "6b6c195e980e5c49cd4b701aeaf9a23a87ef8f5e9f7a4174521d145d2979dc2f",
+        "audio_head/exp_avg_sq": "c65e1b280c4ecd8245c7fb238c1ecc5ce1e60aef6a8825473c37e60672361867"
+      },
+      "scaler_state_after": {
+        "scale": 128.0,
+        "growth_factor": 2.0,
+        "backoff_factor": 0.5,
+        "growth_interval": 2000,
+        "_growth_tracker": 8
+      },
+      "peak_load_allocated": 20717244416,
+      "peak_train_allocated": 11885903872,
+      "peak_train_reserved": 14979956736,
+      "load_seconds": 109.51906295897788
+    },
+    {
+      "rank": 2,
+      "gpu": "Tesla V100-SXM2-32GB",
+      "samples": [
+        "18606",
+        "42195",
+        "5524",
+        "5237",
+        "13872",
+        "100482",
+        "63018",
+        "30373"
+      ],
+      "frozen_sha256_before": {
+        "backbone_excluding_text_embedding": "3971eece19c8eb047f8e859c6cffdc4d632a7c4930904dd17b049d7d9e3488a7",
+        "text_embedding": "f5eb10ca563a595c23989394f9944c0e6851fc4ab550483aeba3187b3bc5f7ed",
+        "audio_embeddings": "c33fe976e0674e40a40adf8491bad49ed68cd8cc95ab5e8ebf358e07c79b870d",
+        "audio_understanding_expert": "11f3b2c1cb721d2de0d2f11adede4af3640ccfacc7a1db392d96983cac16c6ac"
+      },
+      "frozen_sha256_after": {
+        "backbone_excluding_text_embedding": "3971eece19c8eb047f8e859c6cffdc4d632a7c4930904dd17b049d7d9e3488a7",
+        "text_embedding": "f5eb10ca563a595c23989394f9944c0e6851fc4ab550483aeba3187b3bc5f7ed",
+        "audio_embeddings": "c33fe976e0674e40a40adf8491bad49ed68cd8cc95ab5e8ebf358e07c79b870d",
+        "audio_understanding_expert": "11f3b2c1cb721d2de0d2f11adede4af3640ccfacc7a1db392d96983cac16c6ac"
+      },
+      "frozen_gradients": 0,
+      "trainable_sha256_after": {
+        "audio_generation_expert": "cccfc110fd7ef366e6d8fb4f5467db951bca6f8203e1508d9a4de02c30e308a2",
+        "projection": "01f2a99bbe760bc60578310c3a55477ddb9d6b2736f50e64c2afc538c9043f3e",
+        "decoder": "53c36ea7a743bcd341b1b430e4fc581996367986253e74332348e95ffa492bc3",
+        "audio_head": "92b7e1edd3afedfa689fe189051a8931973a04911be6b808fa0c5abe6ec349b4"
+      },
+      "optimizer_sha256_after": {
+        "audio_generation_expert": "3cb0bd4cbdd57c1eb4da50bfc7bef9a3095425c736645318413b63bda5c946c2",
+        "decoder": "e728f92edae3fc998e850e7e91a6cdd3f49a6860138d2f4daec55ec2905555a3",
+        "audio_head/step": "a896fcd3a9ebc6dc6e3e6a5b4c19065c978f13aec6b7641c3963e893eee0d3d3",
+        "audio_head/exp_avg": "5e0e9b64865426865deeb9e0975926ecabd75f69c44f5ec574e59d8cd0f015c8",
+        "audio_head/exp_avg_sq": "b3b0b962f68eea42a8e5a7a42366a0ccc65344351e5a209b87b89f43e5f3dc58"
+      },
+      "scaler_state_after": {
+        "scale": 128.0,
+        "growth_factor": 2.0,
+        "backoff_factor": 0.5,
+        "growth_interval": 2000,
+        "_growth_tracker": 8
+      },
+      "peak_load_allocated": 20717244416,
+      "peak_train_allocated": 11883230720,
+      "peak_train_reserved": 15097397248,
+      "load_seconds": 110.8857763359847
+    },
+    {
+      "rank": 3,
+      "gpu": "Tesla V100-SXM2-32GB",
+      "samples": [
+        "2794",
+        "32398",
+        "65938",
+        "6396",
+        "65889",
+        "71670",
+        "86806",
+        "70828"
+      ],
+      "frozen_sha256_before": {
+        "backbone_excluding_text_embedding": "3971eece19c8eb047f8e859c6cffdc4d632a7c4930904dd17b049d7d9e3488a7",
+        "text_embedding": "f5eb10ca563a595c23989394f9944c0e6851fc4ab550483aeba3187b3bc5f7ed",
+        "audio_embeddings": "c33fe976e0674e40a40adf8491bad49ed68cd8cc95ab5e8ebf358e07c79b870d",
+        "audio_understanding_expert": "11f3b2c1cb721d2de0d2f11adede4af3640ccfacc7a1db392d96983cac16c6ac"
+      },
+      "frozen_sha256_after": {
+        "backbone_excluding_text_embedding": "3971eece19c8eb047f8e859c6cffdc4d632a7c4930904dd17b049d7d9e3488a7",
+        "text_embedding": "f5eb10ca563a595c23989394f9944c0e6851fc4ab550483aeba3187b3bc5f7ed",
+        "audio_embeddings": "c33fe976e0674e40a40adf8491bad49ed68cd8cc95ab5e8ebf358e07c79b870d",
+        "audio_understanding_expert": "11f3b2c1cb721d2de0d2f11adede4af3640ccfacc7a1db392d96983cac16c6ac"
+      },
+      "frozen_gradients": 0,
+      "trainable_sha256_after": {
+        "audio_generation_expert": "60fe738f1eb96a1a375cccd0bdc5e2962e2c3caa8d072fc96a2617a166bf99bb",
+        "projection": "01f2a99bbe760bc60578310c3a55477ddb9d6b2736f50e64c2afc538c9043f3e",
+        "decoder": "c6ac4e6b0ad5191abd03d482867a00ae0b6bbe2fb8c91bb97b1744efda16b84e",
+        "audio_head": "0fd84795c56463b21048e08e32e34c73fc81752ede622390068463e26092636f"
+      },
+      "optimizer_sha256_after": {
+        "audio_generation_expert": "5f11c603736aa1375261169078d2181d50635532dd306d36f4a063a647668951",
+        "decoder": "f2418d8803284b770f8e86fe3fb87fb34de19adc2b18eedaa0f5ebca4d821794",
+        "audio_head/step": "a896fcd3a9ebc6dc6e3e6a5b4c19065c978f13aec6b7641c3963e893eee0d3d3",
+        "audio_head/exp_avg": "98b8c22f315ecaba95b0a8d10a2eed408a57c92e26ff9e2d2073e9d38f93b796",
+        "audio_head/exp_avg_sq": "dfe58682f4970704b76eecfe4fb1f6238ff122c2fccd1e2b575ddcaec78c7165"
+      },
+      "scaler_state_after": {
+        "scale": 128.0,
+        "growth_factor": 2.0,
+        "backoff_factor": 0.5,
+        "growth_interval": 2000,
+        "_growth_tracker": 8
+      },
+      "peak_load_allocated": 20717244416,
+      "peak_train_allocated": 11877390848,
+      "peak_train_reserved": 15017705472,
+      "load_seconds": 110.916026573017
+    },
+    {
+      "rank": 4,
+      "gpu": "Tesla V100-SXM2-32GB",
+      "samples": [
+        "7000",
+        "63803",
+        "15315",
+        "24190",
+        "28783",
+        "96057",
+        "30749",
+        "413"
+      ],
+      "frozen_sha256_before": {
+        "backbone_excluding_text_embedding": "3971eece19c8eb047f8e859c6cffdc4d632a7c4930904dd17b049d7d9e3488a7",
+        "text_embedding": "f5eb10ca563a595c23989394f9944c0e6851fc4ab550483aeba3187b3bc5f7ed",
+        "audio_embeddings": "c33fe976e0674e40a40adf8491bad49ed68cd8cc95ab5e8ebf358e07c79b870d",
+        "audio_understanding_expert": "11f3b2c1cb721d2de0d2f11adede4af3640ccfacc7a1db392d96983cac16c6ac"
+      },
+      "frozen_sha256_after": {
+        "backbone_excluding_text_embedding": "3971eece19c8eb047f8e859c6cffdc4d632a7c4930904dd17b049d7d9e3488a7",
+        "text_embedding": "f5eb10ca563a595c23989394f9944c0e6851fc4ab550483aeba3187b3bc5f7ed",
+        "audio_embeddings": "c33fe976e0674e40a40adf8491bad49ed68cd8cc95ab5e8ebf358e07c79b870d",
+        "audio_understanding_expert": "11f3b2c1cb721d2de0d2f11adede4af3640ccfacc7a1db392d96983cac16c6ac"
+      },
+      "frozen_gradients": 0,
+      "trainable_sha256_after": {
+        "audio_generation_expert": "044c93dcb7767df1810fb2d9d68411e7ffc2545e17dc2871c3073253b9d9fc84",
+        "projection": "01f2a99bbe760bc60578310c3a55477ddb9d6b2736f50e64c2afc538c9043f3e",
+        "decoder": "a8db4d3ee0c792cd69c5087f1082bb4223b03a369f2b4cb6d2c348494003a227",
+        "audio_head": "4e2d3bf3504d6128670320bda8e33f336c759d4530362cd2b708e9d098f5a746"
+      },
+      "optimizer_sha256_after": {
+        "audio_generation_expert": "afab3c2e377e721ad71531fc1234c8a61bdc8105ad845dd79fed6cc2fa1e6fa6",
+        "decoder": "1bcf27d68b34f926b45ea2abf50a126f252921169995c4dc6082f297d028573f",
+        "audio_head/step": "a896fcd3a9ebc6dc6e3e6a5b4c19065c978f13aec6b7641c3963e893eee0d3d3",
+        "audio_head/exp_avg": "d0858ed92bdac281f62245fd5908a7842e2fc9c5327736378dfa0fbed7fa0b05",
+        "audio_head/exp_avg_sq": "905639389d8a5421d1e873feb3d076905670f1226382bcfbe65eaa9a30958943"
+      },
+      "scaler_state_after": {
+        "scale": 128.0,
+        "growth_factor": 2.0,
+        "backoff_factor": 0.5,
+        "growth_interval": 2000,
+        "_growth_tracker": 8
+      },
+      "peak_load_allocated": 20717244416,
+      "peak_train_allocated": 11883232256,
+      "peak_train_reserved": 15086911488,
+      "load_seconds": 108.79204877000302
+    },
+    {
+      "rank": 5,
+      "gpu": "Tesla V100-SXM2-32GB",
+      "samples": [
+        "13723",
+        "61685",
+        "9427",
+        "55248",
+        "740",
+        "2418",
+        "10961",
+        "8020"
+      ],
+      "frozen_sha256_before": {
+        "backbone_excluding_text_embedding": "3971eece19c8eb047f8e859c6cffdc4d632a7c4930904dd17b049d7d9e3488a7",
+        "text_embedding": "f5eb10ca563a595c23989394f9944c0e6851fc4ab550483aeba3187b3bc5f7ed",
+        "audio_embeddings": "c33fe976e0674e40a40adf8491bad49ed68cd8cc95ab5e8ebf358e07c79b870d",
+        "audio_understanding_expert": "11f3b2c1cb721d2de0d2f11adede4af3640ccfacc7a1db392d96983cac16c6ac"
+      },
+      "frozen_sha256_after": {
+        "backbone_excluding_text_embedding": "3971eece19c8eb047f8e859c6cffdc4d632a7c4930904dd17b049d7d9e3488a7",
+        "text_embedding": "f5eb10ca563a595c23989394f9944c0e6851fc4ab550483aeba3187b3bc5f7ed",
+        "audio_embeddings": "c33fe976e0674e40a40adf8491bad49ed68cd8cc95ab5e8ebf358e07c79b870d",
+        "audio_understanding_expert": "11f3b2c1cb721d2de0d2f11adede4af3640ccfacc7a1db392d96983cac16c6ac"
+      },
+      "frozen_gradients": 0,
+      "trainable_sha256_after": {
+        "audio_generation_expert": "24325d0dffad348a01dd29062c7e01365ec21ddc71538141e444f28c46b6856f",
+        "projection": "01f2a99bbe760bc60578310c3a55477ddb9d6b2736f50e64c2afc538c9043f3e",
+        "decoder": "53fe965d43c7a885f7eac9461e69b0103d680eab8c2fb6f0408d1248e7fd116a",
+        "audio_head": "23a8607aa09b92feb2be485954f21cd07b6a632bfa714be499313cbb72e97119"
+      },
+      "optimizer_sha256_after": {
+        "audio_generation_expert": "e1a92ff3b79972e7363816b62d3d69bb060855d7693e1f476a9b01e22aae50a4",
+        "decoder": "c1cc8fe02343d457229ce902b6681812921a4f0e76a071afab7593ea100f8633",
+        "audio_head/step": "a896fcd3a9ebc6dc6e3e6a5b4c19065c978f13aec6b7641c3963e893eee0d3d3",
+        "audio_head/exp_avg": "c3f4f2240edd6e4057730fa56672502d780561e75b700311237df7308b4a5f87",
+        "audio_head/exp_avg_sq": "3dbb203f697576031fead40fb26330f1a888ee483e0cd66360b028ad2243c98e"
+      },
+      "scaler_state_after": {
+        "scale": 128.0,
+        "growth_factor": 2.0,
+        "backoff_factor": 0.5,
+        "growth_interval": 2000,
+        "_growth_tracker": 8
+      },
+      "peak_load_allocated": 20717244416,
+      "peak_train_allocated": 11881837568,
+      "peak_train_reserved": 14898167808,
+      "load_seconds": 107.92286436900031
+    },
+    {
+      "rank": 6,
+      "gpu": "Tesla V100-SXM2-32GB",
+      "samples": [
+        "17546",
+        "15947",
+        "15482",
+        "15420",
+        "49163",
+        "21931",
+        "20049",
+        "78799"
+      ],
+      "frozen_sha256_before": {
+        "backbone_excluding_text_embedding": "3971eece19c8eb047f8e859c6cffdc4d632a7c4930904dd17b049d7d9e3488a7",
+        "text_embedding": "f5eb10ca563a595c23989394f9944c0e6851fc4ab550483aeba3187b3bc5f7ed",
+        "audio_embeddings": "c33fe976e0674e40a40adf8491bad49ed68cd8cc95ab5e8ebf358e07c79b870d",
+        "audio_understanding_expert": "11f3b2c1cb721d2de0d2f11adede4af3640ccfacc7a1db392d96983cac16c6ac"
+      },
+      "frozen_sha256_after": {
+        "backbone_excluding_text_embedding": "3971eece19c8eb047f8e859c6cffdc4d632a7c4930904dd17b049d7d9e3488a7",
+        "text_embedding": "f5eb10ca563a595c23989394f9944c0e6851fc4ab550483aeba3187b3bc5f7ed",
+        "audio_embeddings": "c33fe976e0674e40a40adf8491bad49ed68cd8cc95ab5e8ebf358e07c79b870d",
+        "audio_understanding_expert": "11f3b2c1cb721d2de0d2f11adede4af3640ccfacc7a1db392d96983cac16c6ac"
+      },
+      "frozen_gradients": 0,
+      "trainable_sha256_after": {
+        "audio_generation_expert": "32b38a1f60c2043796141e2fd498282191bc931ba5efe1cd2a61300311337a5c",
+        "projection": "01f2a99bbe760bc60578310c3a55477ddb9d6b2736f50e64c2afc538c9043f3e",
+        "decoder": "1b81efdab2b2e4afaa0c2945b9f20b498fb3e561745f60b6fb6f3184ff180fd2",
+        "audio_head": "533effa2225f837eb9c74d15339340c4fe1b67581f7f311366956a4c65f3247c"
+      },
+      "optimizer_sha256_after": {
+        "audio_generation_expert": "5c9d678cccc2de3bccb26f89bc3cf62915fde35ad2785b44a3ff1ed16f86c6a3",
+        "decoder": "4e1dedad907b6e15ec284b13e38fa8aa3da5b469f3efff959d76705cbb253553",
+        "audio_head/step": "a896fcd3a9ebc6dc6e3e6a5b4c19065c978f13aec6b7641c3963e893eee0d3d3",
+        "audio_head/exp_avg": "8bcb60cc0a60acd1b4a0ae2fb80219194dce9dd53363caf9238be2266716dd3b",
+        "audio_head/exp_avg_sq": "796e64578694b547713772b87b25f9b9bc49d88d88ed8da0c8b8f00359412653"
+      },
+      "scaler_state_after": {
+        "scale": 128.0,
+        "growth_factor": 2.0,
+        "backoff_factor": 0.5,
+        "growth_interval": 2000,
+        "_growth_tracker": 8
+      },
+      "peak_load_allocated": 20717244416,
+      "peak_train_allocated": 11883232256,
+      "peak_train_reserved": 15086911488,
+      "load_seconds": 110.04677367900149
+    },
+    {
+      "rank": 7,
+      "gpu": "Tesla V100-SXM2-32GB",
+      "samples": [
+        "47781",
+        "82165",
+        "17472",
+        "10850",
+        "101228",
+        "2411",
+        "50874",
+        "1097"
+      ],
+      "frozen_sha256_before": {
+        "backbone_excluding_text_embedding": "3971eece19c8eb047f8e859c6cffdc4d632a7c4930904dd17b049d7d9e3488a7",
+        "text_embedding": "f5eb10ca563a595c23989394f9944c0e6851fc4ab550483aeba3187b3bc5f7ed",
+        "audio_embeddings": "c33fe976e0674e40a40adf8491bad49ed68cd8cc95ab5e8ebf358e07c79b870d",
+        "audio_understanding_expert": "11f3b2c1cb721d2de0d2f11adede4af3640ccfacc7a1db392d96983cac16c6ac"
+      },
+      "frozen_sha256_after": {
+        "backbone_excluding_text_embedding": "3971eece19c8eb047f8e859c6cffdc4d632a7c4930904dd17b049d7d9e3488a7",
+        "text_embedding": "f5eb10ca563a595c23989394f9944c0e6851fc4ab550483aeba3187b3bc5f7ed",
+        "audio_embeddings": "c33fe976e0674e40a40adf8491bad49ed68cd8cc95ab5e8ebf358e07c79b870d",
+        "audio_understanding_expert": "11f3b2c1cb721d2de0d2f11adede4af3640ccfacc7a1db392d96983cac16c6ac"
+      },
+      "frozen_gradients": 0,
+      "trainable_sha256_after": {
+        "audio_generation_expert": "3c3425b2183fd81f28ec7dc702dfb1917791585221fe7501026fe842ccc4a1be",
+        "projection": "882e8eba016deeb1f2efadbf5572a3d4e508b8a7e4c8f26751118d49fd06214d",
+        "decoder": "99967bc7505ec3151eeb67e64a88db398b7868ee0288090873ba37ac96a4ea7c",
+        "audio_head": "0bdddb69c3efa24a073a84aa7cd658d9a04cbd205f4cc2e247df774c8f398922"
+      },
+      "optimizer_sha256_after": {
+        "audio_generation_expert": "12edbce945b27f14f50310bbee66c545d7c8c9443217fe0c3d94edcbdd12e344",
+        "projection": "dfa08ee1f7e734b2174287dbeef9608471a8bb4c18122708085db0127208837b",
+        "decoder": "c951524ee5d0eed4d9ffc4d70a62baafc84eddcd403d38bb79a227dd93779083",
+        "audio_head/step": "a896fcd3a9ebc6dc6e3e6a5b4c19065c978f13aec6b7641c3963e893eee0d3d3",
+        "audio_head/exp_avg": "63cfd624ed0abf8206ed451074eec2ba7539e320c88540b403e5d49d13b47d64",
+        "audio_head/exp_avg_sq": "4b626ef9eaf88b93aaadb292c8a3d4d0d4144b7e55585d3f633a9e94c96fc48b"
+      },
+      "scaler_state_after": {
+        "scale": 128.0,
+        "growth_factor": 2.0,
+        "backoff_factor": 0.5,
+        "growth_interval": 2000,
+        "_growth_tracker": 8
+      },
+      "peak_load_allocated": 20717244416,
+      "peak_train_allocated": 11885331968,
+      "peak_train_reserved": 14933819392,
+      "load_seconds": 110.92027938098181
+    }
+  ],
+  "ordered_sample_ids": [
+    "8517",
+    "49640",
+    "18606",
+    "2794",
+    "7000",
+    "13723",
+    "17546",
+    "47781",
+    "7429",
+    "100819",
+    "42195",
+    "32398",
+    "63803",
+    "61685",
+    "15947",
+    "82165",
+    "101455",
+    "8354",
+    "5524",
+    "65938",
+    "15315",
+    "9427",
+    "15482",
+    "17472",
+    "100271",
+    "1735",
+    "5237",
+    "6396",
+    "24190",
+    "55248",
+    "15420",
+    "10850",
+    "26942",
+    "90801",
+    "13872",
+    "65889",
+    "28783",
+    "740",
+    "49163",
+    "101228",
+    "35511",
+    "1651",
+    "100482",
+    "71670",
+    "96057",
+    "2418",
+    "21931",
+    "2411",
+    "35137",
+    "23722",
+    "63018",
+    "86806",
+    "30749",
+    "10961",
+    "20049",
+    "50874",
+    "33812",
+    "87117",
+    "30373",
+    "70828",
+    "413",
+    "8020",
+    "78799",
+    "1097"
+  ],
+  "replicated_fp16_frozen_bytes": 8422883328,
+  "sharded_fp32_model_grad_adam_bytes_per_rank": 1305413632.0,
+  "wall_seconds": 146.78961335198255
+}

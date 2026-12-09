@@ -1,0 +1,39 @@
+{
+  "rows": 20,
+  "official_metadata_sha256": "933e235a46c3409277d26234daeee27d18c42aafc6190b497d35eb4463607ae0",
+  "metadata_revision": "65c06372aa3f4bfd5a6131be0078de10377200a0",
+  "dataset_revision": "9c5de09799dcabe124f62bc8dd4e5f936709608f",
+  "seed": 260607229,
+  "audio_root": "/dev/shm/uniaudio_mmae.K5r1L5ix/dataset",
+  "operation_counts": {
+    "alteration": 3,
+    "background change": 3,
+    "extraction": 3,
+    "foreground change": 3,
+    "removal": 3,
+    "replacement": 3,
+    "addition": 2
+  },
+  "duration_filter_seconds": [
+    0.5,
+    20
+  ],
+  "duration_filtered": [
+    {
+      "id": "69e898013a050f39ac55bf11",
+      "seconds": 29.93199546485261,
+      "reason": "duration_filter"
+    },
+    {
+      "id": "69e898013a050f39ac55bf46",
+      "seconds": 27.877,
+      "reason": "duration_filter"
+    }
+  ],
+  "min_source_seconds": 1.643,
+  "max_source_seconds": 16.515,
+  "files": {
+    "editor.jsonl": "2cabd389b54dbe9e0510789839ae5396859a1143a4a03c77c44a0b1b7b7f5200",
+    "judge_meta.json": "41ea871b6f442bfc1a2bbd453980af107bf5027646d7fca1e93eac64a248b31b"
+  }
+}

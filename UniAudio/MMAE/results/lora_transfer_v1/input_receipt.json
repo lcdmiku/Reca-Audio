@@ -1,0 +1,94 @@
+{
+  "previous_dir": "/home/linchudeng/Reca-Audio/UniAudio/mmae/sound_single_smoke_v1",
+  "rows": 20,
+  "metadata_sha256": "41ea871b6f442bfc1a2bbd453980af107bf5027646d7fca1e93eac64a248b31b",
+  "previous_manifest": "2cabd389b54dbe9e0510789839ae5396859a1143a4a03c77c44a0b1b7b7f5200",
+  "source_tokens": {
+    "69e897fbf1844435bec75f33": {
+      "reason": "7fdca273e35d19d9ca3245a76ed9470fdcac43d5e1e5a159f992c3576b2a999b",
+      "semantic": "9b7024ec841fc94ffa7cc9bf67255f93c2d6db229a7ad195d2c928350751d5f3"
+    },
+    "69e8981d1b20a5f95709b3c7": {
+      "reason": "3e4d7b84f509a28741b06bd11bd6da643b9266f8da6ee07068cd7c33cab833c5",
+      "semantic": "21bc568ce509795e1f7fdeb3feac0eb6cf2567f392b37ccfa697444d79d45df3"
+    },
+    "69e897fc1e675a73b8e1a41c": {
+      "reason": "12c2a288ef5986cd2c03a80b727d682eef7fc193b70d916d19b6b0a25eac811c",
+      "semantic": "d68d86fe5fec64344be1af86d2fbd52c40089ad3f9d405144186bcca3ac209fd"
+    },
+    "69e898073a050f39ac560854": {
+      "reason": "b955eb0fb05a6e853f2fde33de4045b8de365cae9ac3438d70364427438dd911",
+      "semantic": "4298afe9237cc37f3a0a668ce743f857461d32b75f54f8b03f1eaa7e802b59be"
+    },
+    "69e89817910050e59546144f": {
+      "reason": "078751150add6ae8cc7b170f36db146449521e222e74fed4b7072011b9debf16",
+      "semantic": "93e04293b0156ec5deefaf416a269bc346a0d3f07435c313052e850147f424cd"
+    },
+    "69e898101e675a73b8e1dbfb": {
+      "reason": "359e712844486559323274e951ac439de2ee6b3494dda14577ff822b23231597",
+      "semantic": "0ad7abccf72ae6c2f5aa3332432cf40844a8dc37af39fcc701dca5648262a98e"
+    },
+    "69e89820f1844435bec80853": {
+      "reason": "7bf687361eaf67c4d75d95b65ef3afb6e4d85e5921fcf143321c932634a4b48c",
+      "semantic": "3500e2df8b1a7ef921f6daec84e805e4d68261a09a45e919b4d7cbc7bb3353d2"
+    },
+    "69e8981f6508941e55c185e2": {
+      "reason": "4a2f1298827a1fca0aae6ace84f03f68740759ea808fd3810afdd2e1a96bb8b2",
+      "semantic": "93795138b2afeb2eedb78b8b2a9b6aaa74642a240f7ba7250cf31e679b7d0333"
+    },
+    "69e898013a050f39ac55bf19": {
+      "reason": "c8322c8ec8e58626e7a7fb30357d82dfeac80e83895df3ea6d4209df176a2002",
+      "semantic": "4290e3ac97ee31e620c9fad89b173690cf26dfdd34336929c6d1030a4d84ceb5"
+    },
+    "69e8980ebd490e32ff0d6843": {
+      "reason": "6b23887d3fe4bab21271d3265daa34602287e8b660b31f305b1b2adc717af4b6",
+      "semantic": "fa2da0148d0b115d5825c47c817bcd38f239328c511b54677c4347f17d00283b"
+    },
+    "69e89817910050e59546140e": {
+      "reason": "8df971aa83d7386421bfc8d810b341a49656d64c8fa857f3ac800320ded5cba4",
+      "semantic": "41b9b4f326128fdef4337002c81214e429e25db7be8ff45f5bb1e6e63149d537"
+    },
+    "69e898101e675a73b8e1dc4b": {
+      "reason": "3c32112d81963b39b1d4c3a5b74014d98d9691f096c6d2309417c8ccc08e5b71",
+      "semantic": "1babc3a97acd62a86e03d8f294a7f4663879902984a4b16fbddffce1068c2885"
+    },
+    "69e8980c910050e59545dd0f": {
+      "reason": "dc832795897f3b892d7fa34eedd720648691a0a876dd41f8db1873785b94090a",
+      "semantic": "3488ec4c2cedda2be632ce74483645776417355b04491882bae42f7d9adfb3e9"
+    },
+    "69e8980ebd490e32ff0d685f": {
+      "reason": "b239b52bd8ae3050deb63529e798b048a26fa3eb35977d4e5cce711c746bc3ef",
+      "semantic": "da0e2049f2eef8a806a1b12b39e163bd03444c2a54d91fece2ebc506111e5e6b"
+    },
+    "69e8981b3a050f39ac56940b": {
+      "reason": "50f9235e1fd8d857312c295d6fb2f5f778878e77223d6dd53dd7a47ead40cb9e",
+      "semantic": "3d84ac2aa3cbe0428c24586d30a6aa7c0b781cc14b270e17c5298f1e193ac503"
+    },
+    "69e898093a050f39ac564711": {
+      "reason": "485e3fdb0c0d92ac239e76689ec174c6305e2e13420a9b7c2e50d30dc96c61be",
+      "semantic": "d380a658d8c0c52898f28385ad69e1438b90565b26cef7332e94ccf780799933"
+    },
+    "69e89805bd490e32ff0d3ce9": {
+      "reason": "435127bbfc1eed6e9678e2bb18754670b727bc2b9b5f5baf0cac4e07d66c39f7",
+      "semantic": "2db2026b27da74e24c0ad35e4142d7d1f4c68cc01f1f9ea6a1fff79ba3a6e065"
+    },
+    "69e89814cb139bd822d14074": {
+      "reason": "565f31f67ef48618a55d7f7ea6ca7fdbd89fe1351942e553191f302efb560e18",
+      "semantic": "398b5a0a840f68349f9988926d4099235044b4fd98d22c448184380801c5b0bb"
+    },
+    "69e8981d1b20a5f95709b3bc": {
+      "reason": "0f6f8223d459dd7c29abfbef303b8201838a62a1268994748ec53421613b2206",
+      "semantic": "2eb09dcbf12a5a265f59de2f6dd640a72fada2c9f1057eb35d4fdb13f4165a58"
+    },
+    "69e898191e675a73b8e21676": {
+      "reason": "ab2b10d9ae0dc0e341f9f2c7230e4d57acc54851461080af10360baf125bdb90",
+      "semantic": "d8ee26c0826622723107f26584f33652b00fcfdacbec385fd0fb070ffe86caad"
+    }
+  },
+  "adapters": {
+    "reca": "6fcc5b2c03c661614904106423f8df22e3b2fc2a550aef4da388695b1b9f950b",
+    "t2a": "28df40b42c231b602d236182c8256981077b42c2d965fbea365ecda60a1bf6e2",
+    "mix": "871fdcd94d58b67808a23b7319118c3c1390408f065e73bda3f8ddc8a054ba40"
+  },
+  "base_reuse": "identical scored WAV bytes and Rubrics"
+}

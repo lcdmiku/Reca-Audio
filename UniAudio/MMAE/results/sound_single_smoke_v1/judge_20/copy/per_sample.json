@@ -1,0 +1,302 @@
+[
+  {
+    "sample_id": "69e897fbf1844435bec75f33",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "global",
+        "operation": "alteration"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.25,
+    "consistency": 1.0,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e897fc1e675a73b8e1a41c",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "extraction"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.6666666666666666,
+    "consistency": 1.0,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e898013a050f39ac55bf19",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "extraction"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 1.0,
+    "consistency": 1.0,
+    "exact_match": 1
+  },
+  {
+    "sample_id": "69e89805bd490e32ff0d3ce9",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "global",
+        "operation": "foreground change"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.0,
+    "consistency": 1.0,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e898073a050f39ac560854",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "global",
+        "operation": "foreground change"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.5,
+    "consistency": 1.0,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e898093a050f39ac564711",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "extraction"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.5,
+    "consistency": 0.6,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e8980c910050e59545dd0f",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "addition"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.0,
+    "consistency": 1.0,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e8980ebd490e32ff0d6843",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "global",
+        "operation": "foreground change"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.4,
+    "consistency": 1.0,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e8980ebd490e32ff0d685f",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "global",
+        "operation": "alteration"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.0,
+    "consistency": 0.75,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e898101e675a73b8e1dbfb",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "replacement"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.3333333333333333,
+    "consistency": 1.0,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e898101e675a73b8e1dc4b",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "replacement"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.25,
+    "consistency": 1.0,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e89814cb139bd822d14074",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "removal"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.3333333333333333,
+    "consistency": 1.0,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e89817910050e59546140e",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "removal"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.0,
+    "consistency": 1.0,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e89817910050e59546144f",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "removal"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.3333333333333333,
+    "consistency": 1.0,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e898191e675a73b8e21676",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "addition"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.5,
+    "consistency": 1.0,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e8981b3a050f39ac56940b",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "global",
+        "operation": "background change"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.3333333333333333,
+    "consistency": 1.0,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e8981d1b20a5f95709b3bc",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "replacement"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.0,
+    "consistency": 1.0,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e8981d1b20a5f95709b3c7",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "global",
+        "operation": "background change"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.3333333333333333,
+    "consistency": 1.0,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e8981f6508941e55c185e2",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "global",
+        "operation": "background change"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.2,
+    "consistency": 0.5714285714285714,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e89820f1844435bec80853",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "alteration"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.0,
+    "consistency": 0.8,
+    "exact_match": 0
+  }
+]

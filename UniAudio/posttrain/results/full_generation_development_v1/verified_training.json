@@ -1,0 +1,171 @@
+{
+  "config": {
+    "base_sha256": "2f71136c7410e3958bc32abe7f82854f36f874a06f3fcd7a4a1eb84aa1801330",
+    "codec_sha256": "bbbf67435108466f7f36fd098238372148d5cb8d4e10e615a6ed83da1f1a9f45",
+    "manifest_sha256": "d61dc30ae8fe85cc8d9a74519b259bf06772155db6468969b81aae8fedc66428",
+    "token_files_sha256": "c436ad85669bf14c0986e174b09bd9ff437aff38b524b8d1a523e77ea5819310",
+    "config_sha256": "e0501123a254dddc65f3099434977478f9ec7263cc2bd8d060d6c2d8f44f56a5",
+    "effective_batch": 8,
+    "trainable_counts": {
+      "audio_generation_expert": 201341952,
+      "projection": 6291456,
+      "decoder": 243288064,
+      "audio_head": 201785344
+    },
+    "lr": 2e-05,
+    "seed": 26061207
+  },
+  "frozen_sha256": {
+    "backbone_excluding_text_embedding": "3971eece19c8eb047f8e859c6cffdc4d632a7c4930904dd17b049d7d9e3488a7",
+    "text_embedding": "f5eb10ca563a595c23989394f9944c0e6851fc4ab550483aeba3187b3bc5f7ed",
+    "audio_embeddings": "c33fe976e0674e40a40adf8491bad49ed68cd8cc95ab5e8ebf358e07c79b870d",
+    "audio_understanding_expert": "11f3b2c1cb721d2de0d2f11adede4af3640ccfacc7a1db392d96983cac16c6ac"
+  },
+  "arms": {
+    "reca": {
+      "exposures": 2048,
+      "updates": 256,
+      "task_counts": {
+        "reca": 2048
+      },
+      "clipped": 256,
+      "median_gradient_norm": 4.208387851715088,
+      "peak_allocated_gib": 12.635077953338623,
+      "scopes": {
+        "audio_generation_expert": {
+          "grad_l2_after_clip": 0.7945096830957654,
+          "delta_l2": 4.5548792166682475,
+          "nonzero_gradient_entries": 201340623,
+          "changed_entries": 201341502
+        },
+        "projection": {
+          "grad_l2_after_clip": 0.1977584958076477,
+          "delta_l2": 0.6862818598747253,
+          "nonzero_gradient_entries": 6291380,
+          "changed_entries": 6291439
+        },
+        "decoder": {
+          "grad_l2_after_clip": 0.5613698204693353,
+          "delta_l2": 4.2373852042201925,
+          "nonzero_gradient_entries": 243285611,
+          "changed_entries": 243287430
+        },
+        "audio_head": {
+          "grad_l2_after_clip": 0.12045508937570287,
+          "delta_l2": 7.137169007461854,
+          "nonzero_gradient_entries": 188719755,
+          "changed_entries": 201784716
+        }
+      },
+      "nll": {
+        "reca_reconstruction": {
+          "first64": 6.7400438039667385,
+          "last64": 6.360596684136708
+        }
+      },
+      "checkpoint": "/dev/shm/uniaudio_full_matrix.1CtJaAdu/reca/step_0256-6dfd7556",
+      "wall_seconds": 285.77469172197743
+    },
+    "t2a": {
+      "exposures": 2048,
+      "updates": 256,
+      "task_counts": {
+        "t2a": 2048
+      },
+      "clipped": 256,
+      "median_gradient_norm": 3.1655681133270264,
+      "peak_allocated_gib": 12.628997802734375,
+      "scopes": {
+        "audio_generation_expert": {
+          "grad_l2_after_clip": 0.6840857099786793,
+          "delta_l2": 3.733326719136909,
+          "nonzero_gradient_entries": 201339975,
+          "changed_entries": 201341366
+        },
+        "projection": {
+          "grad_l2_after_clip": 0.2478475123643875,
+          "delta_l2": 0.6538705825805664,
+          "nonzero_gradient_entries": 6291380,
+          "changed_entries": 6291445
+        },
+        "decoder": {
+          "grad_l2_after_clip": 0.6686119610461189,
+          "delta_l2": 4.053463088819907,
+          "nonzero_gradient_entries": 243285431,
+          "changed_entries": 243287371
+        },
+        "audio_head": {
+          "grad_l2_after_clip": 0.1534785982416738,
+          "delta_l2": 7.703779091836956,
+          "nonzero_gradient_entries": 201740908,
+          "changed_entries": 201785000
+        }
+      },
+      "nll": {
+        "t2a_reason": {
+          "first64": 4.795712064605727,
+          "last64": 4.729927671076657
+        },
+        "t2a_reconstruction": {
+          "first64": 5.953191026557923,
+          "last64": 5.904949920797652
+        }
+      },
+      "checkpoint": "/dev/shm/uniaudio_full_matrix.1CtJaAdu/t2a/step_0256-4d2e650b",
+      "wall_seconds": 493.97780481001246
+    },
+    "mix": {
+      "exposures": 2048,
+      "updates": 256,
+      "task_counts": {
+        "reca": 1024,
+        "t2a": 1024
+      },
+      "clipped": 256,
+      "median_gradient_norm": 3.7569257020950317,
+      "peak_allocated_gib": 12.635077953338623,
+      "scopes": {
+        "audio_generation_expert": {
+          "grad_l2_after_clip": 0.7059995840870604,
+          "delta_l2": 4.319098561226915,
+          "nonzero_gradient_entries": 201340491,
+          "changed_entries": 201341453
+        },
+        "projection": {
+          "grad_l2_after_clip": 0.2364204078912735,
+          "delta_l2": 0.6787237524986267,
+          "nonzero_gradient_entries": 6291384,
+          "changed_entries": 6291445
+        },
+        "decoder": {
+          "grad_l2_after_clip": 0.6501619430563893,
+          "delta_l2": 4.169355200992487,
+          "nonzero_gradient_entries": 243285565,
+          "changed_entries": 243287359
+        },
+        "audio_head": {
+          "grad_l2_after_clip": 0.1515211554813103,
+          "delta_l2": 8.169783791766896,
+          "nonzero_gradient_entries": 201728107,
+          "changed_entries": 201785004
+        }
+      },
+      "nll": {
+        "reca_reconstruction": {
+          "first64": 6.7761545014622,
+          "last64": 6.436213910064346
+        },
+        "t2a_reason": {
+          "first64": 4.751369952371598,
+          "last64": 4.731554643603917
+        },
+        "t2a_reconstruction": {
+          "first64": 5.930083665753355,
+          "last64": 5.927180951093204
+        }
+      },
+      "checkpoint": "/dev/shm/uniaudio_full_matrix.1CtJaAdu/mix/step_0256-fc25ba74",
+      "wall_seconds": 280.8230157090002
+    }
+  }
+}

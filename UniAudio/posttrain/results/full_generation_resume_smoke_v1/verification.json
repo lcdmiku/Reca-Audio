@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "exact_restart": true,
+  "optimizer_exact": true,
+  "global_exposures": 64,
+  "completed_updates": 8,
+  "restarted_after": 4,
+  "checkpoint_bytes": 7832738449,
+  "shards": 8
+}

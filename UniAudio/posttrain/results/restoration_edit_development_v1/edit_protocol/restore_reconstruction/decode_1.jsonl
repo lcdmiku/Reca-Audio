@@ -1,0 +1,10 @@
+{"status": "ok", "wav": "/dev/shm/uniaudio_restoration_dev.46TxNHf3/work/restore_reconstruction/shard1/edit/decode/69e898101e675a73b8e1dbfb.wav", "wav_sha256": "86178eebe82b91aa16f64e846dbd22a2b9603b56bb36a3827c824f1bc70e2397", "sample_rate": 24000, "frames": 84480, "id": "69e898101e675a73b8e1dbfb", "seconds": 2.667170664004516, "seed": 2676351650}
+{"id": "69e8981d1b20a5f95709b3c7", "status": "failed", "error": "RuntimeError: stack expects a non-empty TensorList", "stage": "ar"}
+{"id": "69e898073a050f39ac560854", "status": "failed", "error": "RuntimeError: stack expects a non-empty TensorList", "stage": "ar"}
+{"id": "69e8981f6508941e55c185e2", "status": "failed", "error": "RuntimeError: stack expects a non-empty TensorList", "stage": "ar"}
+{"id": "69e8980ebd490e32ff0d6843", "status": "failed", "error": "RuntimeError: stack expects a non-empty TensorList", "stage": "ar"}
+{"id": "69e898101e675a73b8e1dc4b", "status": "failed", "error": "RuntimeError: stack expects a non-empty TensorList", "stage": "ar"}
+{"id": "69e8980ebd490e32ff0d685f", "status": "failed", "error": "RuntimeError: stack expects a non-empty TensorList", "stage": "ar"}
+{"id": "69e898093a050f39ac564711", "status": "failed", "error": "RuntimeError: stack expects a non-empty TensorList", "stage": "ar"}
+{"id": "69e89814cb139bd822d14074", "status": "failed", "error": "RuntimeError: stack expects a non-empty TensorList", "stage": "ar"}
+{"id": "69e898191e675a73b8e21676", "status": "failed", "error": "RuntimeError: stack expects a non-empty TensorList", "stage": "ar"}

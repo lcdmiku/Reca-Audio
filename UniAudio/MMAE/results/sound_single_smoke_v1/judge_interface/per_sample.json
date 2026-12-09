@@ -1,0 +1,17 @@
+[
+  {
+    "sample_id": "69e897fbf1844435bec75f33",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "global",
+        "operation": "alteration"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.25,
+    "consistency": 0.8,
+    "exact_match": 0
+  }
+]

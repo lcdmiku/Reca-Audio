@@ -1,0 +1,43 @@
+{
+  "overall": {
+    "samples": 1,
+    "instruction_following": 0.25,
+    "consistency": 0.8,
+    "exact_match": 0.0
+  },
+  "by_modality": {
+    "sound": {
+      "samples": 1,
+      "instruction_following": 0.25,
+      "consistency": 0.8,
+      "exact_match": 0.0
+    }
+  },
+  "by_complexity": {
+    "single": {
+      "samples": 1,
+      "instruction_following": 0.25,
+      "consistency": 0.8,
+      "exact_match": 0.0
+    }
+  },
+  "by_complexity_modality": {
+    "single sound": {
+      "samples": 1,
+      "instruction_following": 0.25,
+      "consistency": 0.8,
+      "exact_match": 0.0
+    }
+  },
+  "single_operations": {
+    "local": {},
+    "global": {
+      "alteration": {
+        "samples": 1,
+        "instruction_following": 0.25,
+        "consistency": 0.8,
+        "exact_match": 0.0
+      }
+    }
+  }
+}

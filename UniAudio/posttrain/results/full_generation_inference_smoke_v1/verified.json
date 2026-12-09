@@ -1,0 +1,776 @@
+{
+  "tta": {
+    "n": 8,
+    "base_verified_against_archive": 8,
+    "arms": {
+      "base": {
+        "generated": 8,
+        "decoded": 8,
+        "reason_bos": 8,
+        "reasoning_eos": 8,
+        "reconstruction_bos": 8,
+        "reconstruction_eos": 0,
+        "rows": [
+          {
+            "ar": {
+              "id": "audiocaps:108798",
+              "seed": 647247133,
+              "prefix_sha256": "e42754d86bc83ee322738565ef448508303645289cf2f5b66d956b4ded16d517",
+              "reason_frames": 150,
+              "reconstruction_frames": 125,
+              "reason_invalid": 0,
+              "reconstruction_invalid": 0,
+              "status": "ok",
+              "token_frames": {
+                "reason": 150,
+                "semantic": 125
+              },
+              "reason_sha256": "55527587903d3fdd0d43ddd728bf83af410ef5b595853ed5967555a84be7b0a0",
+              "reconstruction_sha256": "ef6d67515da0b93ac9a7f4f264f0054603b404b322596d51b1b70cf1edde8b5b",
+              "sampled_frames": 278,
+              "reasoning_eos": true,
+              "reconstruction_eos": false,
+              "reason_bos": true,
+              "reconstruction_bos": true
+            },
+            "decode": {
+              "status": "ok",
+              "wav": "/dev/shm/uniaudio_full_eval.rKaCf8G6/base/tta/decode/audiocaps_108798.wav",
+              "wav_sha256": "0d428c71967d9a4cc0014bc11f27d697efca24063c20f42c38b449ae4e3d53d4",
+              "sample_rate": 24000,
+              "frames": 240000,
+              "generation_target_seconds": 10,
+              "reconstruction_frames": 125,
+              "id": "audiocaps:108798",
+              "seconds": 2.7683713189908303,
+              "seed": 647247133
+            }
+          },
+          {
+            "ar": {
+              "id": "audiocaps:109563",
+              "seed": 4273466794,
+              "prefix_sha256": "09156d453f2e5d7d1672746522862226ec2dc90f3327deac4352889df34bd240",
+              "reason_frames": 136,
+              "reconstruction_frames": 125,
+              "reason_invalid": 0,
+              "reconstruction_invalid": 0,
+              "status": "ok",
+              "token_frames": {
+                "reason": 136,
+                "semantic": 125
+              },
+              "reason_sha256": "a95b3c789d9997df80c7ea6838bfcbd00ccad374034c01bf4c9f0a92c90ac497",
+              "reconstruction_sha256": "f86a705ee270a7be5dec783970b8f7077fb0afa4f895284fd78eaf0f3bf375e5",
+              "sampled_frames": 264,
+              "reasoning_eos": true,
+              "reconstruction_eos": false,
+              "reason_bos": true,
+              "reconstruction_bos": true
+            },
+            "decode": {
+              "status": "ok",
+              "wav": "/dev/shm/uniaudio_full_eval.rKaCf8G6/base/tta/decode/audiocaps_109563.wav",
+              "wav_sha256": "544eb1485351d3b1cfa127072e4cbed58485e4b1ffc996a1a918af975592f3d6",
+              "sample_rate": 24000,
+              "frames": 240000,
+              "generation_target_seconds": 10,
+              "reconstruction_frames": 125,
+              "id": "audiocaps:109563",
+              "seconds": 2.2196309939899947,
+              "seed": 4273466794
+            }
+          },
+          {
+            "ar": {
+              "id": "audiocaps:109335",
+              "seed": 3638544393,
+              "prefix_sha256": "ca339fed46e99257c6973fbcde7bff73fe9976a6e13fce010a42ebb0b9e8c332",
+              "reason_frames": 141,
+              "reconstruction_frames": 125,
+              "reason_invalid": 0,
+              "reconstruction_invalid": 0,
+              "status": "ok",
+              "token_frames": {
+                "reason": 141,
+                "semantic": 125
+              },
+              "reason_sha256": "7de2628b41cdd40c31c179e3c3d7d0b4321ae80791a4dbd7b7d14c7804195dd3",
+              "reconstruction_sha256": "ae8ba0eb37ae6990a6b9b180ee43680e64f32b678a046f839131e73510b9bea0",
+              "sampled_frames": 269,
+              "reasoning_eos": true,
+              "reconstruction_eos": false,
+              "reason_bos": true,
+              "reconstruction_bos": true
+            },
+            "decode": {
+              "status": "ok",
+              "wav": "/dev/shm/uniaudio_full_eval.rKaCf8G6/base/tta/decode/audiocaps_109335.wav",
+              "wav_sha256": "1be8a823a9abd990855c70077e588906d56a41c8ee6e93959ecc7c17bcc6676e",
+              "sample_rate": 24000,
+              "frames": 240000,
+              "generation_target_seconds": 10,
+              "reconstruction_frames": 125,
+              "id": "audiocaps:109335",
+              "seconds": 2.2011040189827327,
+              "seed": 3638544393
+            }
+          },
+          {
+            "ar": {
+              "id": "audiocaps:108970",
+              "seed": 381347968,
+              "prefix_sha256": "50a3f07f98f80d558376dd829a1abbf48029016d5db685f143be5c07a9b61501",
+              "reason_frames": 130,
+              "reconstruction_frames": 125,
+              "reason_invalid": 0,
+              "reconstruction_invalid": 0,
+              "status": "ok",
+              "token_frames": {
+                "reason": 130,
+                "semantic": 125
+              },
+              "reason_sha256": "9f4b1f7d13dfbd70bd31804bb868c752ac2af9ca5e429f581cf7193950d92971",
+              "reconstruction_sha256": "83f9336e83c44afc94a99297b545b75c7deee2b1832b9813e3a0d153524b3a47",
+              "sampled_frames": 258,
+              "reasoning_eos": true,
+              "reconstruction_eos": false,
+              "reason_bos": true,
+              "reconstruction_bos": true
+            },
+            "decode": {
+              "status": "ok",
+              "wav": "/dev/shm/uniaudio_full_eval.rKaCf8G6/base/tta/decode/audiocaps_108970.wav",
+              "wav_sha256": "a38ad4fbed4879d080a272c76a0b8a8ea6a7fe39df6618a24389b987ca15f811",
+              "sample_rate": 24000,
+              "frames": 240000,
+              "generation_target_seconds": 10,
+              "reconstruction_frames": 125,
+              "id": "audiocaps:108970",
+              "seconds": 2.197508545999881,
+              "seed": 381347968
+            }
+          },
+          {
+            "ar": {
+              "id": "audiocaps:107672",
+              "seed": 576083384,
+              "prefix_sha256": "f8e532ca899c66b3e4ad63065b2ae65d7168eee91f032022b43d1307924cf7ba",
+              "reason_frames": 51,
+              "reconstruction_frames": 125,
+              "reason_invalid": 0,
+              "reconstruction_invalid": 0,
+              "status": "ok",
+              "token_frames": {
+                "reason": 51,
+                "semantic": 125
+              },
+              "reason_sha256": "9c3f20d1ee160f292f6002a7f25dc7b840513681dc39a2ef7494a9b76d08f4f4",
+              "reconstruction_sha256": "26f7c67ef80268d27e520897269b84216322f7af3ac1897c9ea673385828e1fe",
+              "sampled_frames": 179,
+              "reasoning_eos": true,
+              "reconstruction_eos": false,
+              "reason_bos": true,
+              "reconstruction_bos": true
+            },
+            "decode": {
+              "status": "ok",
+              "wav": "/dev/shm/uniaudio_full_eval.rKaCf8G6/base/tta/decode/audiocaps_107672.wav",
+              "wav_sha256": "1f4408843fca63145ea963c814fe83cec182bd360d649d6fd8f7834e880611d5",
+              "sample_rate": 24000,
+              "frames": 240000,
+              "generation_target_seconds": 10,
+              "reconstruction_frames": 125,
+              "id": "audiocaps:107672",
+              "seconds": 2.202543330990011,
+              "seed": 576083384
+            }
+          },
+          {
+            "ar": {
+              "id": "audiocaps:109238",
+              "seed": 2424699864,
+              "prefix_sha256": "19a20d696b54d6828eedbbd94ff472a1884c7f38c91fb323541293622dbe7c60",
+              "reason_frames": 149,
+              "reconstruction_frames": 125,
+              "reason_invalid": 0,
+              "reconstruction_invalid": 0,
+              "status": "ok",
+              "token_frames": {
+                "reason": 149,
+                "semantic": 125
+              },
+              "reason_sha256": "4178f49a57165b6a6d8af1cab9db378562ebce1fd8f43f421cbbdf5447380c6c",
+              "reconstruction_sha256": "2a9774f599de87891ba90e374238647f12119ddd474e121797458ee77d2f072a",
+              "sampled_frames": 277,
+              "reasoning_eos": true,
+              "reconstruction_eos": false,
+              "reason_bos": true,
+              "reconstruction_bos": true
+            },
+            "decode": {
+              "status": "ok",
+              "wav": "/dev/shm/uniaudio_full_eval.rKaCf8G6/base/tta/decode/audiocaps_109238.wav",
+              "wav_sha256": "b24cd82520285f7da836d878d4566751a81c590ce1c530228c509bea777724ac",
+              "sample_rate": 24000,
+              "frames": 240000,
+              "generation_target_seconds": 10,
+              "reconstruction_frames": 125,
+              "id": "audiocaps:109238",
+              "seconds": 2.1882746680057608,
+              "seed": 2424699864
+            }
+          },
+          {
+            "ar": {
+              "id": "audiocaps:109732",
+              "seed": 2867365980,
+              "prefix_sha256": "c2054dd9ceb38b74601883a3910bb5ec165d67fc83cd91296d0117a2fc16a514",
+              "reason_frames": 134,
+              "reconstruction_frames": 125,
+              "reason_invalid": 0,
+              "reconstruction_invalid": 0,
+              "status": "ok",
+              "token_frames": {
+                "reason": 134,
+                "semantic": 125
+              },
+              "reason_sha256": "8948566c155dba5232f1855bec547f1c31ae176a0f44fba5194ca4565d46d30c",
+              "reconstruction_sha256": "2bb74bc20bb38d21cd1da988f9d8d21aeb46d444af92bfbe3ca1fbc2ad2c8259",
+              "sampled_frames": 262,
+              "reasoning_eos": true,
+              "reconstruction_eos": false,
+              "reason_bos": true,
+              "reconstruction_bos": true
+            },
+            "decode": {
+              "status": "ok",
+              "wav": "/dev/shm/uniaudio_full_eval.rKaCf8G6/base/tta/decode/audiocaps_109732.wav",
+              "wav_sha256": "3e5281db95f5dca9afe6fabda057d2bf1f96ad8f10a23312a2cc05030918ea46",
+              "sample_rate": 24000,
+              "frames": 240000,
+              "generation_target_seconds": 10,
+              "reconstruction_frames": 125,
+              "id": "audiocaps:109732",
+              "seconds": 2.1970210569852497,
+              "seed": 2867365980
+            }
+          },
+          {
+            "ar": {
+              "id": "audiocaps:108799",
+              "seed": 198796578,
+              "prefix_sha256": "641b57a88a3022b07fa9d36139e17db7a0aff068ff5935d3c16bb60199eee6b8",
+              "reason_frames": 51,
+              "reconstruction_frames": 125,
+              "reason_invalid": 0,
+              "reconstruction_invalid": 0,
+              "status": "ok",
+              "token_frames": {
+                "reason": 51,
+                "semantic": 125
+              },
+              "reason_sha256": "ebb481736de293756306dde4b20fb92613bf4a2e7284ae0b53eca362d8919aea",
+              "reconstruction_sha256": "049e5fbc7db8222257fb677bb8dde7eacd3472fa17d895b408339b4763b9e2c4",
+              "sampled_frames": 179,
+              "reasoning_eos": true,
+              "reconstruction_eos": false,
+              "reason_bos": true,
+              "reconstruction_bos": true
+            },
+            "decode": {
+              "status": "ok",
+              "wav": "/dev/shm/uniaudio_full_eval.rKaCf8G6/base/tta/decode/audiocaps_108799.wav",
+              "wav_sha256": "26776bdce2b31f33ee44211931ebfe3ebfe5c3e5c47fb64c3e66fb86bdce653e",
+              "sample_rate": 24000,
+              "frames": 240000,
+              "generation_target_seconds": 10,
+              "reconstruction_frames": 125,
+              "id": "audiocaps:108799",
+              "seconds": 2.201118105003843,
+              "seed": 198796578
+            }
+          }
+        ]
+      },
+      "full": {
+        "generated": 8,
+        "decoded": 8,
+        "reason_bos": 8,
+        "reasoning_eos": 8,
+        "reconstruction_bos": 8,
+        "reconstruction_eos": 0,
+        "rows": [
+          {
+            "ar": {
+              "id": "audiocaps:108798",
+              "seed": 647247133,
+              "prefix_sha256": "e42754d86bc83ee322738565ef448508303645289cf2f5b66d956b4ded16d517",
+              "reason_frames": 150,
+              "reconstruction_frames": 125,
+              "reason_invalid": 0,
+              "reconstruction_invalid": 0,
+              "status": "ok",
+              "token_frames": {
+                "reason": 150,
+                "semantic": 125
+              },
+              "reason_sha256": "25325a40deb5efba2fc968cb4b355883d34cdb378014d3bcf8722704a469bb86",
+              "reconstruction_sha256": "d1b88f72ca1988fbc2e4a2d08505b3e3e8b54a21501a3a23a43b5304557b1093",
+              "sampled_frames": 278,
+              "reasoning_eos": true,
+              "reconstruction_eos": false,
+              "reason_bos": true,
+              "reconstruction_bos": true
+            },
+            "decode": {
+              "status": "ok",
+              "wav": "/dev/shm/uniaudio_full_eval.rKaCf8G6/full/tta/decode/audiocaps_108798.wav",
+              "wav_sha256": "f2d937ca40bdac5b95832c0bcd4c228fb86923ab9547448103bd1de637e289b3",
+              "sample_rate": 24000,
+              "frames": 240000,
+              "generation_target_seconds": 10,
+              "reconstruction_frames": 125,
+              "id": "audiocaps:108798",
+              "seconds": 2.692683218017919,
+              "seed": 647247133
+            }
+          },
+          {
+            "ar": {
+              "id": "audiocaps:109563",
+              "seed": 4273466794,
+              "prefix_sha256": "09156d453f2e5d7d1672746522862226ec2dc90f3327deac4352889df34bd240",
+              "reason_frames": 51,
+              "reconstruction_frames": 125,
+              "reason_invalid": 0,
+              "reconstruction_invalid": 0,
+              "status": "ok",
+              "token_frames": {
+                "reason": 51,
+                "semantic": 125
+              },
+              "reason_sha256": "f7cc4dbfc0e6c1806bc3431aadb72047ff2845400b51ef753c879742b4faf5fd",
+              "reconstruction_sha256": "a323e03f8a11ba3f6e3108dd238cc53ba69ac0eab44a0b456b6da8eea60d0f2f",
+              "sampled_frames": 179,
+              "reasoning_eos": true,
+              "reconstruction_eos": false,
+              "reason_bos": true,
+              "reconstruction_bos": true
+            },
+            "decode": {
+              "status": "ok",
+              "wav": "/dev/shm/uniaudio_full_eval.rKaCf8G6/full/tta/decode/audiocaps_109563.wav",
+              "wav_sha256": "e769d5c53b0324d89392153b6841bffdde30542feb9b55320d1e4d628fa47ff4",
+              "sample_rate": 24000,
+              "frames": 240000,
+              "generation_target_seconds": 10,
+              "reconstruction_frames": 125,
+              "id": "audiocaps:109563",
+              "seconds": 2.206643987999996,
+              "seed": 4273466794
+            }
+          },
+          {
+            "ar": {
+              "id": "audiocaps:109335",
+              "seed": 3638544393,
+              "prefix_sha256": "ca339fed46e99257c6973fbcde7bff73fe9976a6e13fce010a42ebb0b9e8c332",
+              "reason_frames": 141,
+              "reconstruction_frames": 125,
+              "reason_invalid": 0,
+              "reconstruction_invalid": 0,
+              "status": "ok",
+              "token_frames": {
+                "reason": 141,
+                "semantic": 125
+              },
+              "reason_sha256": "bd30242df5548c0013ed8f25e4ef180d7cc06b0cf94cf55dbce0964be8879df9",
+              "reconstruction_sha256": "efc02c9105b77d1e52729db223568edd1e2fc48176c3db5218dd2066f18221ab",
+              "sampled_frames": 269,
+              "reasoning_eos": true,
+              "reconstruction_eos": false,
+              "reason_bos": true,
+              "reconstruction_bos": true
+            },
+            "decode": {
+              "status": "ok",
+              "wav": "/dev/shm/uniaudio_full_eval.rKaCf8G6/full/tta/decode/audiocaps_109335.wav",
+              "wav_sha256": "b56e1fe7aa04bd1d1be4d963e551f6ada654ee5ec6cc1b3bb3d4b2e186c4a542",
+              "sample_rate": 24000,
+              "frames": 240000,
+              "generation_target_seconds": 10,
+              "reconstruction_frames": 125,
+              "id": "audiocaps:109335",
+              "seconds": 2.2121579899976496,
+              "seed": 3638544393
+            }
+          },
+          {
+            "ar": {
+              "id": "audiocaps:108970",
+              "seed": 381347968,
+              "prefix_sha256": "50a3f07f98f80d558376dd829a1abbf48029016d5db685f143be5c07a9b61501",
+              "reason_frames": 149,
+              "reconstruction_frames": 125,
+              "reason_invalid": 0,
+              "reconstruction_invalid": 0,
+              "status": "ok",
+              "token_frames": {
+                "reason": 149,
+                "semantic": 125
+              },
+              "reason_sha256": "8b92e101bfb0e3be05c149b748f5b1d976e65dfc305d04431904f7c97fedd64e",
+              "reconstruction_sha256": "1ff7b9273519efadfa0f9933f50b50ab432a6ffaa67144507c6ac8cd698bcae3",
+              "sampled_frames": 277,
+              "reasoning_eos": true,
+              "reconstruction_eos": false,
+              "reason_bos": true,
+              "reconstruction_bos": true
+            },
+            "decode": {
+              "status": "ok",
+              "wav": "/dev/shm/uniaudio_full_eval.rKaCf8G6/full/tta/decode/audiocaps_108970.wav",
+              "wav_sha256": "11bb1d2576f686e4906b48571e85ba43b584c564aee8830ce744903f38fd4871",
+              "sample_rate": 24000,
+              "frames": 240000,
+              "generation_target_seconds": 10,
+              "reconstruction_frames": 125,
+              "id": "audiocaps:108970",
+              "seconds": 2.2179009609972127,
+              "seed": 381347968
+            }
+          },
+          {
+            "ar": {
+              "id": "audiocaps:107672",
+              "seed": 576083384,
+              "prefix_sha256": "f8e532ca899c66b3e4ad63065b2ae65d7168eee91f032022b43d1307924cf7ba",
+              "reason_frames": 139,
+              "reconstruction_frames": 125,
+              "reason_invalid": 0,
+              "reconstruction_invalid": 0,
+              "status": "ok",
+              "token_frames": {
+                "reason": 139,
+                "semantic": 125
+              },
+              "reason_sha256": "b790a7137429397fa1d54caaba580333a320db81b9aa125d73d8f97de901c6b6",
+              "reconstruction_sha256": "554717a71411d7e2cf684cc2c42ae98224597f8130d697f83078bc00292b8be7",
+              "sampled_frames": 267,
+              "reasoning_eos": true,
+              "reconstruction_eos": false,
+              "reason_bos": true,
+              "reconstruction_bos": true
+            },
+            "decode": {
+              "status": "ok",
+              "wav": "/dev/shm/uniaudio_full_eval.rKaCf8G6/full/tta/decode/audiocaps_107672.wav",
+              "wav_sha256": "a0d71cad2374b50654acbcf425762f463f2ac6efc775e937145e403f314a73ec",
+              "sample_rate": 24000,
+              "frames": 240000,
+              "generation_target_seconds": 10,
+              "reconstruction_frames": 125,
+              "id": "audiocaps:107672",
+              "seconds": 2.2327389479905833,
+              "seed": 576083384
+            }
+          },
+          {
+            "ar": {
+              "id": "audiocaps:109238",
+              "seed": 2424699864,
+              "prefix_sha256": "19a20d696b54d6828eedbbd94ff472a1884c7f38c91fb323541293622dbe7c60",
+              "reason_frames": 139,
+              "reconstruction_frames": 125,
+              "reason_invalid": 0,
+              "reconstruction_invalid": 0,
+              "status": "ok",
+              "token_frames": {
+                "reason": 139,
+                "semantic": 125
+              },
+              "reason_sha256": "85bf005584412bfe26fec4dc95603cfc9d1c4e051fc817db9edc870064c6876c",
+              "reconstruction_sha256": "e52ec54cedb3feb9303b4cc09249e63b41978490bf9d420104f2abc20fc34a59",
+              "sampled_frames": 267,
+              "reasoning_eos": true,
+              "reconstruction_eos": false,
+              "reason_bos": true,
+              "reconstruction_bos": true
+            },
+            "decode": {
+              "status": "ok",
+              "wav": "/dev/shm/uniaudio_full_eval.rKaCf8G6/full/tta/decode/audiocaps_109238.wav",
+              "wav_sha256": "99f822160104bc23265e162f61b12c35f388ec88879bdaa704381218a26c0964",
+              "sample_rate": 24000,
+              "frames": 240000,
+              "generation_target_seconds": 10,
+              "reconstruction_frames": 125,
+              "id": "audiocaps:109238",
+              "seconds": 2.217469708994031,
+              "seed": 2424699864
+            }
+          },
+          {
+            "ar": {
+              "id": "audiocaps:109732",
+              "seed": 2867365980,
+              "prefix_sha256": "c2054dd9ceb38b74601883a3910bb5ec165d67fc83cd91296d0117a2fc16a514",
+              "reason_frames": 133,
+              "reconstruction_frames": 125,
+              "reason_invalid": 0,
+              "reconstruction_invalid": 0,
+              "status": "ok",
+              "token_frames": {
+                "reason": 133,
+                "semantic": 125
+              },
+              "reason_sha256": "6736a28ad638b3d1b4d6fb2a1c67747e3b447a4571476c6b5cb363ee0ebdf4c2",
+              "reconstruction_sha256": "f8a34d00260e010ab17f6223ef02f5139b56afed8fc360ddb97803d9a2a8f5e9",
+              "sampled_frames": 261,
+              "reasoning_eos": true,
+              "reconstruction_eos": false,
+              "reason_bos": true,
+              "reconstruction_bos": true
+            },
+            "decode": {
+              "status": "ok",
+              "wav": "/dev/shm/uniaudio_full_eval.rKaCf8G6/full/tta/decode/audiocaps_109732.wav",
+              "wav_sha256": "c6239e895bdb7bdaa342d91379d180e535c7c119b95693e16b1d018a54c5f148",
+              "sample_rate": 24000,
+              "frames": 240000,
+              "generation_target_seconds": 10,
+              "reconstruction_frames": 125,
+              "id": "audiocaps:109732",
+              "seconds": 2.219029636005871,
+              "seed": 2867365980
+            }
+          },
+          {
+            "ar": {
+              "id": "audiocaps:108799",
+              "seed": 198796578,
+              "prefix_sha256": "641b57a88a3022b07fa9d36139e17db7a0aff068ff5935d3c16bb60199eee6b8",
+              "reason_frames": 55,
+              "reconstruction_frames": 125,
+              "reason_invalid": 0,
+              "reconstruction_invalid": 0,
+              "status": "ok",
+              "token_frames": {
+                "reason": 55,
+                "semantic": 125
+              },
+              "reason_sha256": "ec28457b692371a1520b2b58cfcf46a685b8f73e8f3db9b5ab742233abbdcce3",
+              "reconstruction_sha256": "5ecd78cc7b2ca89a3c7c6509aeda9d214a9132c1c7144e74798ccef2057f1559",
+              "sampled_frames": 183,
+              "reasoning_eos": true,
+              "reconstruction_eos": false,
+              "reason_bos": true,
+              "reconstruction_bos": true
+            },
+            "decode": {
+              "status": "ok",
+              "wav": "/dev/shm/uniaudio_full_eval.rKaCf8G6/full/tta/decode/audiocaps_108799.wav",
+              "wav_sha256": "364150371ee3aef55d3ffabe59f4218110324abbc60bcc05c60fea9290cb0559",
+              "sample_rate": 24000,
+              "frames": 240000,
+              "generation_target_seconds": 10,
+              "reconstruction_frames": 125,
+              "id": "audiocaps:108799",
+              "seconds": 2.214680054981727,
+              "seed": 198796578
+            }
+          }
+        ]
+      }
+    }
+  },
+  "edit": {
+    "n": 3,
+    "base_verified_against_archive": null,
+    "arms": {
+      "base": {
+        "generated": 3,
+        "decoded": 3,
+        "reason_bos": 3,
+        "reasoning_eos": 3,
+        "reconstruction_bos": 3,
+        "reconstruction_eos": 0,
+        "rows": [
+          {
+            "ar": {
+              "id": "69e897fbf1844435bec75f33",
+              "seed": 3516224139,
+              "audio_prefix_frames": 34,
+              "prefix_frames": 53,
+              "reconstruction_frame_cap": 21,
+              "prefix_sha256": "51ad8cdb67af4f3e9d9ec9aada227fb7813a5b70eae0167712642d05fb256b59",
+              "reason_invalid": 0,
+              "reconstruction_invalid": 0,
+              "status": "ok",
+              "token_frames": {
+                "reason": 9,
+                "semantic": 21
+              },
+              "reason_sha256": "02bfac144e124a40c106c9dce74876241dcbcffe47be24475fead1f831335aec",
+              "reconstruction_sha256": "85c70d2972d4ae21ad2deef7ec377bfb4db34c3af86f03d3884d293907b65b85",
+              "sampled_frames": 33,
+              "reasoning_eos": true,
+              "reconstruction_eos": false,
+              "reason_bos": true,
+              "reconstruction_bos": true
+            },
+            "decode": {
+              "status": "ok",
+              "wav": "/dev/shm/uniaudio_full_eval.rKaCf8G6/base/edit/decode/69e897fbf1844435bec75f33.wav",
+              "wav_sha256": "a508519728a637c1562bffb473fd21010876d8b7837d5f6982412876b285328a",
+              "sample_rate": 24000,
+              "frames": 40320,
+              "id": "69e897fbf1844435bec75f33",
+              "seconds": 4.625234765990172,
+              "seed": 3516224139
+            }
+          },
+          {
+            "ar": {
+              "id": "69e8981d1b20a5f95709b3c7",
+              "seed": 1526433410,
+              "audio_prefix_frames": 227,
+              "prefix_frames": 261,
+              "reconstruction_frame_cap": 159,
+              "prefix_sha256": "fc677f35258b6ceeeea65c37e7ae895e6957d6c0f1cb40cacf69fa21117fe582",
+              "reason_invalid": 0,
+              "reconstruction_invalid": 0,
+              "status": "ok",
+              "token_frames": {
+                "reason": 136,
+                "semantic": 159
+              },
+              "reason_sha256": "3479af369a4b4d55c07f4fe6e8e898146c99ae40cadee1a7c72bdad3748fec24",
+              "reconstruction_sha256": "0199c521ba86f878abdcca0af53f993e491fad68009107518305e7b5bc90b414",
+              "sampled_frames": 298,
+              "reasoning_eos": true,
+              "reconstruction_eos": false,
+              "reason_bos": true,
+              "reconstruction_bos": true
+            },
+            "decode": {
+              "status": "ok",
+              "wav": "/dev/shm/uniaudio_full_eval.rKaCf8G6/base/edit/decode/69e8981d1b20a5f95709b3c7.wav",
+              "wav_sha256": "8b3dd9e18156911fac3cd679ccafa2b9750c5a293d0c7267904e172d0678afb8",
+              "sample_rate": 24000,
+              "frames": 305280,
+              "id": "69e8981d1b20a5f95709b3c7",
+              "seconds": 2.212556239013793,
+              "seed": 1526433410
+            }
+          },
+          {
+            "ar": {
+              "id": "69e897fc1e675a73b8e1a41c",
+              "seed": 3889136017,
+              "audio_prefix_frames": 156,
+              "prefix_frames": 179,
+              "reconstruction_frame_cap": 108,
+              "prefix_sha256": "429f16f872011b4135eccfea0fe0f4d3e3b1961c313b766781c998855f161e0d",
+              "reason_invalid": 0,
+              "reconstruction_invalid": 0,
+              "status": "ok",
+              "token_frames": {
+                "reason": 98,
+                "semantic": 108
+              },
+              "reason_sha256": "cb5a71f5f50e1806f0e42ce221e5e8d9f82040095e6ee6ac133932c1bf9ac623",
+              "reconstruction_sha256": "9ac50141262e1ed7425be0627ada844d69cb095aadcbbdbad4084f44d7a584df",
+              "sampled_frames": 209,
+              "reasoning_eos": true,
+              "reconstruction_eos": false,
+              "reason_bos": true,
+              "reconstruction_bos": true
+            },
+            "decode": {
+              "status": "ok",
+              "wav": "/dev/shm/uniaudio_full_eval.rKaCf8G6/base/edit/decode/69e897fc1e675a73b8e1a41c.wav",
+              "wav_sha256": "cc187210bf17f86a79e21fddb0b1d32273bfc5c9ee86e330409010903bb1e5c4",
+              "sample_rate": 24000,
+              "frames": 207360,
+              "id": "69e897fc1e675a73b8e1a41c",
+              "seconds": 2.218394071009243,
+              "seed": 3889136017
+            }
+          }
+        ]
+      },
+      "full": {
+        "generated": 0,
+        "decoded": 0,
+        "reason_bos": 0,
+        "reasoning_eos": 0,
+        "reconstruction_bos": 0,
+        "reconstruction_eos": 2,
+        "rows": [
+          {
+            "ar": {
+              "id": "69e897fbf1844435bec75f33",
+              "seed": 3516224139,
+              "status": "failed",
+              "error": "RuntimeError: stack expects a non-empty TensorList",
+              "sampled_frames": 1,
+              "reasoning_eos": false,
+              "reconstruction_eos": true,
+              "reason_bos": false,
+              "reconstruction_bos": false
+            },
+            "decode": {
+              "status": "failed",
+              "error": "FileNotFoundError: [Errno 2] No such file or directory: '/dev/shm/uniaudio_full_eval.rKaCf8G6/full/edit/ar/tokens/69e897fbf1844435bec75f33_reason.pt'",
+              "id": "69e897fbf1844435bec75f33",
+              "seconds": 0.00036908898619003594,
+              "seed": 3516224139
+            }
+          },
+          {
+            "ar": {
+              "id": "69e8981d1b20a5f95709b3c7",
+              "seed": 1526433410,
+              "status": "failed",
+              "error": "RuntimeError: stack expects a non-empty TensorList",
+              "sampled_frames": 500,
+              "reasoning_eos": false,
+              "reconstruction_eos": false,
+              "reason_bos": false,
+              "reconstruction_bos": false
+            },
+            "decode": {
+              "status": "failed",
+              "error": "FileNotFoundError: [Errno 2] No such file or directory: '/dev/shm/uniaudio_full_eval.rKaCf8G6/full/edit/ar/tokens/69e8981d1b20a5f95709b3c7_reason.pt'",
+              "id": "69e8981d1b20a5f95709b3c7",
+              "seconds": 0.00010296000982634723,
+              "seed": 1526433410
+            }
+          },
+          {
+            "ar": {
+              "id": "69e897fc1e675a73b8e1a41c",
+              "seed": 3889136017,
+              "status": "failed",
+              "error": "RuntimeError: stack expects a non-empty TensorList",
+              "sampled_frames": 1,
+              "reasoning_eos": false,
+              "reconstruction_eos": true,
+              "reason_bos": false,
+              "reconstruction_bos": false
+            },
+            "decode": {
+              "status": "failed",
+              "error": "FileNotFoundError: [Errno 2] No such file or directory: '/dev/shm/uniaudio_full_eval.rKaCf8G6/full/edit/ar/tokens/69e897fc1e675a73b8e1a41c_reason.pt'",
+              "id": "69e897fc1e675a73b8e1a41c",
+              "seconds": 7.977901259437203e-05,
+              "seed": 3889136017
+            }
+          }
+        ]
+      }
+    }
+  }
+}

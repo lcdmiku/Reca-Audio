@@ -1,0 +1,23 @@
+{
+  "samples": 20,
+  "arms": {
+    "base": {
+      "reason_nll": 4.890792135280388,
+      "reconstruction_nll": 6.2851407807034025,
+      "mean_bos_minus_reconstruction_eos": 11.262255859375,
+      "bos_above_reconstruction_eos": 20
+    },
+    "restore_reconstruction": {
+      "reason_nll": 4.7854692656919005,
+      "reconstruction_nll": 5.603293521506701,
+      "mean_bos_minus_reconstruction_eos": -7.678606414794922,
+      "bos_above_reconstruction_eos": 2
+    },
+    "restore_both": {
+      "reason_nll": 4.394690530851384,
+      "reconstruction_nll": 5.57456691743447,
+      "mean_bos_minus_reconstruction_eos": 22.085421752929687,
+      "bos_above_reconstruction_eos": 20
+    }
+  }
+}

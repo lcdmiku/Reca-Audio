@@ -1,0 +1,4076 @@
+{
+  "rows": 200,
+  "axes": [
+    "CE",
+    "CU",
+    "PC",
+    "PQ"
+  ],
+  "means": {
+    "reference": {
+      "CE": 3.7502232825756074,
+      "CU": 5.316855373382569,
+      "PC": 3.3564040488004685,
+      "PQ": 5.993399813175201
+    },
+    "reconstruction": {
+      "CE": 3.5193628549575804,
+      "CU": 4.752297929525375,
+      "PC": 3.58463515996933,
+      "PQ": 5.666188095808029
+    }
+  },
+  "paired_reconstruction_minus_reference": {
+    "CE": {
+      "metric": "CE",
+      "pairs": 200,
+      "independent_groups": 200,
+      "seed": 260204683,
+      "mean_delta": -0.23086042761802672,
+      "ci95": [
+        -0.2912183403968811,
+        -0.17154237270355224
+      ]
+    },
+    "CU": {
+      "metric": "CU",
+      "pairs": 200,
+      "independent_groups": 200,
+      "seed": 260204683,
+      "mean_delta": -0.564557443857193,
+      "ci95": [
+        -0.6638097202777863,
+        -0.47547572493553164
+      ]
+    },
+    "PC": {
+      "metric": "PC",
+      "pairs": 200,
+      "independent_groups": 200,
+      "seed": 260204683,
+      "mean_delta": 0.22823111116886138,
+      "ci95": [
+        0.14742363572120668,
+        0.31291679203510286
+      ]
+    },
+    "PQ": {
+      "metric": "PQ",
+      "pairs": 200,
+      "independent_groups": 200,
+      "seed": 260204683,
+      "mean_delta": -0.32721171736717225,
+      "ci95": [
+        -0.3920064735412598,
+        -0.2675670874118805
+      ]
+    }
+  },
+  "per_item": [
+    {
+      "id": "108566",
+      "caption": "A woman speaks and taps on a hard surface before running tap water",
+      "source_group": "youtube:wvKpEYswXO0:150",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108566.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/108566.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.252377510070801,
+        "CU": 4.119864463806152,
+        "PC": 3.6245996952056885,
+        "PQ": 5.178922653198242
+      },
+      "generated_scores": {
+        "CE": 3.0203187465667725,
+        "CU": 3.7584033012390137,
+        "PC": 3.416959047317505,
+        "PQ": 4.707396507263184
+      }
+    },
+    {
+      "id": "108362",
+      "caption": "A bird chirps followed by a door bell ringing that causes a woman to gasp and the music plays",
+      "source_group": "youtube:sU53zg9Jp7s:380",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108362.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/108362.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 5.4020280838012695,
+        "CU": 7.412044048309326,
+        "PC": 4.942023754119873,
+        "PQ": 7.165025234222412
+      },
+      "generated_scores": {
+        "CE": 4.498053550720215,
+        "CU": 5.9788737297058105,
+        "PC": 4.068194389343262,
+        "PQ": 6.887967109680176
+      }
+    },
+    {
+      "id": "109777",
+      "caption": "A telephone rings followed by a woman talking",
+      "source_group": "youtube:tG_cFnX0GHI:0",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109777.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/109777.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.174323797225952,
+        "CU": 3.6978466510772705,
+        "PC": 2.5566353797912598,
+        "PQ": 4.7337141036987305
+      },
+      "generated_scores": {
+        "CE": 3.2379403114318848,
+        "CU": 3.0354607105255127,
+        "PC": 2.630221128463745,
+        "PQ": 4.242738723754883
+      }
+    },
+    {
+      "id": "108452",
+      "caption": "A man speaks and wind blows as an aircraft engine becomes louder",
+      "source_group": "youtube:sofxkNWaP0s:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108452.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/108452.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.0579445362091064,
+        "CU": 3.651033639907837,
+        "PC": 4.148075103759766,
+        "PQ": 4.957499027252197
+      },
+      "generated_scores": {
+        "CE": 3.04728102684021,
+        "CU": 2.9728922843933105,
+        "PC": 4.818223476409912,
+        "PQ": 4.473179817199707
+      }
+    },
+    {
+      "id": "97340",
+      "caption": "A music is played followed by a frog croaking and then music is played again",
+      "source_group": "youtube:voJh2gJxXhA:50",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/97340.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/97340.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 5.345631122589111,
+        "CU": 7.735779762268066,
+        "PC": 4.0006632804870605,
+        "PQ": 8.346485137939453
+      },
+      "generated_scores": {
+        "CE": 4.611299991607666,
+        "CU": 7.645684242248535,
+        "PC": 3.3026628494262695,
+        "PQ": 8.158684730529785
+      }
+    },
+    {
+      "id": "108188",
+      "caption": "A woman speaks as frying food sizzles",
+      "source_group": "youtube:wTideSjRFS0:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108188.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/108188.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.2315213680267334,
+        "CU": 3.054978847503662,
+        "PC": 3.3636598587036133,
+        "PQ": 4.2139787673950195
+      },
+      "generated_scores": {
+        "CE": 3.2490057945251465,
+        "CU": 2.9735798835754395,
+        "PC": 3.705557346343994,
+        "PQ": 3.927629232406616
+      }
+    },
+    {
+      "id": "108669",
+      "caption": "Wind blows and women speak as livestock vocalizes",
+      "source_group": "youtube:vXlk0lIQBFo:470",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108669.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/108669.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.5892016887664795,
+        "CU": 4.362234115600586,
+        "PC": 4.3092041015625,
+        "PQ": 4.976153373718262
+      },
+      "generated_scores": {
+        "CE": 3.236227035522461,
+        "CU": 3.5608479976654053,
+        "PC": 4.191230297088623,
+        "PQ": 4.496024131774902
+      }
+    },
+    {
+      "id": "109769",
+      "caption": "Two women and a man talk while a kid cries",
+      "source_group": "youtube:wyllXV6PjKo:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109769.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/109769.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.655523300170898,
+        "CU": 5.17388916015625,
+        "PC": 3.5498714447021484,
+        "PQ": 6.820328235626221
+      },
+      "generated_scores": {
+        "CE": 4.646010398864746,
+        "CU": 5.149973392486572,
+        "PC": 3.2688324451446533,
+        "PQ": 6.340985298156738
+      }
+    },
+    {
+      "id": "108909",
+      "caption": "Children speak and play together",
+      "source_group": "youtube:yVVP8XvWJTo:260",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108909.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/108909.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 5.010732173919678,
+        "CU": 4.710094451904297,
+        "PC": 4.382790565490723,
+        "PQ": 6.302753448486328
+      },
+      "generated_scores": {
+        "CE": 4.500927925109863,
+        "CU": 4.048287391662598,
+        "PC": 4.256503105163574,
+        "PQ": 5.3453049659729
+      }
+    },
+    {
+      "id": "108155",
+      "caption": "Birds chirp and an owl hoots before a man speaks briefly",
+      "source_group": "youtube:wRBHTgrbiwg:50",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108155.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/108155.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 5.279664516448975,
+        "CU": 6.587051868438721,
+        "PC": 3.8410491943359375,
+        "PQ": 6.819324016571045
+      },
+      "generated_scores": {
+        "CE": 5.0397868156433105,
+        "CU": 6.21693229675293,
+        "PC": 3.7109375,
+        "PQ": 6.422078609466553
+      }
+    },
+    {
+      "id": "109537",
+      "caption": "Some clanking with distant murmuring",
+      "source_group": "youtube:uMT_TDZ2mb4:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109537.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/109537.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.2703194618225098,
+        "CU": 4.692739963531494,
+        "PC": 4.001730918884277,
+        "PQ": 5.506351947784424
+      },
+      "generated_scores": {
+        "CE": 3.224895477294922,
+        "CU": 4.497143268585205,
+        "PC": 4.353941917419434,
+        "PQ": 5.384593486785889
+      }
+    },
+    {
+      "id": "107733",
+      "caption": "A toilet flushes and water drains",
+      "source_group": "youtube:sfAvvZwdLCY:20",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/107733.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/107733.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.310527801513672,
+        "CU": 5.377784252166748,
+        "PC": 3.197866678237915,
+        "PQ": 5.880483150482178
+      },
+      "generated_scores": {
+        "CE": 3.001892566680908,
+        "CU": 4.8393874168396,
+        "PC": 3.5102171897888184,
+        "PQ": 5.84391975402832
+      }
+    },
+    {
+      "id": "109429",
+      "caption": "Some men converse over an engine running",
+      "source_group": "youtube:sC_i_y7QS1U:300",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109429.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/109429.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.346409320831299,
+        "CU": 3.630615711212158,
+        "PC": 3.470496654510498,
+        "PQ": 4.255804061889648
+      },
+      "generated_scores": {
+        "CE": 2.9154903888702393,
+        "CU": 3.0411014556884766,
+        "PC": 4.360063552856445,
+        "PQ": 3.9833295345306396
+      }
+    },
+    {
+      "id": "107875",
+      "caption": "Females talk and laugh over gusting wind",
+      "source_group": "youtube:un9VQ_lzgZM:5",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/107875.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/107875.wav",
+      "evaluated_seconds": 9.396375,
+      "reference_scores": {
+        "CE": 2.9780077934265137,
+        "CU": 3.3931221961975098,
+        "PC": 3.8902876377105713,
+        "PQ": 3.953230619430542
+      },
+      "generated_scores": {
+        "CE": 2.883678913116455,
+        "CU": 3.156575918197632,
+        "PC": 4.079931259155273,
+        "PQ": 3.878143072128296
+      }
+    },
+    {
+      "id": "107697",
+      "caption": "A motor runs and stops, and animals squawk and croak",
+      "source_group": "youtube:s4tUs779vBA:160",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/107697.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/107697.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 2.8618721961975098,
+        "CU": 5.123490333557129,
+        "PC": 3.714834451675415,
+        "PQ": 5.127518653869629
+      },
+      "generated_scores": {
+        "CE": 2.261629581451416,
+        "CU": 4.398508071899414,
+        "PC": 3.3752858638763428,
+        "PQ": 5.246523380279541
+      }
+    },
+    {
+      "id": "109503",
+      "caption": "Vehicle tires screech and a man speaks before a car door opens",
+      "source_group": "youtube:sxYkFKFIZD0:20",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109503.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/109503.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.260561466217041,
+        "CU": 4.9297308921813965,
+        "PC": 4.821246147155762,
+        "PQ": 6.081846237182617
+      },
+      "generated_scores": {
+        "CE": 3.043750524520874,
+        "CU": 4.455158710479736,
+        "PC": 4.795168399810791,
+        "PQ": 5.7267069816589355
+      }
+    },
+    {
+      "id": "108249",
+      "caption": "A person is burping then speaks and laughs",
+      "source_group": "youtube:w_AAkbZToh8:0",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108249.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/108249.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.401028633117676,
+        "CU": 4.760248184204102,
+        "PC": 2.8626859188079834,
+        "PQ": 6.244600772857666
+      },
+      "generated_scores": {
+        "CE": 3.221971035003662,
+        "CU": 4.628395080566406,
+        "PC": 2.986077070236206,
+        "PQ": 6.127023696899414
+      }
+    },
+    {
+      "id": "108417",
+      "caption": "Someone sprays a liquid onto a hard surface making a hiss sound",
+      "source_group": "youtube:zO-LSSY92ZM:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108417.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/108417.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 2.2849037647247314,
+        "CU": 4.799973487854004,
+        "PC": 2.653838872909546,
+        "PQ": 5.3712921142578125
+      },
+      "generated_scores": {
+        "CE": 2.4504141807556152,
+        "CU": 4.560070991516113,
+        "PC": 3.225022315979004,
+        "PQ": 5.175205707550049
+      }
+    },
+    {
+      "id": "109288",
+      "caption": "Wind noise takes place into a microphone while rustling occurs",
+      "source_group": "youtube:w8uLijTqtlU:70",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109288.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/109288.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 2.6687769889831543,
+        "CU": 4.015523433685303,
+        "PC": 2.627128839492798,
+        "PQ": 4.803840160369873
+      },
+      "generated_scores": {
+        "CE": 2.088406801223755,
+        "CU": 3.4465813636779785,
+        "PC": 2.7119340896606445,
+        "PQ": 4.168608665466309
+      }
+    },
+    {
+      "id": "96940",
+      "caption": "Metal clacking as food and oil sizzles followed by a woman talking",
+      "source_group": "youtube:vW4x7S1VfQc:150",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/96940.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/96940.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 2.9027020931243896,
+        "CU": 4.842930793762207,
+        "PC": 2.9803662300109863,
+        "PQ": 4.442209720611572
+      },
+      "generated_scores": {
+        "CE": 2.7782609462738037,
+        "CU": 4.180299758911133,
+        "PC": 3.050900459289551,
+        "PQ": 4.4715681076049805
+      }
+    },
+    {
+      "id": "108982",
+      "caption": "A man speaks as water trickles down a stream",
+      "source_group": "youtube:s_apQIQUhFc:280",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108982.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/108982.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 5.861815929412842,
+        "CU": 6.49746036529541,
+        "PC": 3.647470474243164,
+        "PQ": 6.234439849853516
+      },
+      "generated_scores": {
+        "CE": 4.707381248474121,
+        "CU": 4.22896146774292,
+        "PC": 3.6318700313568115,
+        "PQ": 4.680263042449951
+      }
+    },
+    {
+      "id": "109134",
+      "caption": "A small engine idles continuously",
+      "source_group": "youtube:y5WII6cTH7k:40",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109134.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/109134.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 2.6828806400299072,
+        "CU": 5.412381172180176,
+        "PC": 2.3412129878997803,
+        "PQ": 5.538591384887695
+      },
+      "generated_scores": {
+        "CE": 2.400383234024048,
+        "CU": 4.732712745666504,
+        "PC": 2.8757433891296387,
+        "PQ": 5.185130596160889
+      }
+    },
+    {
+      "id": "109205",
+      "caption": "Propeller rearing loudly with some male and female voices interspersed in the background",
+      "source_group": "youtube:vqZuVbG6-HI:130",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109205.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/109205.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 2.5029425621032715,
+        "CU": 4.989899635314941,
+        "PC": 2.6115610599517822,
+        "PQ": 5.684594631195068
+      },
+      "generated_scores": {
+        "CE": 2.2575292587280273,
+        "CU": 2.4338297843933105,
+        "PC": 5.318846702575684,
+        "PQ": 4.092207431793213
+      }
+    },
+    {
+      "id": "109018",
+      "caption": "Material crumbles into a microphone",
+      "source_group": "youtube:vofpvUo6NAw:220",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109018.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/109018.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 2.6324124336242676,
+        "CU": 6.058961391448975,
+        "PC": 2.5237607955932617,
+        "PQ": 6.851789951324463
+      },
+      "generated_scores": {
+        "CE": 2.5806379318237305,
+        "CU": 5.808661460876465,
+        "PC": 2.569380283355713,
+        "PQ": 6.74674129486084
+      }
+    },
+    {
+      "id": "108508",
+      "caption": "A vehicle engine runs and someone speaks",
+      "source_group": "youtube:zF8yoL0rkbI:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108508.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/108508.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 2.7864725589752197,
+        "CU": 4.2510809898376465,
+        "PC": 3.3921008110046387,
+        "PQ": 5.123392581939697
+      },
+      "generated_scores": {
+        "CE": 2.0742177963256836,
+        "CU": 3.1492722034454346,
+        "PC": 4.482769966125488,
+        "PQ": 3.9978601932525635
+      }
+    },
+    {
+      "id": "108315",
+      "caption": "A wooden clack accompanies nearby chirping birds",
+      "source_group": "youtube:yeFvk9x0wWI:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108315.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/108315.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.21003532409668,
+        "CU": 5.7842535972595215,
+        "PC": 3.2323150634765625,
+        "PQ": 6.1023478507995605
+      },
+      "generated_scores": {
+        "CE": 3.909874200820923,
+        "CU": 5.401795864105225,
+        "PC": 2.8347249031066895,
+        "PQ": 6.104715347290039
+      }
+    },
+    {
+      "id": "108050",
+      "caption": "A toilet flushes and water drains",
+      "source_group": "youtube:yaln9y8I7ms:230",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108050.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/108050.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.407196521759033,
+        "CU": 4.908530235290527,
+        "PC": 3.3357698917388916,
+        "PQ": 5.879421710968018
+      },
+      "generated_scores": {
+        "CE": 3.051363706588745,
+        "CU": 4.071719646453857,
+        "PC": 3.400825023651123,
+        "PQ": 5.314292907714844
+      }
+    },
+    {
+      "id": "108039",
+      "caption": "Two men speak as a buffeting wind blows",
+      "source_group": "youtube:y8WEcpOlT3I:40",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108039.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/108039.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 2.794163942337036,
+        "CU": 3.332693338394165,
+        "PC": 3.6615805625915527,
+        "PQ": 4.518919944763184
+      },
+      "generated_scores": {
+        "CE": 3.0290305614471436,
+        "CU": 3.380798816680908,
+        "PC": 4.100694179534912,
+        "PQ": 4.623586654663086
+      }
+    },
+    {
+      "id": "108450",
+      "caption": "Water rushes by followed by a motorcycle zooming by in the distance",
+      "source_group": "youtube:s4Uz1Ffgo04:100",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108450.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/108450.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.2530713081359863,
+        "CU": 4.7033209800720215,
+        "PC": 4.221093654632568,
+        "PQ": 5.595794677734375
+      },
+      "generated_scores": {
+        "CE": 3.1043930053710938,
+        "CU": 3.8794875144958496,
+        "PC": 5.304017066955566,
+        "PQ": 4.969673156738281
+      }
+    },
+    {
+      "id": "108156",
+      "caption": "Birds chirp and pigeons vocalize while walking around",
+      "source_group": "youtube:wIvYjuR3nrg:9",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108156.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/108156.wav",
+      "evaluated_seconds": 9.053541666666666,
+      "reference_scores": {
+        "CE": 4.599792003631592,
+        "CU": 5.986170768737793,
+        "PC": 4.148369312286377,
+        "PQ": 6.555626392364502
+      },
+      "generated_scores": {
+        "CE": 3.9989094734191895,
+        "CU": 5.092296123504639,
+        "PC": 4.189318656921387,
+        "PQ": 6.503764629364014
+      }
+    },
+    {
+      "id": "107642",
+      "caption": "A person is whistling a tune",
+      "source_group": "youtube:scYRUkrFLiQ:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/107642.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/107642.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 5.6418280601501465,
+        "CU": 6.092237949371338,
+        "PC": 1.7323089838027954,
+        "PQ": 6.837248802185059
+      },
+      "generated_scores": {
+        "CE": 5.62868595123291,
+        "CU": 6.712770462036133,
+        "PC": 1.6976336240768433,
+        "PQ": 7.014893531799316
+      }
+    },
+    {
+      "id": "108945",
+      "caption": "An audience gives applause as a man yells and a group sings",
+      "source_group": "youtube:tdWhHV3X25Q:60",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108945.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/108945.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 5.235828399658203,
+        "CU": 6.0334038734436035,
+        "PC": 5.121517658233643,
+        "PQ": 6.811081409454346
+      },
+      "generated_scores": {
+        "CE": 5.1099467277526855,
+        "CU": 5.21902322769165,
+        "PC": 5.0552449226379395,
+        "PQ": 6.631579399108887
+      }
+    },
+    {
+      "id": "108924",
+      "caption": "Water splashing and a person laughs in the distance then a man speaks nearby",
+      "source_group": "youtube:vddP56-ogds:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108924.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/108924.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.3616838455200195,
+        "CU": 4.9869513511657715,
+        "PC": 4.140449047088623,
+        "PQ": 5.867053508758545
+      },
+      "generated_scores": {
+        "CE": 3.725165367126465,
+        "CU": 4.331045150756836,
+        "PC": 4.2249016761779785,
+        "PQ": 5.581690788269043
+      }
+    },
+    {
+      "id": "108770",
+      "caption": "A mechanical buzzing getting louder",
+      "source_group": "youtube:sEprKHm8Sj8:90",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108770.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/108770.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.041574478149414,
+        "CU": 5.547585487365723,
+        "PC": 2.914754629135132,
+        "PQ": 6.1216654777526855
+      },
+      "generated_scores": {
+        "CE": 2.6702659130096436,
+        "CU": 4.332862854003906,
+        "PC": 3.9173619747161865,
+        "PQ": 5.5032501220703125
+      }
+    },
+    {
+      "id": "108585",
+      "caption": "A man speaks in the background while a slow tick repeats",
+      "source_group": "youtube:vZAw4apG0Es:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108585.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/108585.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.233513355255127,
+        "CU": 4.473647117614746,
+        "PC": 3.2987911701202393,
+        "PQ": 5.220200538635254
+      },
+      "generated_scores": {
+        "CE": 3.0668556690216064,
+        "CU": 3.5213568210601807,
+        "PC": 3.3294403553009033,
+        "PQ": 4.6671295166015625
+      }
+    },
+    {
+      "id": "109696",
+      "caption": "Scraping and female speech with distant music",
+      "source_group": "youtube:yHeVV-xeOxQ:130",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109696.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/109696.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.414809465408325,
+        "CU": 4.954342365264893,
+        "PC": 4.184152126312256,
+        "PQ": 6.415709018707275
+      },
+      "generated_scores": {
+        "CE": 3.3167269229888916,
+        "CU": 4.691215991973877,
+        "PC": 3.5157086849212646,
+        "PQ": 5.782748222351074
+      }
+    },
+    {
+      "id": "107478",
+      "caption": "An animal bleats and cries out and metal bangs",
+      "source_group": "youtube:xfudFO976zE:0",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/107478.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/107478.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.207486629486084,
+        "CU": 5.318685054779053,
+        "PC": 3.3230340480804443,
+        "PQ": 6.534247398376465
+      },
+      "generated_scores": {
+        "CE": 2.9462544918060303,
+        "CU": 5.058628082275391,
+        "PC": 3.1486947536468506,
+        "PQ": 6.762890338897705
+      }
+    },
+    {
+      "id": "108802",
+      "caption": "A vehicle accelerates and squeals tires",
+      "source_group": "youtube:wudZTNBtVqc:60",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108802.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/108802.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.2843260765075684,
+        "CU": 5.386205196380615,
+        "PC": 2.8774614334106445,
+        "PQ": 6.39370059967041
+      },
+      "generated_scores": {
+        "CE": 3.270491361618042,
+        "CU": 5.035046100616455,
+        "PC": 3.0663623809814453,
+        "PQ": 6.0795769691467285
+      }
+    },
+    {
+      "id": "109808",
+      "caption": "Several ducks quack and cocks crow far away",
+      "source_group": "youtube:sNB8zxXneIM:20",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109808.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/109808.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.134527683258057,
+        "CU": 5.405050277709961,
+        "PC": 3.8323416709899902,
+        "PQ": 6.62460470199585
+      },
+      "generated_scores": {
+        "CE": 4.391310214996338,
+        "CU": 5.168398857116699,
+        "PC": 3.523655414581299,
+        "PQ": 6.338671684265137
+      }
+    },
+    {
+      "id": "108565",
+      "caption": "A frog vocalizes while birds chirp",
+      "source_group": "youtube:vMf1dLD6Sng:6",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108565.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/108565.wav",
+      "evaluated_seconds": 9.127833333333333,
+      "reference_scores": {
+        "CE": 3.9017999172210693,
+        "CU": 6.061422348022461,
+        "PC": 3.1736621856689453,
+        "PQ": 6.129027366638184
+      },
+      "generated_scores": {
+        "CE": 3.0710487365722656,
+        "CU": 5.775483131408691,
+        "PC": 2.670881748199463,
+        "PQ": 6.459707260131836
+      }
+    },
+    {
+      "id": "97138",
+      "caption": "A person burps loudly for a long time nearby",
+      "source_group": "youtube:vf44CgrjT0A:20",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/97138.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/97138.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.4096436500549316,
+        "CU": 5.745575428009033,
+        "PC": 2.042757987976074,
+        "PQ": 6.55033540725708
+      },
+      "generated_scores": {
+        "CE": 2.760082483291626,
+        "CU": 5.739968776702881,
+        "PC": 2.217585325241089,
+        "PQ": 5.694126605987549
+      }
+    },
+    {
+      "id": "109531",
+      "caption": "A man speaking together with birds chirping and distant murmuring",
+      "source_group": "youtube:uiS58TNyUiw:430",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109531.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/109531.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.2815823554992676,
+        "CU": 4.240078926086426,
+        "PC": 3.37602162361145,
+        "PQ": 5.268243789672852
+      },
+      "generated_scores": {
+        "CE": 3.157078266143799,
+        "CU": 3.7965517044067383,
+        "PC": 3.2821993827819824,
+        "PQ": 4.918590068817139
+      }
+    },
+    {
+      "id": "107895",
+      "caption": "A machine beeps continuously",
+      "source_group": "youtube:y682ml90jGw:11",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/107895.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/107895.wav",
+      "evaluated_seconds": 9.282666666666668,
+      "reference_scores": {
+        "CE": 2.9048125743865967,
+        "CU": 6.726761817932129,
+        "PC": 1.6582393646240234,
+        "PQ": 7.423694610595703
+      },
+      "generated_scores": {
+        "CE": 3.302077293395996,
+        "CU": 6.972494125366211,
+        "PC": 1.543576955795288,
+        "PQ": 8.213582992553711
+      }
+    },
+    {
+      "id": "108449",
+      "caption": "An aircraft engine runs",
+      "source_group": "youtube:yLCORCnd35Q:0",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108449.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/108449.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.042160749435425,
+        "CU": 5.229193210601807,
+        "PC": 3.193683624267578,
+        "PQ": 5.649806499481201
+      },
+      "generated_scores": {
+        "CE": 2.7407052516937256,
+        "CU": 4.543249607086182,
+        "PC": 3.7193243503570557,
+        "PQ": 4.856863498687744
+      }
+    },
+    {
+      "id": "108936",
+      "caption": "A dark barks and whimpers",
+      "source_group": "youtube:sYj4hpDUZDQ:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108936.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/108936.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.170090436935425,
+        "CU": 4.804799556732178,
+        "PC": 3.0146403312683105,
+        "PQ": 5.312084674835205
+      },
+      "generated_scores": {
+        "CE": 3.4395294189453125,
+        "CU": 5.174376010894775,
+        "PC": 2.9117140769958496,
+        "PQ": 5.475981712341309
+      }
+    },
+    {
+      "id": "107621",
+      "caption": "A young woman speaks and laughs and an animal snorts",
+      "source_group": "youtube:uEU-Hg5MTN8:27",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/107621.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/107621.wav",
+      "evaluated_seconds": 9.13025,
+      "reference_scores": {
+        "CE": 4.981932163238525,
+        "CU": 5.967287063598633,
+        "PC": 2.5463807582855225,
+        "PQ": 7.267608165740967
+      },
+      "generated_scores": {
+        "CE": 4.4587507247924805,
+        "CU": 5.491425037384033,
+        "PC": 2.2016420364379883,
+        "PQ": 7.089873313903809
+      }
+    },
+    {
+      "id": "108397",
+      "caption": "A frog vocalizes as birds chirp",
+      "source_group": "youtube:wqUmIEzuNz4:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108397.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/108397.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.092642307281494,
+        "CU": 6.086587429046631,
+        "PC": 3.4829115867614746,
+        "PQ": 6.481296062469482
+      },
+      "generated_scores": {
+        "CE": 3.778991222381592,
+        "CU": 5.621178150177002,
+        "PC": 3.247130870819092,
+        "PQ": 6.595898628234863
+      }
+    },
+    {
+      "id": "109344",
+      "caption": "Someone whistles a song",
+      "source_group": "youtube:sIXTftIuUgw:90",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109344.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/109344.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 5.5690436363220215,
+        "CU": 7.526490211486816,
+        "PC": 1.609942078590393,
+        "PQ": 6.958942890167236
+      },
+      "generated_scores": {
+        "CE": 5.298226833343506,
+        "CU": 7.183257102966309,
+        "PC": 1.6195951700210571,
+        "PQ": 6.738190650939941
+      }
+    },
+    {
+      "id": "109509",
+      "caption": "A man talks followed by a woman shouting",
+      "source_group": "youtube:s3cT_DAj31g:80",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109509.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/109509.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 5.306914329528809,
+        "CU": 5.746097564697266,
+        "PC": 3.5507848262786865,
+        "PQ": 6.498487949371338
+      },
+      "generated_scores": {
+        "CE": 5.007852077484131,
+        "CU": 5.591341495513916,
+        "PC": 3.281179428100586,
+        "PQ": 6.357812881469727
+      }
+    },
+    {
+      "id": "109131",
+      "caption": "Multiple birds vocalize and wind blows",
+      "source_group": "youtube:uoGVs9yUqY4:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109131.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/109131.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.6854567527771,
+        "CU": 5.310375213623047,
+        "PC": 3.8470120429992676,
+        "PQ": 6.221850872039795
+      },
+      "generated_scores": {
+        "CE": 4.042405605316162,
+        "CU": 4.291100025177002,
+        "PC": 3.5494964122772217,
+        "PQ": 5.606632232666016
+      }
+    },
+    {
+      "id": "107916",
+      "caption": "A woman speaks happily and an animal chirps",
+      "source_group": "youtube:uWAAAL4CIoc:0",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/107916.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/107916.wav",
+      "evaluated_seconds": 5.851458333333333,
+      "reference_scores": {
+        "CE": 4.234157085418701,
+        "CU": 4.806030750274658,
+        "PC": 2.1601815223693848,
+        "PQ": 5.2625226974487305
+      },
+      "generated_scores": {
+        "CE": 3.9376938343048096,
+        "CU": 4.687027454376221,
+        "PC": 2.0514299869537354,
+        "PQ": 5.515011310577393
+      }
+    },
+    {
+      "id": "107951",
+      "caption": "A small voice speaks, music plays followed by a double whoosh, and then a bell dings",
+      "source_group": "youtube:tQWGZLItBXk:170",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/107951.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/107951.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.980365753173828,
+        "CU": 8.127145767211914,
+        "PC": 5.13694953918457,
+        "PQ": 8.400050163269043
+      },
+      "generated_scores": {
+        "CE": 4.813986301422119,
+        "CU": 8.068939208984375,
+        "PC": 4.9988813400268555,
+        "PQ": 8.293513298034668
+      }
+    },
+    {
+      "id": "107789",
+      "caption": "A crowd yells, reacts and applauds",
+      "source_group": "youtube:wz_tCSUxOf8:130",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/107789.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/107789.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 5.382465362548828,
+        "CU": 7.072509288787842,
+        "PC": 4.735075950622559,
+        "PQ": 6.908812046051025
+      },
+      "generated_scores": {
+        "CE": 4.376523494720459,
+        "CU": 5.43520450592041,
+        "PC": 4.8522725105285645,
+        "PQ": 6.268083572387695
+      }
+    },
+    {
+      "id": "109201",
+      "caption": "A man speaks while a machine runs before a smoke alarm beeps",
+      "source_group": "youtube:sG7TyPnFDR0:180",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109201.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/109201.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.929532527923584,
+        "CU": 4.421363830566406,
+        "PC": 3.662874937057495,
+        "PQ": 5.817058086395264
+      },
+      "generated_scores": {
+        "CE": 4.115038871765137,
+        "CU": 4.209463119506836,
+        "PC": 3.6505684852600098,
+        "PQ": 5.7312517166137695
+      }
+    },
+    {
+      "id": "108152",
+      "caption": "A railroad crossing bell rings as a train horn blows",
+      "source_group": "youtube:tZGN5a7ybxo:60",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108152.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/108152.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.291018486022949,
+        "CU": 4.785724639892578,
+        "PC": 4.6104021072387695,
+        "PQ": 5.124758720397949
+      },
+      "generated_scores": {
+        "CE": 3.2724456787109375,
+        "CU": 4.355871677398682,
+        "PC": 5.174298286437988,
+        "PQ": 5.242677688598633
+      }
+    },
+    {
+      "id": "107783",
+      "caption": "A male speaks over some small clicks",
+      "source_group": "youtube:uXxVebHsGZ8:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/107783.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/107783.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.705428600311279,
+        "CU": 5.216053485870361,
+        "PC": 2.4318790435791016,
+        "PQ": 6.000768661499023
+      },
+      "generated_scores": {
+        "CE": 4.597973346710205,
+        "CU": 4.984424591064453,
+        "PC": 2.14951229095459,
+        "PQ": 5.988048076629639
+      }
+    },
+    {
+      "id": "107708",
+      "caption": "A woman speaks and a baby laughs",
+      "source_group": "youtube:tO_j4tdLRaA:70",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/107708.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/107708.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.144680023193359,
+        "CU": 4.858556270599365,
+        "PC": 3.1111698150634766,
+        "PQ": 6.584404468536377
+      },
+      "generated_scores": {
+        "CE": 4.021856307983398,
+        "CU": 4.89242696762085,
+        "PC": 3.085982322692871,
+        "PQ": 6.674684524536133
+      }
+    },
+    {
+      "id": "108054",
+      "caption": "Water gurgles, metal squeaks and the water stops",
+      "source_group": "youtube:x4a9YGIw4ok:120",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108054.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/108054.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.4825124740600586,
+        "CU": 6.145256042480469,
+        "PC": 3.6154627799987793,
+        "PQ": 6.764623641967773
+      },
+      "generated_scores": {
+        "CE": 3.0589609146118164,
+        "CU": 4.815701961517334,
+        "PC": 3.637209415435791,
+        "PQ": 6.109325408935547
+      }
+    },
+    {
+      "id": "108438",
+      "caption": "Water splashes as an animal walks through",
+      "source_group": "youtube:w1ir-sZ3Im8:90",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108438.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/108438.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.303384780883789,
+        "CU": 6.867850303649902,
+        "PC": 2.867314100265503,
+        "PQ": 4.4490556716918945
+      },
+      "generated_scores": {
+        "CE": 1.9095754623413086,
+        "CU": 2.83083438873291,
+        "PC": 3.480041980743408,
+        "PQ": 3.555864095687866
+      }
+    },
+    {
+      "id": "109090",
+      "caption": "Someone is typing on a computer keyboard",
+      "source_group": "youtube:wob-3S4VjMs:140",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109090.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/109090.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 2.8486781120300293,
+        "CU": 6.781985759735107,
+        "PC": 2.0890586376190186,
+        "PQ": 7.099742412567139
+      },
+      "generated_scores": {
+        "CE": 2.823465585708618,
+        "CU": 6.005507946014404,
+        "PC": 2.262979507446289,
+        "PQ": 6.865005016326904
+      }
+    },
+    {
+      "id": "107799",
+      "caption": "A train horn blows as it passes by",
+      "source_group": "youtube:zVacuqSb4LI:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/107799.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/107799.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.2156128883361816,
+        "CU": 5.0463948249816895,
+        "PC": 3.6336193084716797,
+        "PQ": 5.380688190460205
+      },
+      "generated_scores": {
+        "CE": 3.1026628017425537,
+        "CU": 4.685489177703857,
+        "PC": 4.720572471618652,
+        "PQ": 5.2415361404418945
+      }
+    },
+    {
+      "id": "108463",
+      "caption": "A man speaks while turning a water faucet on",
+      "source_group": "youtube:vf9xf3vMsGM:540",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108463.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/108463.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.3207926750183105,
+        "CU": 5.180239677429199,
+        "PC": 2.853820323944092,
+        "PQ": 6.242011070251465
+      },
+      "generated_scores": {
+        "CE": 4.6736040115356445,
+        "CU": 5.148604393005371,
+        "PC": 3.021970748901367,
+        "PQ": 6.097576141357422
+      }
+    },
+    {
+      "id": "109212",
+      "caption": "An engine idles consistently before sputtering some",
+      "source_group": "youtube:rwT__ERCUno:90",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109212.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/109212.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 2.609994888305664,
+        "CU": 5.5738301277160645,
+        "PC": 2.952727794647217,
+        "PQ": 6.160405158996582
+      },
+      "generated_scores": {
+        "CE": 2.839658260345459,
+        "CU": 3.280670642852783,
+        "PC": 4.721630096435547,
+        "PQ": 5.0522942543029785
+      }
+    },
+    {
+      "id": "108979",
+      "caption": "A machine runs continuously",
+      "source_group": "youtube:wdXV3Pv0jiY:11",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108979.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/108979.wav",
+      "evaluated_seconds": 9.433583333333333,
+      "reference_scores": {
+        "CE": 2.19670033454895,
+        "CU": 5.33808708190918,
+        "PC": 2.791318416595459,
+        "PQ": 5.344659805297852
+      },
+      "generated_scores": {
+        "CE": 2.584571361541748,
+        "CU": 4.802643775939941,
+        "PC": 3.647988796234131,
+        "PQ": 5.102011203765869
+      }
+    },
+    {
+      "id": "108195",
+      "caption": "A vehicles accelerate quickly and someone laughs",
+      "source_group": "youtube:uWPRNLnpy7Y:10",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108195.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/108195.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.4782233238220215,
+        "CU": 5.905331134796143,
+        "PC": 2.2923333644866943,
+        "PQ": 6.653290271759033
+      },
+      "generated_scores": {
+        "CE": 3.8255670070648193,
+        "CU": 6.200023651123047,
+        "PC": 2.452223539352417,
+        "PQ": 6.828311920166016
+      }
+    },
+    {
+      "id": "109285",
+      "caption": "A door opens and closes",
+      "source_group": "youtube:vBHyYJ8p_L0:2",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109285.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/109285.wav",
+      "evaluated_seconds": 9.61,
+      "reference_scores": {
+        "CE": 2.781975030899048,
+        "CU": 4.154693126678467,
+        "PC": 2.9067893028259277,
+        "PQ": 5.302940845489502
+      },
+      "generated_scores": {
+        "CE": 2.7285516262054443,
+        "CU": 4.004449844360352,
+        "PC": 2.8142006397247314,
+        "PQ": 5.155078887939453
+      }
+    },
+    {
+      "id": "101987",
+      "caption": "Paper folding and crinkling",
+      "source_group": "youtube:zPpG3RD8lSs:20",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/101987.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/101987.wav",
+      "evaluated_seconds": 8.932083333333333,
+      "reference_scores": {
+        "CE": 2.974198579788208,
+        "CU": 4.79660701751709,
+        "PC": 2.9055609703063965,
+        "PQ": 6.028628826141357
+      },
+      "generated_scores": {
+        "CE": 2.8063271045684814,
+        "CU": 4.546473026275635,
+        "PC": 2.7159857749938965,
+        "PQ": 5.991391658782959
+      }
+    },
+    {
+      "id": "107737",
+      "caption": "A child yells and another yells",
+      "source_group": "youtube:vMDHu7Lxcgw:410",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/107737.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/107737.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.900196552276611,
+        "CU": 6.069940567016602,
+        "PC": 3.1456589698791504,
+        "PQ": 6.446506500244141
+      },
+      "generated_scores": {
+        "CE": 4.318774700164795,
+        "CU": 5.408181667327881,
+        "PC": 2.838873863220215,
+        "PQ": 5.809696197509766
+      }
+    },
+    {
+      "id": "107767",
+      "caption": "Small dogs growl, bark and yip.",
+      "source_group": "youtube:sShpyu2l4YQ:0",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/107767.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/107767.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.7331528663635254,
+        "CU": 5.579029560089111,
+        "PC": 2.700251340866089,
+        "PQ": 6.288599014282227
+      },
+      "generated_scores": {
+        "CE": 4.08461856842041,
+        "CU": 5.708341598510742,
+        "PC": 2.454378843307495,
+        "PQ": 6.735276699066162
+      }
+    },
+    {
+      "id": "109424",
+      "caption": "Several beeps are followed by a hit and a woman talking",
+      "source_group": "youtube:w34HjHr6gAY:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109424.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/109424.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.863346815109253,
+        "CU": 6.960842132568359,
+        "PC": 5.466588020324707,
+        "PQ": 8.04345703125
+      },
+      "generated_scores": {
+        "CE": 3.33988356590271,
+        "CU": 6.2549567222595215,
+        "PC": 5.218611717224121,
+        "PQ": 7.206736087799072
+      }
+    },
+    {
+      "id": "109692",
+      "caption": "Birds coo incessantly",
+      "source_group": "youtube:yZrFNS7GFBQ:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109692.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/109692.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.020862102508545,
+        "CU": 5.450307846069336,
+        "PC": 2.586719512939453,
+        "PQ": 5.9319353103637695
+      },
+      "generated_scores": {
+        "CE": 3.626826286315918,
+        "CU": 4.43385648727417,
+        "PC": 2.3613171577453613,
+        "PQ": 5.253623962402344
+      }
+    },
+    {
+      "id": "108898",
+      "caption": "Someone whistles briefly",
+      "source_group": "youtube:uFoga8sHpiw:90",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108898.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/108898.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.7694249153137207,
+        "CU": 4.486833572387695,
+        "PC": 1.9524999856948853,
+        "PQ": 5.7345380783081055
+      },
+      "generated_scores": {
+        "CE": 4.151708602905273,
+        "CU": 4.587690353393555,
+        "PC": 1.8810855150222778,
+        "PQ": 5.998711585998535
+      }
+    },
+    {
+      "id": "109607",
+      "caption": "A door slams shut roughly",
+      "source_group": "youtube:zkKdxzNC97Y:27",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109607.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/109607.wav",
+      "evaluated_seconds": 8.96775,
+      "reference_scores": {
+        "CE": 2.7773890495300293,
+        "CU": 4.622104644775391,
+        "PC": 2.2379884719848633,
+        "PQ": 5.466652870178223
+      },
+      "generated_scores": {
+        "CE": 2.675529718399048,
+        "CU": 4.422568321228027,
+        "PC": 2.184818744659424,
+        "PQ": 5.506035804748535
+      }
+    },
+    {
+      "id": "108628",
+      "caption": "A man speaks as a car is passing by",
+      "source_group": "youtube:sK4u5T8hW78:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108628.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/108628.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.876462936401367,
+        "CU": 5.225565433502197,
+        "PC": 2.8596489429473877,
+        "PQ": 6.1945600509643555
+      },
+      "generated_scores": {
+        "CE": 4.602190017700195,
+        "CU": 4.8458075523376465,
+        "PC": 2.4128942489624023,
+        "PQ": 5.751589298248291
+      }
+    },
+    {
+      "id": "99259",
+      "caption": "Sirens ring and approach with humming of distant traffic",
+      "source_group": "youtube:xERFUeZONz8:0",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/99259.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/99259.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.468075752258301,
+        "CU": 6.585502624511719,
+        "PC": 2.207852840423584,
+        "PQ": 7.095473289489746
+      },
+      "generated_scores": {
+        "CE": 3.499842643737793,
+        "CU": 7.138887405395508,
+        "PC": 2.0085062980651855,
+        "PQ": 7.455220699310303
+      }
+    },
+    {
+      "id": "109049",
+      "caption": "A train horn sounds as a railroad passing bell rings",
+      "source_group": "youtube:zgUgkpk78xU:70",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109049.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/109049.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.4755330085754395,
+        "CU": 5.344537734985352,
+        "PC": 3.950634002685547,
+        "PQ": 5.755794048309326
+      },
+      "generated_scores": {
+        "CE": 3.1594085693359375,
+        "CU": 4.5742034912109375,
+        "PC": 4.862285614013672,
+        "PQ": 5.422806739807129
+      }
+    },
+    {
+      "id": "95987",
+      "caption": "A train whistle keeps going off while the clickety-clack of the train on the rails are continuous",
+      "source_group": "youtube:ukg5L09Wpvo:150",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/95987.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/95987.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.5106201171875,
+        "CU": 5.6311187744140625,
+        "PC": 3.257291316986084,
+        "PQ": 5.700462818145752
+      },
+      "generated_scores": {
+        "CE": 3.1389267444610596,
+        "CU": 5.221493721008301,
+        "PC": 3.7812588214874268,
+        "PQ": 5.645121097564697
+      }
+    },
+    {
+      "id": "109395",
+      "caption": "Waves of water rumble",
+      "source_group": "youtube:vwqaIHKxLvM:20",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109395.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/109395.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 2.728395462036133,
+        "CU": 4.045951843261719,
+        "PC": 2.747025966644287,
+        "PQ": 4.756620407104492
+      },
+      "generated_scores": {
+        "CE": 2.1116864681243896,
+        "CU": 3.714237928390503,
+        "PC": 3.062467336654663,
+        "PQ": 4.156146049499512
+      }
+    },
+    {
+      "id": "107867",
+      "caption": "Distant men speak as a spray can nozzle is depressed",
+      "source_group": "youtube:rwtmaKiCcQU:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/107867.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/107867.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 2.9195661544799805,
+        "CU": 4.247603416442871,
+        "PC": 3.944009304046631,
+        "PQ": 5.250170707702637
+      },
+      "generated_scores": {
+        "CE": 3.0531413555145264,
+        "CU": 3.9947152137756348,
+        "PC": 4.3891472816467285,
+        "PQ": 4.997396469116211
+      }
+    },
+    {
+      "id": "109271",
+      "caption": "Multiple people speak and children yell while water gurgles",
+      "source_group": "youtube:vb1fPSD_I4c:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109271.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/109271.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.4879045486450195,
+        "CU": 4.526586532592773,
+        "PC": 3.9883265495300293,
+        "PQ": 4.51747465133667
+      },
+      "generated_scores": {
+        "CE": 3.256195068359375,
+        "CU": 4.51330041885376,
+        "PC": 3.905491828918457,
+        "PQ": 4.573333740234375
+      }
+    },
+    {
+      "id": "107476",
+      "caption": "A flush is followed by gurgling water, then another flush",
+      "source_group": "youtube:tqR406bGi_E:40",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/107476.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/107476.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.599775552749634,
+        "CU": 6.699372291564941,
+        "PC": 2.9802889823913574,
+        "PQ": 6.731643199920654
+      },
+      "generated_scores": {
+        "CE": 3.051506757736206,
+        "CU": 4.900800704956055,
+        "PC": 3.9729628562927246,
+        "PQ": 6.0600409507751465
+      }
+    },
+    {
+      "id": "109099",
+      "caption": "A boat travels through the waves as the wind blows loudly and a man speaks over a radio",
+      "source_group": "youtube:tDVADusiIoc:60",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109099.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/109099.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.6134161949157715,
+        "CU": 4.241133689880371,
+        "PC": 4.336946487426758,
+        "PQ": 4.78232479095459
+      },
+      "generated_scores": {
+        "CE": 3.168659210205078,
+        "CU": 4.125428199768066,
+        "PC": 4.335992336273193,
+        "PQ": 4.900434494018555
+      }
+    },
+    {
+      "id": "108746",
+      "caption": "A dog whimpers as someone inhales/exhales briefly",
+      "source_group": "youtube:vmrxwuAMb2I:40",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108746.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/108746.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.256590843200684,
+        "CU": 5.777774333953857,
+        "PC": 2.206411361694336,
+        "PQ": 6.717970848083496
+      },
+      "generated_scores": {
+        "CE": 4.240640640258789,
+        "CU": 5.8734941482543945,
+        "PC": 2.204035758972168,
+        "PQ": 7.033755302429199
+      }
+    },
+    {
+      "id": "98868",
+      "caption": "People clap and speak in the distance",
+      "source_group": "youtube:wwyfGO2J__4:90",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/98868.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/98868.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.013497829437256,
+        "CU": 5.613039970397949,
+        "PC": 4.0546393394470215,
+        "PQ": 6.499178886413574
+      },
+      "generated_scores": {
+        "CE": 3.2556939125061035,
+        "CU": 4.835133075714111,
+        "PC": 3.445854902267456,
+        "PQ": 5.8421430587768555
+      }
+    },
+    {
+      "id": "108218",
+      "caption": "A stream runs then someone speaks",
+      "source_group": "youtube:wbHTKEJZyhc:20",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108218.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/108218.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.258601188659668,
+        "CU": 4.953033924102783,
+        "PC": 2.6681675910949707,
+        "PQ": 5.2799201011657715
+      },
+      "generated_scores": {
+        "CE": 3.536877155303955,
+        "CU": 5.542399883270264,
+        "PC": 3.313448429107666,
+        "PQ": 5.002057075500488
+      }
+    },
+    {
+      "id": "108973",
+      "caption": "A person whistles and clicks a mouse",
+      "source_group": "youtube:zCrAfDfv6-A:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108973.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/108973.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 5.199961185455322,
+        "CU": 5.810229301452637,
+        "PC": 2.2568249702453613,
+        "PQ": 5.999049663543701
+      },
+      "generated_scores": {
+        "CE": 4.127854824066162,
+        "CU": 5.679616451263428,
+        "PC": 2.1454577445983887,
+        "PQ": 5.936913013458252
+      }
+    },
+    {
+      "id": "108069",
+      "caption": "A person sniffs and sneezes",
+      "source_group": "youtube:uRlbY6_aoBU:0",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108069.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/108069.wav",
+      "evaluated_seconds": 5.99075,
+      "reference_scores": {
+        "CE": 3.4621143341064453,
+        "CU": 5.591536045074463,
+        "PC": 1.901512622833252,
+        "PQ": 6.973389148712158
+      },
+      "generated_scores": {
+        "CE": 3.025665521621704,
+        "CU": 5.3208327293396,
+        "PC": 1.846570611000061,
+        "PQ": 7.101686954498291
+      }
+    },
+    {
+      "id": "108928",
+      "caption": "A man speaks while a rooster crows and other people speak in the background",
+      "source_group": "youtube:wz7N8YRy74I:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108928.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/108928.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.413997650146484,
+        "CU": 4.352941989898682,
+        "PC": 4.032530307769775,
+        "PQ": 5.770042896270752
+      },
+      "generated_scores": {
+        "CE": 4.473584175109863,
+        "CU": 4.03976583480835,
+        "PC": 3.7221550941467285,
+        "PQ": 5.468660354614258
+      }
+    },
+    {
+      "id": "108632",
+      "caption": "A man speaks as music plays before artillery is fired",
+      "source_group": "youtube:vcmWS_mvti8:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108632.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/108632.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 5.56511926651001,
+        "CU": 7.084033012390137,
+        "PC": 6.532863616943359,
+        "PQ": 7.336355209350586
+      },
+      "generated_scores": {
+        "CE": 5.071936130523682,
+        "CU": 5.837381362915039,
+        "PC": 6.371854305267334,
+        "PQ": 6.9243388175964355
+      }
+    },
+    {
+      "id": "109634",
+      "caption": "Loud intermittent buzzing with intermittent laughter",
+      "source_group": "youtube:sLUnaPT5gM8:0",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109634.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/109634.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.9643163681030273,
+        "CU": 6.260380268096924,
+        "PC": 2.5707316398620605,
+        "PQ": 7.334198474884033
+      },
+      "generated_scores": {
+        "CE": 3.9229719638824463,
+        "CU": 5.85728645324707,
+        "PC": 2.655632495880127,
+        "PQ": 6.956447124481201
+      }
+    },
+    {
+      "id": "107730",
+      "caption": "An adult man speaks over glass clinking",
+      "source_group": "youtube:u6jIvCtKarQ:70",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/107730.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/107730.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.9405295848846436,
+        "CU": 5.268514633178711,
+        "PC": 3.057318925857544,
+        "PQ": 6.800410270690918
+      },
+      "generated_scores": {
+        "CE": 4.022902488708496,
+        "CU": 5.25685977935791,
+        "PC": 2.6596665382385254,
+        "PQ": 6.849888801574707
+      }
+    },
+    {
+      "id": "108157",
+      "caption": "Bees buzz as wind blows",
+      "source_group": "youtube:tMJne1a4AFI:0",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108157.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/108157.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 2.975874900817871,
+        "CU": 4.439827919006348,
+        "PC": 3.412914276123047,
+        "PQ": 5.452721118927002
+      },
+      "generated_scores": {
+        "CE": 2.996062755584717,
+        "CU": 4.015161037445068,
+        "PC": 3.803722381591797,
+        "PQ": 5.134130954742432
+      }
+    },
+    {
+      "id": "109822",
+      "caption": "Someone snores nearby",
+      "source_group": "youtube:xzKKf9bKNUo:10",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109822.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/109822.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.0498316287994385,
+        "CU": 5.160693168640137,
+        "PC": 2.8473687171936035,
+        "PQ": 5.949748992919922
+      },
+      "generated_scores": {
+        "CE": 3.006223440170288,
+        "CU": 5.1250457763671875,
+        "PC": 2.5573785305023193,
+        "PQ": 5.787197589874268
+      }
+    },
+    {
+      "id": "108151",
+      "caption": "Vehicle engines race around a track as a man commentates",
+      "source_group": "youtube:sZPuqDgX2V0:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108151.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/108151.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.06190824508667,
+        "CU": 5.029738903045654,
+        "PC": 3.5281929969787598,
+        "PQ": 5.733819007873535
+      },
+      "generated_scores": {
+        "CE": 3.236382484436035,
+        "CU": 3.7547035217285156,
+        "PC": 5.8388671875,
+        "PQ": 4.926680564880371
+      }
+    },
+    {
+      "id": "108967",
+      "caption": "A man speaks uses a drill",
+      "source_group": "youtube:x5eIC7S0fbg:60",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108967.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/108967.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.420597553253174,
+        "CU": 5.005073070526123,
+        "PC": 2.5968363285064697,
+        "PQ": 5.695430755615234
+      },
+      "generated_scores": {
+        "CE": 4.3864545822143555,
+        "CU": 4.957333087921143,
+        "PC": 2.412415027618408,
+        "PQ": 5.648470401763916
+      }
+    },
+    {
+      "id": "108189",
+      "caption": "A woman and man are speaking",
+      "source_group": "youtube:vbpKkWvfOu4:560",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108189.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/108189.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 5.052366256713867,
+        "CU": 5.790994167327881,
+        "PC": 3.335226058959961,
+        "PQ": 7.173033237457275
+      },
+      "generated_scores": {
+        "CE": 4.5766921043396,
+        "CU": 5.186412334442139,
+        "PC": 3.434591054916382,
+        "PQ": 6.8422698974609375
+      }
+    },
+    {
+      "id": "109367",
+      "caption": "A person sneezes followed by another person speaking",
+      "source_group": "youtube:t8CV69hcvF0:210",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109367.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/109367.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.69406795501709,
+        "CU": 5.457640647888184,
+        "PC": 1.7320250272750854,
+        "PQ": 7.174657344818115
+      },
+      "generated_scores": {
+        "CE": 3.3669776916503906,
+        "CU": 5.142265319824219,
+        "PC": 1.7158892154693604,
+        "PQ": 6.995187282562256
+      }
+    },
+    {
+      "id": "108245",
+      "caption": "Someone is burping continuously",
+      "source_group": "youtube:y636gklDioE:20",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108245.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/108245.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.2762815952301025,
+        "CU": 6.599733829498291,
+        "PC": 2.30545973777771,
+        "PQ": 7.864400386810303
+      },
+      "generated_scores": {
+        "CE": 2.888925075531006,
+        "CU": 5.535052299499512,
+        "PC": 3.395583152770996,
+        "PQ": 5.870892524719238
+      }
+    },
+    {
+      "id": "109471",
+      "caption": "A siren comes to life as a horn blares",
+      "source_group": "youtube:u--KhUW8l1Y:0",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109471.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/109471.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 2.3609094619750977,
+        "CU": 4.888854503631592,
+        "PC": 3.2741146087646484,
+        "PQ": 4.8371758460998535
+      },
+      "generated_scores": {
+        "CE": 2.3573899269104004,
+        "CU": 3.7829670906066895,
+        "PC": 3.60976243019104,
+        "PQ": 4.2430267333984375
+      }
+    },
+    {
+      "id": "109278",
+      "caption": "Some men talk among st themselves as cars speed and race loudly",
+      "source_group": "youtube:uZesmtKZGSw:250",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109278.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/109278.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.2940287590026855,
+        "CU": 5.2204270362854,
+        "PC": 6.060939788818359,
+        "PQ": 6.287854194641113
+      },
+      "generated_scores": {
+        "CE": 4.136024475097656,
+        "CU": 4.877222061157227,
+        "PC": 6.059386253356934,
+        "PQ": 5.993627548217773
+      }
+    },
+    {
+      "id": "109505",
+      "caption": "A drill drills through something then people begin laughing",
+      "source_group": "youtube:tEE3MpBt1sg:50",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109505.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/109505.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 2.9745495319366455,
+        "CU": 5.390879154205322,
+        "PC": 3.3126866817474365,
+        "PQ": 6.534880638122559
+      },
+      "generated_scores": {
+        "CE": 2.9998579025268555,
+        "CU": 4.910486221313477,
+        "PC": 3.4106311798095703,
+        "PQ": 5.8583292961120605
+      }
+    },
+    {
+      "id": "108360",
+      "caption": "A telephone rings and a bird vocalizes",
+      "source_group": "youtube:skd2PphS6oI:190",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108360.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/108360.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 2.716170072555542,
+        "CU": 7.036471366882324,
+        "PC": 2.395216464996338,
+        "PQ": 7.172004699707031
+      },
+      "generated_scores": {
+        "CE": 2.9238815307617188,
+        "CU": 6.488471984863281,
+        "PC": 2.657134532928467,
+        "PQ": 6.301260471343994
+      }
+    },
+    {
+      "id": "108248",
+      "caption": "A helicopter engine runs",
+      "source_group": "youtube:t5ZbXbniOWk:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108248.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/108248.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 2.640317440032959,
+        "CU": 4.606715202331543,
+        "PC": 2.99837589263916,
+        "PQ": 5.413911819458008
+      },
+      "generated_scores": {
+        "CE": 2.4460296630859375,
+        "CU": 3.2060396671295166,
+        "PC": 4.518508434295654,
+        "PQ": 4.299126148223877
+      }
+    },
+    {
+      "id": "107568",
+      "caption": "Dogs bark as an engine runs and a person whistles",
+      "source_group": "youtube:zY3icUyMdh8:20",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/107568.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/107568.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.4492835998535156,
+        "CU": 5.301102161407471,
+        "PC": 3.718029022216797,
+        "PQ": 5.571824550628662
+      },
+      "generated_scores": {
+        "CE": 3.1644396781921387,
+        "CU": 4.421869277954102,
+        "PC": 4.574685096740723,
+        "PQ": 5.11151123046875
+      }
+    },
+    {
+      "id": "109084",
+      "caption": "Water runs into a sink while men speak",
+      "source_group": "youtube:vzceMbkl_Wc:180",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109084.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/109084.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.6772217750549316,
+        "CU": 4.947198390960693,
+        "PC": 3.7238569259643555,
+        "PQ": 5.809892177581787
+      },
+      "generated_scores": {
+        "CE": 4.258907318115234,
+        "CU": 4.668520927429199,
+        "PC": 3.709285259246826,
+        "PQ": 5.450388431549072
+      }
+    },
+    {
+      "id": "109164",
+      "caption": "Water splashes and wind noise is made into a microphone",
+      "source_group": "youtube:sDSppXIlJrs:27",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109164.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/109164.wav",
+      "evaluated_seconds": 9.107041666666667,
+      "reference_scores": {
+        "CE": 4.0538010597229,
+        "CU": 5.587430953979492,
+        "PC": 3.0569868087768555,
+        "PQ": 5.643647193908691
+      },
+      "generated_scores": {
+        "CE": 2.89546275138855,
+        "CU": 4.121061325073242,
+        "PC": 3.272970199584961,
+        "PQ": 5.040945053100586
+      }
+    },
+    {
+      "id": "108350",
+      "caption": "An electronic device bleeps once",
+      "source_group": "youtube:tHJ6JSa8_Y4:0",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108350.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/108350.wav",
+      "evaluated_seconds": 8.127,
+      "reference_scores": {
+        "CE": 2.4931182861328125,
+        "CU": 4.216687202453613,
+        "PC": 2.383800506591797,
+        "PQ": 5.251954078674316
+      },
+      "generated_scores": {
+        "CE": 2.850351333618164,
+        "CU": 4.242092132568359,
+        "PC": 2.4132845401763916,
+        "PQ": 5.180541038513184
+      }
+    },
+    {
+      "id": "109736",
+      "caption": "A whistling owl calls out repeatedly and insects screech",
+      "source_group": "youtube:w6RTHR6AeAg:40",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109736.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/109736.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.630239963531494,
+        "CU": 6.580709934234619,
+        "PC": 2.2581605911254883,
+        "PQ": 7.18430757522583
+      },
+      "generated_scores": {
+        "CE": 3.9565813541412354,
+        "CU": 6.858678340911865,
+        "PC": 1.8839768171310425,
+        "PQ": 7.617997169494629
+      }
+    },
+    {
+      "id": "108458",
+      "caption": "Children speak as a female ask them questions",
+      "source_group": "youtube:wEBlkGWVWwE:260",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108458.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/108458.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.252325057983398,
+        "CU": 4.6031060218811035,
+        "PC": 4.4232892990112305,
+        "PQ": 6.278176307678223
+      },
+      "generated_scores": {
+        "CE": 4.1446661949157715,
+        "CU": 4.244718074798584,
+        "PC": 4.297956466674805,
+        "PQ": 5.901896953582764
+      }
+    },
+    {
+      "id": "108804",
+      "caption": "Birds vocalize and a man speaks",
+      "source_group": "youtube:v0wPrLBI3hg:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108804.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/108804.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.946495771408081,
+        "CU": 4.190760612487793,
+        "PC": 3.9467546939849854,
+        "PQ": 5.446826457977295
+      },
+      "generated_scores": {
+        "CE": 3.5845561027526855,
+        "CU": 3.8989527225494385,
+        "PC": 4.044840335845947,
+        "PQ": 5.679975986480713
+      }
+    },
+    {
+      "id": "107734",
+      "caption": "A toilet flushes and water drains unevenly",
+      "source_group": "youtube:vhJWZhe_qaE:0",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/107734.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/107734.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 2.8176889419555664,
+        "CU": 5.728034496307373,
+        "PC": 2.7520368099212646,
+        "PQ": 6.239240646362305
+      },
+      "generated_scores": {
+        "CE": 2.6240200996398926,
+        "CU": 5.211597442626953,
+        "PC": 3.6669979095458984,
+        "PQ": 6.288997650146484
+      }
+    },
+    {
+      "id": "108534",
+      "caption": "Ducks quack as a man speaks and makes a duck sound",
+      "source_group": "youtube:vfY_TJq7n_U:130",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108534.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/108534.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.184908390045166,
+        "CU": 4.308991432189941,
+        "PC": 3.926853895187378,
+        "PQ": 4.43378210067749
+      },
+      "generated_scores": {
+        "CE": 3.297893524169922,
+        "CU": 3.3247766494750977,
+        "PC": 3.486004590988159,
+        "PQ": 4.027746200561523
+      }
+    },
+    {
+      "id": "108845",
+      "caption": "A man woman speak while crickets sing",
+      "source_group": "youtube:zTLVJCo4WEE:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108845.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/108845.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.654806137084961,
+        "CU": 5.562683582305908,
+        "PC": 3.761040687561035,
+        "PQ": 6.205808639526367
+      },
+      "generated_scores": {
+        "CE": 4.566645622253418,
+        "CU": 5.107552528381348,
+        "PC": 3.38733172416687,
+        "PQ": 5.83964729309082
+      }
+    },
+    {
+      "id": "107692",
+      "caption": "A few ducks quack and scamper and a man speaks",
+      "source_group": "youtube:w2bYrCVLT60:120",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/107692.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/107692.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.9704127311706543,
+        "CU": 4.247132301330566,
+        "PC": 3.619513988494873,
+        "PQ": 4.45089054107666
+      },
+      "generated_scores": {
+        "CE": 3.729085922241211,
+        "CU": 3.612344264984131,
+        "PC": 3.6980700492858887,
+        "PQ": 4.487607955932617
+      }
+    },
+    {
+      "id": "109699",
+      "caption": "A dog whimpers and a woman briefly talks",
+      "source_group": "youtube:y1saVTXsKwc:80",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109699.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/109699.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.112152576446533,
+        "CU": 5.20539665222168,
+        "PC": 2.5383613109588623,
+        "PQ": 6.287382125854492
+      },
+      "generated_scores": {
+        "CE": 4.1111955642700195,
+        "CU": 5.0176239013671875,
+        "PC": 2.4710447788238525,
+        "PQ": 6.513939380645752
+      }
+    },
+    {
+      "id": "108792",
+      "caption": "A horn honks followed by a loud continuous buzzing while men speak",
+      "source_group": "youtube:wsHBIgzs9Fs:50",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108792.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/108792.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.9437599182128906,
+        "CU": 5.698392868041992,
+        "PC": 3.6829235553741455,
+        "PQ": 6.875175476074219
+      },
+      "generated_scores": {
+        "CE": 3.929492473602295,
+        "CU": 5.524292469024658,
+        "PC": 4.342033863067627,
+        "PQ": 6.825804233551025
+      }
+    },
+    {
+      "id": "109239",
+      "caption": "A guy speaks with birds chirping in the background",
+      "source_group": "youtube:v5P-ThUCINM:400",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109239.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/109239.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.808814525604248,
+        "CU": 4.484158515930176,
+        "PC": 3.759814739227295,
+        "PQ": 5.802605628967285
+      },
+      "generated_scores": {
+        "CE": 4.481553554534912,
+        "CU": 4.484864711761475,
+        "PC": 3.4609456062316895,
+        "PQ": 5.557708740234375
+      }
+    },
+    {
+      "id": "107785",
+      "caption": "A toilet flushes and water sputters as it drains",
+      "source_group": "youtube:smGI3C1N_Zc:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/107785.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/107785.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 2.8697192668914795,
+        "CU": 5.811230659484863,
+        "PC": 2.9942119121551514,
+        "PQ": 6.406310558319092
+      },
+      "generated_scores": {
+        "CE": 2.793872117996216,
+        "CU": 4.979102611541748,
+        "PC": 3.8415491580963135,
+        "PQ": 6.120718955993652
+      }
+    },
+    {
+      "id": "108247",
+      "caption": "People speak and tapping occurs",
+      "source_group": "youtube:tFCUUGdREgA:70",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108247.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/108247.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.3931033611297607,
+        "CU": 4.18873405456543,
+        "PC": 3.846104145050049,
+        "PQ": 5.5155720710754395
+      },
+      "generated_scores": {
+        "CE": 3.2414751052856445,
+        "CU": 4.013721466064453,
+        "PC": 3.644329786300659,
+        "PQ": 5.270583152770996
+      }
+    },
+    {
+      "id": "109144",
+      "caption": "Birds chirps while a siren signals in the distance",
+      "source_group": "youtube:uKCSGgof8gI:12",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109144.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/109144.wav",
+      "evaluated_seconds": 9.641,
+      "reference_scores": {
+        "CE": 3.4400272369384766,
+        "CU": 5.431914329528809,
+        "PC": 3.328953981399536,
+        "PQ": 6.507449150085449
+      },
+      "generated_scores": {
+        "CE": 3.174198627471924,
+        "CU": 4.9786272048950195,
+        "PC": 5.2416157722473145,
+        "PQ": 5.949387073516846
+      }
+    },
+    {
+      "id": "109116",
+      "caption": "A person uses a saw to cut some wood",
+      "source_group": "youtube:sHbXC6na9hg:0",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109116.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/109116.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 2.056215286254883,
+        "CU": 3.7879061698913574,
+        "PC": 2.6458559036254883,
+        "PQ": 4.246790885925293
+      },
+      "generated_scores": {
+        "CE": 2.1347594261169434,
+        "CU": 2.9677774906158447,
+        "PC": 3.901336193084717,
+        "PQ": 3.7899298667907715
+      }
+    },
+    {
+      "id": "108361",
+      "caption": "Music plays and a woman speaks on a radio before gunshots are fired",
+      "source_group": "youtube:xKB8O8LTs6s:70",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108361.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/108361.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.034837245941162,
+        "CU": 5.693126678466797,
+        "PC": 6.423513412475586,
+        "PQ": 6.565646171569824
+      },
+      "generated_scores": {
+        "CE": 3.2695014476776123,
+        "CU": 4.508084774017334,
+        "PC": 6.7145676612854,
+        "PQ": 5.480644702911377
+      }
+    },
+    {
+      "id": "109192",
+      "caption": "A motorcycle engine revs then accelerates before hitting a bump",
+      "source_group": "youtube:w-4gHptFNuU:21",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109192.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/109192.wav",
+      "evaluated_seconds": 9.035041666666666,
+      "reference_scores": {
+        "CE": 3.273836135864258,
+        "CU": 5.445662498474121,
+        "PC": 2.540583610534668,
+        "PQ": 6.398877143859863
+      },
+      "generated_scores": {
+        "CE": 2.883984088897705,
+        "CU": 5.597909927368164,
+        "PC": 2.5580265522003174,
+        "PQ": 6.20762825012207
+      }
+    },
+    {
+      "id": "108849",
+      "caption": "Birds chirp and wind blows",
+      "source_group": "youtube:sxIvBMSavMQ:210",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108849.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/108849.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.91982102394104,
+        "CU": 6.030925273895264,
+        "PC": 3.329141616821289,
+        "PQ": 5.861652374267578
+      },
+      "generated_scores": {
+        "CE": 3.7640814781188965,
+        "CU": 5.233285903930664,
+        "PC": 3.27996826171875,
+        "PQ": 5.432127952575684
+      }
+    },
+    {
+      "id": "108769",
+      "caption": "A clock ticktocks and sounds an alarm then a man laughs",
+      "source_group": "youtube:xV7Mg1QucSc:14",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108769.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/108769.wav",
+      "evaluated_seconds": 9.219958333333333,
+      "reference_scores": {
+        "CE": 4.5209126472473145,
+        "CU": 5.978926181793213,
+        "PC": 3.7995288372039795,
+        "PQ": 5.899770736694336
+      },
+      "generated_scores": {
+        "CE": 5.522861480712891,
+        "CU": 5.704312324523926,
+        "PC": 4.23651123046875,
+        "PQ": 5.23549747467041
+      }
+    },
+    {
+      "id": "109446",
+      "caption": "Birds fly and flutter around",
+      "source_group": "youtube:wGKgwOP3h30:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109446.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/109446.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.4447267055511475,
+        "CU": 5.442990779876709,
+        "PC": 3.32053279876709,
+        "PQ": 6.185449123382568
+      },
+      "generated_scores": {
+        "CE": 3.004514694213867,
+        "CU": 5.295711994171143,
+        "PC": 3.0533249378204346,
+        "PQ": 6.576999664306641
+      }
+    },
+    {
+      "id": "107696",
+      "caption": "A loud engine muffles a man as he speaks",
+      "source_group": "youtube:xyx6eNVEYRY:380",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/107696.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/107696.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 2.9215023517608643,
+        "CU": 4.5453643798828125,
+        "PC": 3.428037643432617,
+        "PQ": 5.558860778808594
+      },
+      "generated_scores": {
+        "CE": 2.709688186645508,
+        "CU": 3.115097761154175,
+        "PC": 4.981067657470703,
+        "PQ": 4.004415988922119
+      }
+    },
+    {
+      "id": "108436",
+      "caption": "Paper is crumpling consistently",
+      "source_group": "youtube:v5cSxLaHADY:0",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108436.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/108436.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 2.7995078563690186,
+        "CU": 5.704017162322998,
+        "PC": 2.5726170539855957,
+        "PQ": 6.608774185180664
+      },
+      "generated_scores": {
+        "CE": 2.8269217014312744,
+        "CU": 5.558197975158691,
+        "PC": 2.8015694618225098,
+        "PQ": 6.940337181091309
+      }
+    },
+    {
+      "id": "107829",
+      "caption": "A large crowd cheers and applauds",
+      "source_group": "youtube:rqfQRErjfk8:170",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/107829.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/107829.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.901501178741455,
+        "CU": 6.6650471687316895,
+        "PC": 3.913961887359619,
+        "PQ": 6.269789695739746
+      },
+      "generated_scores": {
+        "CE": 3.6701807975769043,
+        "CU": 2.8779876232147217,
+        "PC": 4.722956657409668,
+        "PQ": 4.418427467346191
+      }
+    },
+    {
+      "id": "108317",
+      "caption": "An insect buzzes around continuously",
+      "source_group": "youtube:v25l1jef3JY:0",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108317.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/108317.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.0413105487823486,
+        "CU": 6.165158271789551,
+        "PC": 2.1862590312957764,
+        "PQ": 6.866443157196045
+      },
+      "generated_scores": {
+        "CE": 2.738027572631836,
+        "CU": 3.705914258956909,
+        "PC": 2.403247117996216,
+        "PQ": 5.349775791168213
+      }
+    },
+    {
+      "id": "108158",
+      "caption": "Birds chirp and an insect buzzes around",
+      "source_group": "youtube:t97k0cejSQE:250",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108158.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/108158.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.0721628665924072,
+        "CU": 4.866619110107422,
+        "PC": 3.01454496383667,
+        "PQ": 5.075125217437744
+      },
+      "generated_scores": {
+        "CE": 3.1080408096313477,
+        "CU": 4.671581268310547,
+        "PC": 2.8774609565734863,
+        "PQ": 5.049960136413574
+      }
+    },
+    {
+      "id": "100908",
+      "caption": "An animal hissing followed by a man mumbling then a pig oinking while birds chirp in the background",
+      "source_group": "youtube:yYEVLuqEytU:40",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/100908.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/100908.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.07019567489624,
+        "CU": 5.826706886291504,
+        "PC": 3.7472965717315674,
+        "PQ": 7.01417875289917
+      },
+      "generated_scores": {
+        "CE": 3.536653518676758,
+        "CU": 5.116649627685547,
+        "PC": 3.582037925720215,
+        "PQ": 6.7576823234558105
+      }
+    },
+    {
+      "id": "109275",
+      "caption": "A car speeding up in the distance",
+      "source_group": "youtube:u0T_rcHhkPQ:20",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109275.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/109275.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.0507400035858154,
+        "CU": 5.433256149291992,
+        "PC": 3.235746145248413,
+        "PQ": 5.743886947631836
+      },
+      "generated_scores": {
+        "CE": 2.9438531398773193,
+        "CU": 4.650888442993164,
+        "PC": 4.235968112945557,
+        "PQ": 5.164094924926758
+      }
+    },
+    {
+      "id": "108886",
+      "caption": "An adult speaks and is typing on a computer keyboard",
+      "source_group": "youtube:x9J_ovgqUcs:500",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108886.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/108886.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 5.346523284912109,
+        "CU": 6.600045204162598,
+        "PC": 2.045588970184326,
+        "PQ": 6.8432393074035645
+      },
+      "generated_scores": {
+        "CE": 5.658002853393555,
+        "CU": 6.663019180297852,
+        "PC": 1.824804663658142,
+        "PQ": 7.130286693572998
+      }
+    },
+    {
+      "id": "108215",
+      "caption": "An emergency vehicle engine runs then a horn blows and siren sounds",
+      "source_group": "youtube:y2bVZ7rz-5M:280",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108215.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/108215.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.4571449756622314,
+        "CU": 5.122300148010254,
+        "PC": 4.845407962799072,
+        "PQ": 5.21320915222168
+      },
+      "generated_scores": {
+        "CE": 3.714729070663452,
+        "CU": 4.7992401123046875,
+        "PC": 5.481599807739258,
+        "PQ": 5.272945880889893
+      }
+    },
+    {
+      "id": "109768",
+      "caption": "Dogs barking and whimpering",
+      "source_group": "youtube:tIY7qOV3rEM:0",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109768.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/109768.wav",
+      "evaluated_seconds": 7.918041666666666,
+      "reference_scores": {
+        "CE": 4.0026140213012695,
+        "CU": 6.65446662902832,
+        "PC": 3.054064989089966,
+        "PQ": 6.561897277832031
+      },
+      "generated_scores": {
+        "CE": 4.28283166885376,
+        "CU": 6.5701704025268555,
+        "PC": 2.825674057006836,
+        "PQ": 6.609604835510254
+      }
+    },
+    {
+      "id": "107643",
+      "caption": "A group of people chatter and talk as multiple horns honk in the background",
+      "source_group": "youtube:yLy-WycbVVE:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/107643.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/107643.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.1823439598083496,
+        "CU": 5.019420146942139,
+        "PC": 4.578483581542969,
+        "PQ": 5.616709232330322
+      },
+      "generated_scores": {
+        "CE": 3.5166563987731934,
+        "CU": 4.473118305206299,
+        "PC": 5.6630401611328125,
+        "PQ": 4.724617004394531
+      }
+    },
+    {
+      "id": "108796",
+      "caption": "People speaking indiscriminately in the distance with a person snoring loudly nearby",
+      "source_group": "youtube:w2JXXIAdUdg:10",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108796.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/108796.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 2.762699604034424,
+        "CU": 4.172574043273926,
+        "PC": 2.758269786834717,
+        "PQ": 5.155645847320557
+      },
+      "generated_scores": {
+        "CE": 2.627678394317627,
+        "CU": 3.6031737327575684,
+        "PC": 3.054544448852539,
+        "PQ": 4.707735061645508
+      }
+    },
+    {
+      "id": "108589",
+      "caption": "A man speaks as insects buzz and a bird chirps",
+      "source_group": "youtube:t25U-v4k4ts:40",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108589.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/108589.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.1055212020874023,
+        "CU": 3.756279945373535,
+        "PC": 3.6710617542266846,
+        "PQ": 4.300743103027344
+      },
+      "generated_scores": {
+        "CE": 3.3538944721221924,
+        "CU": 3.8284342288970947,
+        "PC": 3.3496787548065186,
+        "PQ": 4.6390461921691895
+      }
+    },
+    {
+      "id": "108434",
+      "caption": "A vehicle is skidding and squealing tires",
+      "source_group": "youtube:soTOh3zYJfY:40",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108434.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/108434.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 2.7117836475372314,
+        "CU": 5.079319953918457,
+        "PC": 2.6076927185058594,
+        "PQ": 5.617486476898193
+      },
+      "generated_scores": {
+        "CE": 2.5665745735168457,
+        "CU": 3.0851407051086426,
+        "PC": 3.516007900238037,
+        "PQ": 4.958218574523926
+      }
+    },
+    {
+      "id": "108797",
+      "caption": "Waves crash against a shoreline and wind blows",
+      "source_group": "youtube:zdYdyF9-m8U:7",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108797.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/108797.wav",
+      "evaluated_seconds": 9.927375,
+      "reference_scores": {
+        "CE": 3.465925693511963,
+        "CU": 5.552724838256836,
+        "PC": 3.183149814605713,
+        "PQ": 4.661318778991699
+      },
+      "generated_scores": {
+        "CE": 2.3778700828552246,
+        "CU": 3.713782548904419,
+        "PC": 3.668579578399658,
+        "PQ": 4.158613681793213
+      }
+    },
+    {
+      "id": "109160",
+      "caption": "Water rushes by",
+      "source_group": "youtube:x-PeY8Yb8M4:300",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109160.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/109160.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.048901081085205,
+        "CU": 4.810437202453613,
+        "PC": 2.0998992919921875,
+        "PQ": 6.1553053855896
+      },
+      "generated_scores": {
+        "CE": 2.9363393783569336,
+        "CU": 4.395320415496826,
+        "PC": 2.3058018684387207,
+        "PQ": 5.949810981750488
+      }
+    },
+    {
+      "id": "108668",
+      "caption": "Multiple motorcycles pass by as a man speaks",
+      "source_group": "youtube:zcDwZ6W7E3E:180",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108668.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/108668.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.079095363616943,
+        "CU": 4.983079433441162,
+        "PC": 5.144443988800049,
+        "PQ": 6.186370849609375
+      },
+      "generated_scores": {
+        "CE": 3.830008029937744,
+        "CU": 3.955684185028076,
+        "PC": 5.928482532501221,
+        "PQ": 5.304943084716797
+      }
+    },
+    {
+      "id": "109749",
+      "caption": "An infant crying frantically",
+      "source_group": "youtube:zwOBqeFTgiU:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109749.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/109749.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 2.808527946472168,
+        "CU": 5.418483257293701,
+        "PC": 2.148265838623047,
+        "PQ": 6.5470781326293945
+      },
+      "generated_scores": {
+        "CE": 2.2840704917907715,
+        "CU": 5.420895099639893,
+        "PC": 2.1991567611694336,
+        "PQ": 6.1331095695495605
+      }
+    },
+    {
+      "id": "99418",
+      "caption": "Humming and rattling of an engine idling as it revs",
+      "source_group": "youtube:xMXvkIcaG0Y:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/99418.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/99418.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 2.836918592453003,
+        "CU": 5.442206859588623,
+        "PC": 3.1051437854766846,
+        "PQ": 5.596221923828125
+      },
+      "generated_scores": {
+        "CE": 1.930117130279541,
+        "CU": 2.3469531536102295,
+        "PC": 3.9290497303009033,
+        "PQ": 3.7383315563201904
+      }
+    },
+    {
+      "id": "101162",
+      "caption": "Multiple adults speaking, and a child shouting in the background",
+      "source_group": "youtube:yks4cLgIDMc:170",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/101162.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/101162.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.164147853851318,
+        "CU": 4.888997554779053,
+        "PC": 4.1034321784973145,
+        "PQ": 6.212606906890869
+      },
+      "generated_scores": {
+        "CE": 3.954470634460449,
+        "CU": 4.680660724639893,
+        "PC": 3.8688395023345947,
+        "PQ": 5.888798236846924
+      }
+    },
+    {
+      "id": "107890",
+      "caption": "A young female speaks, followed by spraying and a female screaming",
+      "source_group": "youtube:uYT5gxnyMWM:50",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/107890.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/107890.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.454157829284668,
+        "CU": 4.140431880950928,
+        "PC": 4.05852746963501,
+        "PQ": 5.144166469573975
+      },
+      "generated_scores": {
+        "CE": 3.7063379287719727,
+        "CU": 4.148153305053711,
+        "PC": 3.456812620162964,
+        "PQ": 5.057208061218262
+      }
+    },
+    {
+      "id": "102364",
+      "caption": "Leaves rustling followed by a small bell chiming as birds chirp in the background",
+      "source_group": "youtube:ziUT9IFTkjg:10",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/102364.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/102364.wav",
+      "evaluated_seconds": 9.005541666666666,
+      "reference_scores": {
+        "CE": 4.548322677612305,
+        "CU": 6.196532726287842,
+        "PC": 2.8781936168670654,
+        "PQ": 6.489833831787109
+      },
+      "generated_scores": {
+        "CE": 4.698040962219238,
+        "CU": 5.882222652435303,
+        "PC": 2.9950923919677734,
+        "PQ": 6.408082962036133
+      }
+    },
+    {
+      "id": "109366",
+      "caption": "A bell rings multiple times before a siren sounds in the distance",
+      "source_group": "youtube:ul60S8TXDA8:60",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109366.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/109366.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.368454933166504,
+        "CU": 5.238823890686035,
+        "PC": 3.4990711212158203,
+        "PQ": 5.108253479003906
+      },
+      "generated_scores": {
+        "CE": 2.946320056915283,
+        "CU": 4.855746269226074,
+        "PC": 3.393056869506836,
+        "PQ": 4.95499849319458
+      }
+    },
+    {
+      "id": "107763",
+      "caption": "A helicopter engine runs continuously",
+      "source_group": "youtube:uK5doE8g_nY:80",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/107763.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/107763.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 2.786276340484619,
+        "CU": 4.985108375549316,
+        "PC": 2.834317684173584,
+        "PQ": 5.3707194328308105
+      },
+      "generated_scores": {
+        "CE": 3.2742514610290527,
+        "CU": 3.294689416885376,
+        "PC": 4.288575172424316,
+        "PQ": 4.228015899658203
+      }
+    },
+    {
+      "id": "107955",
+      "caption": "An emergency siren wails as it passes",
+      "source_group": "youtube:vGj1XLJvNrw:0",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/107955.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/107955.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.148530006408691,
+        "CU": 6.051661491394043,
+        "PC": 2.9814019203186035,
+        "PQ": 6.582766056060791
+      },
+      "generated_scores": {
+        "CE": 4.461080551147461,
+        "CU": 5.7613372802734375,
+        "PC": 2.6038765907287598,
+        "PQ": 6.489459037780762
+      }
+    },
+    {
+      "id": "108711",
+      "caption": "A vehicle engine runs while a woman makes an announcement",
+      "source_group": "youtube:su6FAOcOA8c:4",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108711.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/108711.wav",
+      "evaluated_seconds": 9.955208333333333,
+      "reference_scores": {
+        "CE": 2.81392240524292,
+        "CU": 4.330699920654297,
+        "PC": 3.7160017490386963,
+        "PQ": 4.9741621017456055
+      },
+      "generated_scores": {
+        "CE": 2.916231632232666,
+        "CU": 4.257218360900879,
+        "PC": 4.630822658538818,
+        "PQ": 4.765377521514893
+      }
+    },
+    {
+      "id": "100322",
+      "caption": "A girl talking, laughing and sneezing noise",
+      "source_group": "youtube:y4tPJXBKDig:20",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/100322.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/100322.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.4883365631103516,
+        "CU": 4.014510154724121,
+        "PC": 2.7524638175964355,
+        "PQ": 4.839439868927002
+      },
+      "generated_scores": {
+        "CE": 3.587026596069336,
+        "CU": 4.178028583526611,
+        "PC": 2.550051212310791,
+        "PQ": 5.110608100891113
+      }
+    },
+    {
+      "id": "109098",
+      "caption": "Two frogs croak at each other",
+      "source_group": "youtube:zg0X6BnhOLQ:410",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109098.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/109098.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.629838466644287,
+        "CU": 6.3289899826049805,
+        "PC": 2.1224818229675293,
+        "PQ": 7.015292167663574
+      },
+      "generated_scores": {
+        "CE": 2.6415107250213623,
+        "CU": 6.569934844970703,
+        "PC": 1.7613239288330078,
+        "PQ": 7.336492538452148
+      }
+    },
+    {
+      "id": "107905",
+      "caption": "Birds chirp as a man speaks and a younger person speaks",
+      "source_group": "youtube:x_l2PIWyXaM:160",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/107905.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/107905.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.4476847648620605,
+        "CU": 4.988271236419678,
+        "PC": 4.449874401092529,
+        "PQ": 5.652616500854492
+      },
+      "generated_scores": {
+        "CE": 3.7447562217712402,
+        "CU": 4.121837615966797,
+        "PC": 4.440252780914307,
+        "PQ": 4.971404075622559
+      }
+    },
+    {
+      "id": "108929",
+      "caption": "Footsteps followed by a flushing toilet",
+      "source_group": "youtube:yXrw3GRMZag:40",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108929.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/108929.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 2.9604060649871826,
+        "CU": 5.939415454864502,
+        "PC": 2.7665858268737793,
+        "PQ": 6.2380452156066895
+      },
+      "generated_scores": {
+        "CE": 3.3646926879882812,
+        "CU": 5.725081920623779,
+        "PC": 3.914543390274048,
+        "PQ": 6.262779235839844
+      }
+    },
+    {
+      "id": "107709",
+      "caption": "Water flows as men speak and yell",
+      "source_group": "youtube:vJ7JPEFhyLA:16",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/107709.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/107709.wav",
+      "evaluated_seconds": 9.530375,
+      "reference_scores": {
+        "CE": 4.217596530914307,
+        "CU": 5.228936195373535,
+        "PC": 3.8308379650115967,
+        "PQ": 5.607876777648926
+      },
+      "generated_scores": {
+        "CE": 3.40585994720459,
+        "CU": 4.460254192352295,
+        "PC": 4.731486797332764,
+        "PQ": 5.371951103210449
+      }
+    },
+    {
+      "id": "109219",
+      "caption": "A man speaks while playing a video game on a keyboard",
+      "source_group": "youtube:tw76HGONaKg:570",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109219.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/109219.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.745189189910889,
+        "CU": 6.770365238189697,
+        "PC": 5.842144012451172,
+        "PQ": 7.613871097564697
+      },
+      "generated_scores": {
+        "CE": 5.5183916091918945,
+        "CU": 6.7269673347473145,
+        "PC": 6.172090530395508,
+        "PQ": 8.050171852111816
+      }
+    },
+    {
+      "id": "109748",
+      "caption": "A loud snarling engine is followed by a man laughing",
+      "source_group": "youtube:zl9Dqx-j7q4:6",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109748.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/109748.wav",
+      "evaluated_seconds": 9.441291666666666,
+      "reference_scores": {
+        "CE": 1.747925043106079,
+        "CU": 2.3898556232452393,
+        "PC": 2.587580919265747,
+        "PQ": 3.688552141189575
+      },
+      "generated_scores": {
+        "CE": 2.2277941703796387,
+        "CU": 2.319047451019287,
+        "PC": 4.799837589263916,
+        "PQ": 3.667910099029541
+      }
+    },
+    {
+      "id": "109456",
+      "caption": "A heavy rain falls endlessly",
+      "source_group": "youtube:wP8ZKrlx3oA:40",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109456.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/109456.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.594293594360352,
+        "CU": 6.91287899017334,
+        "PC": 2.8991096019744873,
+        "PQ": 5.907627105712891
+      },
+      "generated_scores": {
+        "CE": 4.131040573120117,
+        "CU": 6.884922504425049,
+        "PC": 3.3593952655792236,
+        "PQ": 5.65244722366333
+      }
+    },
+    {
+      "id": "107706",
+      "caption": "Birds chirp and a pop occurs before a man speaks",
+      "source_group": "youtube:zuua6-5goWw:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/107706.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/107706.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 5.730525970458984,
+        "CU": 6.906790733337402,
+        "PC": 3.910109281539917,
+        "PQ": 6.782627582550049
+      },
+      "generated_scores": {
+        "CE": 5.712754726409912,
+        "CU": 5.945891380310059,
+        "PC": 3.9531171321868896,
+        "PQ": 6.351902961730957
+      }
+    },
+    {
+      "id": "108057",
+      "caption": "Multiple ducks quack continuously",
+      "source_group": "youtube:wfHeoPDLMaM:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108057.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/108057.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.0272977352142334,
+        "CU": 4.76996374130249,
+        "PC": 2.983027935028076,
+        "PQ": 5.414344310760498
+      },
+      "generated_scores": {
+        "CE": 2.437643051147461,
+        "CU": 3.2419440746307373,
+        "PC": 3.698786735534668,
+        "PQ": 4.626150131225586
+      }
+    },
+    {
+      "id": "108058",
+      "caption": "A beep occurs briefly",
+      "source_group": "youtube:xtWeJ56-U-g:20",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108058.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/108058.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.006555080413818,
+        "CU": 6.265088081359863,
+        "PC": 2.930696964263916,
+        "PQ": 6.747159957885742
+      },
+      "generated_scores": {
+        "CE": 3.662829875946045,
+        "CU": 5.895103931427002,
+        "PC": 2.6004726886749268,
+        "PQ": 6.577291011810303
+      }
+    },
+    {
+      "id": "109538",
+      "caption": "A man talks as several small engines run",
+      "source_group": "youtube:u9A6VZQCZpU:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109538.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/109538.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.2676162719726562,
+        "CU": 4.092109203338623,
+        "PC": 3.82551908493042,
+        "PQ": 5.161500930786133
+      },
+      "generated_scores": {
+        "CE": 3.5751075744628906,
+        "CU": 4.096860885620117,
+        "PC": 5.291581630706787,
+        "PQ": 4.555320739746094
+      }
+    },
+    {
+      "id": "109686",
+      "caption": "A man talks while a clock does ticktock",
+      "source_group": "youtube:spYNpeN7rPY:1",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109686.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/109686.wav",
+      "evaluated_seconds": 9.019416666666666,
+      "reference_scores": {
+        "CE": 6.025485515594482,
+        "CU": 7.064218044281006,
+        "PC": 1.7227660417556763,
+        "PQ": 8.158673286437988
+      },
+      "generated_scores": {
+        "CE": 5.990426540374756,
+        "CU": 6.985535144805908,
+        "PC": 1.705784797668457,
+        "PQ": 8.167659759521484
+      }
+    },
+    {
+      "id": "108430",
+      "caption": "The revving of an engine throttle followed by a man speaking",
+      "source_group": "youtube:tezvROoo4bs:40",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108430.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/108430.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.078063726425171,
+        "CU": 4.194396495819092,
+        "PC": 4.091899394989014,
+        "PQ": 5.2994489669799805
+      },
+      "generated_scores": {
+        "CE": 3.096798896789551,
+        "CU": 3.768435001373291,
+        "PC": 4.56762170791626,
+        "PQ": 5.027152061462402
+      }
+    },
+    {
+      "id": "109048",
+      "caption": "A bird chirps in response to a woman chirping for the birds",
+      "source_group": "youtube:uOpoD0gGXcs:120",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109048.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/109048.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 5.47943115234375,
+        "CU": 6.867931365966797,
+        "PC": 3.7101986408233643,
+        "PQ": 7.274998188018799
+      },
+      "generated_scores": {
+        "CE": 5.118536949157715,
+        "CU": 5.795940399169922,
+        "PC": 3.5120973587036133,
+        "PQ": 6.839835166931152
+      }
+    },
+    {
+      "id": "108761",
+      "caption": "A clock alarm sounds and gears turn",
+      "source_group": "youtube:w2M4i1mklOA:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108761.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/108761.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.568140983581543,
+        "CU": 6.135733604431152,
+        "PC": 3.659817934036255,
+        "PQ": 6.187140464782715
+      },
+      "generated_scores": {
+        "CE": 5.335322380065918,
+        "CU": 6.820057392120361,
+        "PC": 5.105839252471924,
+        "PQ": 5.9211506843566895
+      }
+    },
+    {
+      "id": "107676",
+      "caption": "Bird squawks are accompanied by a man and woman speaking",
+      "source_group": "youtube:wqZ135_Ssz0:60",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/107676.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/107676.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.518522262573242,
+        "CU": 4.52595853805542,
+        "PC": 4.28780460357666,
+        "PQ": 6.131223201751709
+      },
+      "generated_scores": {
+        "CE": 3.7190442085266113,
+        "CU": 3.3790366649627686,
+        "PC": 4.3415632247924805,
+        "PQ": 5.029424667358398
+      }
+    },
+    {
+      "id": "108108",
+      "caption": "A duck quacks continuously",
+      "source_group": "youtube:vh30P49Po6s:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108108.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/108108.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 5.418020725250244,
+        "CU": 6.8394269943237305,
+        "PC": 2.3515007495880127,
+        "PQ": 7.284578323364258
+      },
+      "generated_scores": {
+        "CE": 3.7298078536987305,
+        "CU": 6.628392696380615,
+        "PC": 2.3426074981689453,
+        "PQ": 7.239433288574219
+      }
+    },
+    {
+      "id": "109668",
+      "caption": "A male is speaking and a duck quacks as others laugh",
+      "source_group": "youtube:ti_DFTC-5vU:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109668.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/109668.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.225164890289307,
+        "CU": 4.416074275970459,
+        "PC": 3.869290351867676,
+        "PQ": 5.134184837341309
+      },
+      "generated_scores": {
+        "CE": 4.568350315093994,
+        "CU": 4.843307018280029,
+        "PC": 3.8865456581115723,
+        "PQ": 5.702963352203369
+      }
+    },
+    {
+      "id": "108561",
+      "caption": "Food is frying then a woman speaks",
+      "source_group": "youtube:ukxt9I7eMMg:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108561.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/108561.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.0909342765808105,
+        "CU": 5.306143283843994,
+        "PC": 3.6151130199432373,
+        "PQ": 5.556939601898193
+      },
+      "generated_scores": {
+        "CE": 3.4486680030822754,
+        "CU": 4.273650169372559,
+        "PC": 3.218233108520508,
+        "PQ": 4.798192024230957
+      }
+    },
+    {
+      "id": "109191",
+      "caption": "An engine runs and a man speaks",
+      "source_group": "youtube:yT5WfYMRr-U:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109191.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/109191.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.980901718139648,
+        "CU": 4.388635635375977,
+        "PC": 3.496478319168091,
+        "PQ": 5.513144493103027
+      },
+      "generated_scores": {
+        "CE": 4.77404260635376,
+        "CU": 4.355907917022705,
+        "PC": 3.8599846363067627,
+        "PQ": 5.333770751953125
+      }
+    },
+    {
+      "id": "109507",
+      "caption": "Loud clanking and banging with brief male speech",
+      "source_group": "youtube:sW_ZzX_uWYY:420",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109507.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/109507.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.2384426593780518,
+        "CU": 5.0673136711120605,
+        "PC": 3.4168405532836914,
+        "PQ": 6.028694152832031
+      },
+      "generated_scores": {
+        "CE": 3.3720569610595703,
+        "CU": 5.050738334655762,
+        "PC": 4.320897102355957,
+        "PQ": 6.1824564933776855
+      }
+    },
+    {
+      "id": "107629",
+      "caption": "A machine engine runs and a man speaks",
+      "source_group": "youtube:vs65y4qmyBE:340",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/107629.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/107629.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 2.7744932174682617,
+        "CU": 4.120791912078857,
+        "PC": 3.150315046310425,
+        "PQ": 5.189853191375732
+      },
+      "generated_scores": {
+        "CE": 2.8532254695892334,
+        "CU": 4.308005332946777,
+        "PC": 4.164877414703369,
+        "PQ": 5.172515869140625
+      }
+    },
+    {
+      "id": "109442",
+      "caption": "A woman talks while a baby cries and a man whispers",
+      "source_group": "youtube:smDKStoHBJo:0",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109442.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/109442.wav",
+      "evaluated_seconds": 8.428875,
+      "reference_scores": {
+        "CE": 3.4460320472717285,
+        "CU": 5.176083564758301,
+        "PC": 2.591567039489746,
+        "PQ": 6.786479473114014
+      },
+      "generated_scores": {
+        "CE": 2.7701425552368164,
+        "CU": 5.179677963256836,
+        "PC": 2.8917622566223145,
+        "PQ": 6.326692581176758
+      }
+    },
+    {
+      "id": "108636",
+      "caption": "A man speaks as birds chirp and a vehicle passes nearby",
+      "source_group": "youtube:siJFXfGWgDk:50",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108636.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/108636.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 5.105102062225342,
+        "CU": 5.290331840515137,
+        "PC": 3.838411808013916,
+        "PQ": 6.11883020401001
+      },
+      "generated_scores": {
+        "CE": 4.677180767059326,
+        "CU": 4.313708305358887,
+        "PC": 3.4089090824127197,
+        "PQ": 5.355195045471191
+      }
+    },
+    {
+      "id": "108160",
+      "caption": "A saw finishes running as metal clings in the background",
+      "source_group": "youtube:zofjfKhqLk8:10",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108160.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/108160.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 2.9077115058898926,
+        "CU": 4.634572505950928,
+        "PC": 3.4178600311279297,
+        "PQ": 5.723401069641113
+      },
+      "generated_scores": {
+        "CE": 2.8812787532806396,
+        "CU": 3.715355634689331,
+        "PC": 4.07997465133667,
+        "PQ": 5.097080707550049
+      }
+    },
+    {
+      "id": "99850",
+      "caption": "An infant crying as a woman laughs",
+      "source_group": "youtube:xhmRY9yhC7c:20",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/99850.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/99850.wav",
+      "evaluated_seconds": 9.605458333333333,
+      "reference_scores": {
+        "CE": 2.9229090213775635,
+        "CU": 4.665649890899658,
+        "PC": 2.2652008533477783,
+        "PQ": 4.916379928588867
+      },
+      "generated_scores": {
+        "CE": 2.3747031688690186,
+        "CU": 4.07904052734375,
+        "PC": 2.2525906562805176,
+        "PQ": 4.296063423156738
+      }
+    },
+    {
+      "id": "108405",
+      "caption": "Rain falls on a surface as men speak and thunder roars",
+      "source_group": "youtube:w0xsN8_X18Y:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108405.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/108405.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 5.540631294250488,
+        "CU": 5.3411865234375,
+        "PC": 5.743206977844238,
+        "PQ": 5.92271614074707
+      },
+      "generated_scores": {
+        "CE": 5.118821144104004,
+        "CU": 4.30179500579834,
+        "PC": 5.532327175140381,
+        "PQ": 5.741519451141357
+      }
+    },
+    {
+      "id": "109767",
+      "caption": "A man speaking with light rustling",
+      "source_group": "youtube:zOZleIRqZm4:80",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109767.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/109767.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.614335060119629,
+        "CU": 4.976006031036377,
+        "PC": 2.9107203483581543,
+        "PQ": 5.97428035736084
+      },
+      "generated_scores": {
+        "CE": 4.301180362701416,
+        "CU": 4.825939655303955,
+        "PC": 2.7770471572875977,
+        "PQ": 5.998607635498047
+      }
+    },
+    {
+      "id": "109015",
+      "caption": "Water pouring and bubbling",
+      "source_group": "youtube:uyRfq-jKPpo:50",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109015.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/109015.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.1161837577819824,
+        "CU": 5.942988872528076,
+        "PC": 2.740253448486328,
+        "PQ": 5.997805595397949
+      },
+      "generated_scores": {
+        "CE": 2.8239853382110596,
+        "CU": 5.108814239501953,
+        "PC": 3.9114370346069336,
+        "PQ": 5.5464324951171875
+      }
+    },
+    {
+      "id": "109685",
+      "caption": "Birds tweet and squawk",
+      "source_group": "youtube:w1mlz3Pe4fU:300",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109685.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/109685.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 6.020035266876221,
+        "CU": 7.255547523498535,
+        "PC": 3.347604513168335,
+        "PQ": 7.283778190612793
+      },
+      "generated_scores": {
+        "CE": 5.090382099151611,
+        "CU": 6.296895503997803,
+        "PC": 2.7690677642822266,
+        "PQ": 6.811145305633545
+      }
+    },
+    {
+      "id": "108634",
+      "caption": "A person snoring",
+      "source_group": "youtube:t8tv5YRMJUg:0",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108634.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/108634.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.159554958343506,
+        "CU": 5.082718849182129,
+        "PC": 2.1445517539978027,
+        "PQ": 6.434353351593018
+      },
+      "generated_scores": {
+        "CE": 3.0925216674804688,
+        "CU": 5.068789005279541,
+        "PC": 2.063647747039795,
+        "PQ": 6.638571262359619
+      }
+    },
+    {
+      "id": "108066",
+      "caption": "A male speaks and another male speaks",
+      "source_group": "youtube:viuTg1M-dqg:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108066.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/108066.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.938506603240967,
+        "CU": 5.096338272094727,
+        "PC": 4.158246994018555,
+        "PQ": 6.139105319976807
+      },
+      "generated_scores": {
+        "CE": 4.833189487457275,
+        "CU": 4.892359733581543,
+        "PC": 3.8632421493530273,
+        "PQ": 5.908764839172363
+      }
+    },
+    {
+      "id": "109332",
+      "caption": "Some people speak",
+      "source_group": "youtube:vbZ-0lGPneg:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109332.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/109332.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.2246904373168945,
+        "CU": 4.618870258331299,
+        "PC": 3.580758571624756,
+        "PQ": 5.224617958068848
+      },
+      "generated_scores": {
+        "CE": 3.896233081817627,
+        "CU": 3.787994623184204,
+        "PC": 3.1091063022613525,
+        "PQ": 4.442883491516113
+      }
+    },
+    {
+      "id": "108237",
+      "caption": "Multiple people speak then an emergency vehicle siren sounds",
+      "source_group": "youtube:wy1eKjR7KC0:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108237.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/108237.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 4.18454647064209,
+        "CU": 5.2919535636901855,
+        "PC": 4.6800336837768555,
+        "PQ": 6.3655104637146
+      },
+      "generated_scores": {
+        "CE": 3.914083480834961,
+        "CU": 4.889726161956787,
+        "PC": 4.024506092071533,
+        "PQ": 5.954719543457031
+      }
+    },
+    {
+      "id": "108637",
+      "caption": "An audience gives applause",
+      "source_group": "youtube:x6iCUDmRpKQ:38",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108637.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/108637.wav",
+      "evaluated_seconds": 9.670583333333333,
+      "reference_scores": {
+        "CE": 4.887648582458496,
+        "CU": 7.313075065612793,
+        "PC": 3.1938576698303223,
+        "PQ": 7.2305474281311035
+      },
+      "generated_scores": {
+        "CE": 2.835611581802368,
+        "CU": 5.455869197845459,
+        "PC": 3.2394561767578125,
+        "PQ": 6.468948841094971
+      }
+    },
+    {
+      "id": "107782",
+      "caption": "A baby cries and wails as an adult female speaks",
+      "source_group": "youtube:zliInBdC98Y:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/107782.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/107782.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.678544521331787,
+        "CU": 4.71229362487793,
+        "PC": 2.701171875,
+        "PQ": 5.519247055053711
+      },
+      "generated_scores": {
+        "CE": 3.6224288940429688,
+        "CU": 4.1225361824035645,
+        "PC": 2.6444709300994873,
+        "PQ": 5.102734088897705
+      }
+    },
+    {
+      "id": "108462",
+      "caption": "A speedboat passes quickly on the water",
+      "source_group": "youtube:tjmoSi330GM:23",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108462.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/108462.wav",
+      "evaluated_seconds": 9.972375,
+      "reference_scores": {
+        "CE": 3.15887451171875,
+        "CU": 5.027742862701416,
+        "PC": 3.5303661823272705,
+        "PQ": 6.162944316864014
+      },
+      "generated_scores": {
+        "CE": 2.82830548286438,
+        "CU": 3.8156254291534424,
+        "PC": 5.114969730377197,
+        "PQ": 5.388413429260254
+      }
+    },
+    {
+      "id": "107548",
+      "caption": "People speak softly as food sizzles",
+      "source_group": "youtube:yhQ2Lg-7qDY:130",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/107548.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/107548.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.3230478763580322,
+        "CU": 4.029975891113281,
+        "PC": 3.53501558303833,
+        "PQ": 4.117748737335205
+      },
+      "generated_scores": {
+        "CE": 3.021536111831665,
+        "CU": 3.083237648010254,
+        "PC": 3.9605958461761475,
+        "PQ": 3.8339741230010986
+      }
+    },
+    {
+      "id": "109041",
+      "caption": "Music plays and animals vocalize as a cartoon character makes sounds",
+      "source_group": "youtube:weDbePuc-Xc:40",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109041.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/109041.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.3532352447509766,
+        "CU": 6.454556941986084,
+        "PC": 4.846205234527588,
+        "PQ": 7.365233898162842
+      },
+      "generated_scores": {
+        "CE": 2.715374708175659,
+        "CU": 5.886658668518066,
+        "PC": 4.7139434814453125,
+        "PQ": 6.2962470054626465
+      }
+    },
+    {
+      "id": "108795",
+      "caption": "A steam engine runs and whistles as it passes by",
+      "source_group": "youtube:se87d6yxEOA:10",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108795.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/108795.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.8724112510681152,
+        "CU": 5.586921215057373,
+        "PC": 4.172611236572266,
+        "PQ": 5.748533248901367
+      },
+      "generated_scores": {
+        "CE": 3.7602503299713135,
+        "CU": 5.134541988372803,
+        "PC": 4.835580825805664,
+        "PQ": 5.8360443115234375
+      }
+    },
+    {
+      "id": "109369",
+      "caption": "Young female child snoring and breathing deeply",
+      "source_group": "youtube:sAam2NqGhLY:20",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109369.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/109369.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.1585161685943604,
+        "CU": 5.257297992706299,
+        "PC": 3.1214847564697266,
+        "PQ": 6.192042827606201
+      },
+      "generated_scores": {
+        "CE": 3.0061450004577637,
+        "CU": 4.836830139160156,
+        "PC": 2.791661262512207,
+        "PQ": 5.821841239929199
+      }
+    },
+    {
+      "id": "108316",
+      "caption": "People cheer as a vehicle engine revs",
+      "source_group": "youtube:xjhAnI2q6hM:6",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/108316.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/108316.wav",
+      "evaluated_seconds": 9.836041666666667,
+      "reference_scores": {
+        "CE": 3.036768913269043,
+        "CU": 4.31224250793457,
+        "PC": 4.157843589782715,
+        "PQ": 5.197909355163574
+      },
+      "generated_scores": {
+        "CE": 2.9764769077301025,
+        "CU": 4.009580135345459,
+        "PC": 5.013377666473389,
+        "PQ": 5.236600399017334
+      }
+    },
+    {
+      "id": "95078",
+      "caption": "Speaking following by laughing and clapping",
+      "source_group": "youtube:u2f5NpsoHBg:30",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/95078.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/95078.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.8686203956604004,
+        "CU": 4.506145477294922,
+        "PC": 4.300166130065918,
+        "PQ": 5.7833452224731445
+      },
+      "generated_scores": {
+        "CE": 3.6304726600646973,
+        "CU": 4.260860443115234,
+        "PC": 4.083985328674316,
+        "PQ": 5.726381301879883
+      }
+    },
+    {
+      "id": "109565",
+      "caption": "An engine works in idle nearby followed by a man talking",
+      "source_group": "youtube:wqADXCzngMw:340",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109565.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_00/109565.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.0417428016662598,
+        "CU": 5.208287239074707,
+        "PC": 2.6472318172454834,
+        "PQ": 6.254886627197266
+      },
+      "generated_scores": {
+        "CE": 2.527228832244873,
+        "CU": 3.556093215942383,
+        "PC": 4.310654640197754,
+        "PQ": 4.868609428405762
+      }
+    },
+    {
+      "id": "109281",
+      "caption": "A fly buzzes around loudly as birds chirp",
+      "source_group": "youtube:uJV8NDaHqqk:100",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109281.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_01/109281.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.9765172004699707,
+        "CU": 6.560293197631836,
+        "PC": 3.56406831741333,
+        "PQ": 7.023736476898193
+      },
+      "generated_scores": {
+        "CE": 3.420874834060669,
+        "CU": 5.10325288772583,
+        "PC": 3.4787538051605225,
+        "PQ": 6.445797443389893
+      }
+    },
+    {
+      "id": "107670",
+      "caption": "A horn blasts loudly as a train passes",
+      "source_group": "youtube:zsLxS-uLJTw:20",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/107670.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_02/107670.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.818173408508301,
+        "CU": 6.047491073608398,
+        "PC": 3.6858625411987305,
+        "PQ": 6.1685590744018555
+      },
+      "generated_scores": {
+        "CE": 3.5132079124450684,
+        "CU": 5.070068359375,
+        "PC": 3.8819241523742676,
+        "PQ": 6.176924705505371
+      }
+    },
+    {
+      "id": "109423",
+      "caption": "A horn rings out as a machine runs by",
+      "source_group": "youtube:slZLHwNbbt4:300",
+      "reference": "/home/linchudeng/Reca-Audio/UniAudio/data/dev_assets_v2/audiocaps_validation_ref/109423.wav",
+      "generated": "/home/linchudeng/Reca-Audio/UniAudio/baselines/base_v1_10s/test/codec/sound/audio_03/109423.wav",
+      "evaluated_seconds": 10.0,
+      "reference_scores": {
+        "CE": 3.4005188941955566,
+        "CU": 5.554612636566162,
+        "PC": 3.769559860229492,
+        "PQ": 5.982356548309326
+      },
+      "generated_scores": {
+        "CE": 3.292494773864746,
+        "CU": 4.844077110290527,
+        "PC": 4.970818519592285,
+        "PQ": 5.780860424041748
+      }
+    }
+  ],
+  "weights_sha256": "a4931a7a01c3e6733352e9d85371835f03bf9135f8b31e1583c23538811d4a32",
+  "version": "0.0.4",
+  "alignment": "start-aligned shared duration",
+  "manifest_sha256": "2057ca3a2539c0eb19c6aee754cc5f7c9fda91fa9862998e484e58429f08fd35",
+  "generation_sha256": "2cb9f4b073597c314eb9cdfc9580e068ffbcecfba6fe2a3ce3886535f37b7d53"
+}

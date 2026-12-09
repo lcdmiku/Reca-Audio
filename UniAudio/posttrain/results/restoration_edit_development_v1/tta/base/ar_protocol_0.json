@@ -1,0 +1,13 @@
+{
+  "arm": "base",
+  "mode": "generate",
+  "manifest_sha256": "fa100655e8eb9a5372d4f4021de525e85cff8af3b1972d1d13943de7ff4f9b5a",
+  "base_sha256": "2f71136c7410e3958bc32abe7f82854f36f874a06f3fcd7a4a1eb84aa1801330",
+  "adapter_sha256": null,
+  "temperature": 0.9,
+  "topk": 50,
+  "cfg": 1.0,
+  "target_seconds": 10,
+  "model_dtype": "fp16",
+  "adapter_dtype": "fp32_unmerged"
+}

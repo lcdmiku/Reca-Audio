@@ -1,0 +1,13 @@
+{
+  "task": "tta",
+  "update": 0,
+  "base_sha256": "2f71136c7410e3958bc32abe7f82854f36f874a06f3fcd7a4a1eb84aa1801330",
+  "upstream": "dea57db2ee7cc5416dc5ef4f8ce08eb923a0a61c",
+  "temperature": 0.9,
+  "topk": 50,
+  "cfg": 1.0,
+  "source_tokens": null,
+  "generation_sha256": null,
+  "manifest_sha256": "b4b80101fde7311c3f2ac2d540b7d014174cd9d43ab3536203d66aba4d5f0c76",
+  "dtype": "float16"
+}

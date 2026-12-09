@@ -1,0 +1,86 @@
+{
+  "overall": {
+    "samples": 20,
+    "instruction_following": 0.016666666666666666,
+    "consistency": 0.04166666666666667,
+    "exact_match": 0.0
+  },
+  "by_modality": {
+    "sound": {
+      "samples": 20,
+      "instruction_following": 0.016666666666666666,
+      "consistency": 0.04166666666666667,
+      "exact_match": 0.0
+    }
+  },
+  "by_complexity": {
+    "single": {
+      "samples": 20,
+      "instruction_following": 0.016666666666666666,
+      "consistency": 0.04166666666666667,
+      "exact_match": 0.0
+    }
+  },
+  "by_complexity_modality": {
+    "single sound": {
+      "samples": 20,
+      "instruction_following": 0.016666666666666666,
+      "consistency": 0.04166666666666667,
+      "exact_match": 0.0
+    }
+  },
+  "single_operations": {
+    "local": {
+      "addition": {
+        "samples": 2,
+        "instruction_following": 0.0,
+        "consistency": 0.0,
+        "exact_match": 0.0
+      },
+      "alteration": {
+        "samples": 1,
+        "instruction_following": 0.0,
+        "consistency": 0.0,
+        "exact_match": 0.0
+      },
+      "extraction": {
+        "samples": 3,
+        "instruction_following": 0.0,
+        "consistency": 0.0,
+        "exact_match": 0.0
+      },
+      "removal": {
+        "samples": 3,
+        "instruction_following": 0.0,
+        "consistency": 0.0,
+        "exact_match": 0.0
+      },
+      "replacement": {
+        "samples": 3,
+        "instruction_following": 0.1111111111111111,
+        "consistency": 0.2777777777777778,
+        "exact_match": 0.0
+      }
+    },
+    "global": {
+      "alteration": {
+        "samples": 2,
+        "instruction_following": 0.0,
+        "consistency": 0.0,
+        "exact_match": 0.0
+      },
+      "background change": {
+        "samples": 3,
+        "instruction_following": 0.0,
+        "consistency": 0.0,
+        "exact_match": 0.0
+      },
+      "foreground change": {
+        "samples": 3,
+        "instruction_following": 0.0,
+        "consistency": 0.0,
+        "exact_match": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "arm": "mix",
+  "exposure": 64,
+  "successful_updates": 16,
+  "updates_expected": 16,
+  "trainable_parameters": 229376,
+  "task_counts": {
+    "reca": 32,
+    "t2a": 32
+  },
+  "resume_replay_exact": true,
+  "peak_load_allocated": 20717244416,
+  "peak_train_allocated": 10891983360,
+  "peak_train_reserved": 20738736128,
+  "load_seconds": 91.95200834700518,
+  "train_seconds": 11.336170037000556,
+  "gpu": "Tesla V100-SXM2-32GB"
+}

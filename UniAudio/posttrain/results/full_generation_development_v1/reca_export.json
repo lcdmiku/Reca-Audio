@@ -1,0 +1,14 @@
+{
+  "update": 256,
+  "exposure": 2048,
+  "includes_trainable_counts": {
+    "audio_generation_expert": 201341952,
+    "projection": 6291456,
+    "decoder": 243288064,
+    "audio_head": 201785344
+  },
+  "source_commit_sha256": "1cc809f0e0ecb3ccf198be9b07821ae2bfdbe5219191972789b78053a51e8ed9",
+  "bytes": 2610843996,
+  "export_sha256": "8639e4bd7e34aec216ba8fd74aa060d0c7b917db5314ff567da9a5d3465820f9",
+  "base_sha256": "2f71136c7410e3958bc32abe7f82854f36f874a06f3fcd7a4a1eb84aa1801330"
+}

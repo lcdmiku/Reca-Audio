@@ -1,0 +1,23 @@
+{
+  "stage": "decode",
+  "task": "TTA",
+  "upstream": "/home/linchudeng/Reca-Audio/UniAudio/upstream",
+  "weights": "/home/linchudeng/Reca-Audio/UniAudio/weights/29690cd_ep3",
+  "manifest": "/home/linchudeng/Reca-Audio/UniAudio/posttrain/full_generation_inference_smoke_v1/tta.jsonl",
+  "out": "/dev/shm/uniaudio_full_eval.rKaCf8G6/base/tta/decode",
+  "input_tokens": "/dev/shm/uniaudio_full_eval.rKaCf8G6/base/tta/ar/tokens",
+  "checkpoint": "llm_ep3.checkpoint",
+  "prompt": "",
+  "precision": "float16",
+  "ar_only_imports": false,
+  "legacy_fairseq": true,
+  "topk": 50,
+  "temperature": 0.9,
+  "codec_steps": 25,
+  "generation_target_seconds": 10,
+  "max_reconstruction_frames": 125,
+  "manifest_sha256": "b4b80101fde7311c3f2ac2d540b7d014174cd9d43ab3536203d66aba4d5f0c76",
+  "seed_base": 260204683,
+  "weight_sha256": "bbbf67435108466f7f36fd098238372148d5cb8d4e10e615a6ed83da1f1a9f45",
+  "weights_log_sha256": "1945f7eac1bf8e0bc376b8eab164012f30d982b135176af2ec447fbf55b4c56d"
+}

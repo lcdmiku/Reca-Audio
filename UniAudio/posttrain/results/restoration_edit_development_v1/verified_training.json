@@ -1,0 +1,138 @@
+{
+  "protocol": {
+    "world_size": 1,
+    "effective_batch": 8,
+    "total_updates": 256,
+    "exposures": 2048,
+    "layout": "no_shard/use_orig_params/block_wrap",
+    "upstream": "dea57db2ee7cc5416dc5ef4f8ce08eb923a0a61c",
+    "base_sha256": "2f71136c7410e3958bc32abe7f82854f36f874a06f3fcd7a4a1eb84aa1801330",
+    "codec_sha256": "bbbf67435108466f7f36fd098238372148d5cb8d4e10e615a6ed83da1f1a9f45",
+    "config_sha256": "e0501123a254dddc65f3099434977478f9ec7263cc2bd8d060d6c2d8f44f56a5",
+    "manifest_sha256": "d61dc30ae8fe85cc8d9a74519b259bf06772155db6468969b81aae8fedc66428",
+    "token_files_sha256": "c436ad85669bf14c0986e174b09bd9ff437aff38b524b8d1a523e77ea5819310",
+    "trainable_counts": {
+      "audio_generation_expert": 201341952,
+      "projection": 6291456,
+      "decoder": 243288064,
+      "audio_head": 201785344
+    },
+    "lr": 2e-05,
+    "optimizer": "adamw/fp32/foreach_false",
+    "seed": 26061207,
+    "reca_prompt_bank": {
+      "count": 8,
+      "prompt_sha256": "b354ba3e761871413e3f9997fb6ba761bd7906aeffd7b43c071039034bd7b010",
+      "token_sha256": "76cf35417666bc985a4c00579e6c9bb5c2f3fd726c2f081a95b77c3678fcca49",
+      "sampling": "reca-prompt-v1:seed:global_exposure_position"
+    },
+    "source_manifest_sha256": "626a5d22e3c6b676b21f583fea87255da5b8bbdc5d0b4da2381d43bcab46d8a1",
+    "source_tokens_sha256": "8b99f200f4ac13a8f3a446e12cdd4f9eda95c2ee7c67fab8c7bf3f12cd9e2aaa",
+    "restoration_loss": "global_token_mean_per_stage / sum_active_stages",
+    "source_lowpass": "native->16000->4000->16000->24000"
+  },
+  "frozen_sha256": {
+    "backbone_excluding_text_embedding": "3971eece19c8eb047f8e859c6cffdc4d632a7c4930904dd17b049d7d9e3488a7",
+    "text_embedding": "f5eb10ca563a595c23989394f9944c0e6851fc4ab550483aeba3187b3bc5f7ed",
+    "audio_embeddings": "c33fe976e0674e40a40adf8491bad49ed68cd8cc95ab5e8ebf358e07c79b870d",
+    "audio_understanding_expert": "11f3b2c1cb721d2de0d2f11adede4af3640ccfacc7a1db392d96983cac16c6ac"
+  },
+  "matched_target_tokens_per_update": true,
+  "matched_prompt_indices": true,
+  "arms": {
+    "restore_reconstruction": {
+      "checkpoint": "/dev/shm/uniaudio_restoration.ksU6sJB4/restore_reconstruction/step_0256-42e8822b",
+      "updates": 256,
+      "exposures": 2048,
+      "target_reason_tokens": 0,
+      "target_reconstruction_tokens": 2068944,
+      "nll": {
+        "reason": {
+          "first64": null,
+          "last64": null
+        },
+        "reconstruction": {
+          "first64": 5.995496380554222,
+          "last64": 5.6269443701742645
+        }
+      },
+      "median_clip_norm": 4.299687623977661,
+      "clipped": 256,
+      "peak_allocated_gib": 20.746885776519775,
+      "scope_audit": {
+        "audio_generation_expert": {
+          "grad_l2_after_clip": 0.7633044236636757,
+          "delta_l2": 4.543472971558229,
+          "nonzero_gradient_entries": 201339420,
+          "changed_entries": 201341451
+        },
+        "projection": {
+          "grad_l2_after_clip": 0.21825850009918213,
+          "delta_l2": 0.6846194267272949,
+          "nonzero_gradient_entries": 6291380,
+          "changed_entries": 6291448
+        },
+        "decoder": {
+          "grad_l2_after_clip": 0.5909746962356806,
+          "delta_l2": 4.199818475927264,
+          "nonzero_gradient_entries": 243285164,
+          "changed_entries": 243287409
+        },
+        "audio_head": {
+          "grad_l2_after_clip": 0.1431008130311966,
+          "delta_l2": 6.059024810791016,
+          "nonzero_gradient_entries": 141660094,
+          "changed_entries": 179539807
+        }
+      },
+      "wall_seconds": 745.6104722899909
+    },
+    "restore_both": {
+      "checkpoint": "/dev/shm/uniaudio_restoration.ksU6sJB4/restore_both/step_0256-daa784a2",
+      "updates": 256,
+      "exposures": 2048,
+      "target_reason_tokens": 856472,
+      "target_reconstruction_tokens": 2068944,
+      "nll": {
+        "reason": {
+          "first64": 4.749063053151004,
+          "last64": 4.577066969374127
+        },
+        "reconstruction": {
+          "first64": 5.98766487674273,
+          "last64": 5.615200998128766
+        }
+      },
+      "median_clip_norm": 8.019461631774902,
+      "clipped": 256,
+      "peak_allocated_gib": 20.746885776519775,
+      "scope_audit": {
+        "audio_generation_expert": {
+          "grad_l2_after_clip": 0.7040026176175785,
+          "delta_l2": 4.552066770266222,
+          "nonzero_gradient_entries": 201339856,
+          "changed_entries": 201341461
+        },
+        "projection": {
+          "grad_l2_after_clip": 0.2398950457572937,
+          "delta_l2": 0.6481712460517883,
+          "nonzero_gradient_entries": 6291380,
+          "changed_entries": 6291432
+        },
+        "decoder": {
+          "grad_l2_after_clip": 0.6548385097962742,
+          "delta_l2": 4.106819058073166,
+          "nonzero_gradient_entries": 243285360,
+          "changed_entries": 243287404
+        },
+        "audio_head": {
+          "grad_l2_after_clip": 0.13422776758670807,
+          "delta_l2": 7.496014595031738,
+          "nonzero_gradient_entries": 201686777,
+          "changed_entries": 201784986
+        }
+      },
+      "wall_seconds": 745.4600839700142
+    }
+  }
+}

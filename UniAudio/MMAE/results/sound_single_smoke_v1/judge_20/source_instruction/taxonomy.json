@@ -1,0 +1,86 @@
+{
+  "overall": {
+    "samples": 20,
+    "instruction_following": 0.43166666666666664,
+    "consistency": 0.47476190476190483,
+    "exact_match": 0.05
+  },
+  "by_modality": {
+    "sound": {
+      "samples": 20,
+      "instruction_following": 0.43166666666666664,
+      "consistency": 0.47476190476190483,
+      "exact_match": 0.05
+    }
+  },
+  "by_complexity": {
+    "single": {
+      "samples": 20,
+      "instruction_following": 0.43166666666666664,
+      "consistency": 0.47476190476190483,
+      "exact_match": 0.05
+    }
+  },
+  "by_complexity_modality": {
+    "single sound": {
+      "samples": 20,
+      "instruction_following": 0.43166666666666664,
+      "consistency": 0.47476190476190483,
+      "exact_match": 0.05
+    }
+  },
+  "single_operations": {
+    "local": {
+      "addition": {
+        "samples": 2,
+        "instruction_following": 0.0,
+        "consistency": 0.30000000000000004,
+        "exact_match": 0.0
+      },
+      "alteration": {
+        "samples": 1,
+        "instruction_following": 0.0,
+        "consistency": 0.2,
+        "exact_match": 0.0
+      },
+      "extraction": {
+        "samples": 3,
+        "instruction_following": 0.611111111111111,
+        "consistency": 0.5555555555555555,
+        "exact_match": 0.0
+      },
+      "removal": {
+        "samples": 3,
+        "instruction_following": 0.8888888888888888,
+        "consistency": 0.49206349206349204,
+        "exact_match": 0.3333333333333333
+      },
+      "replacement": {
+        "samples": 3,
+        "instruction_following": 0.3333333333333333,
+        "consistency": 0.5722222222222223,
+        "exact_match": 0.0
+      }
+    },
+    "global": {
+      "alteration": {
+        "samples": 2,
+        "instruction_following": 0.5,
+        "consistency": 0.525,
+        "exact_match": 0.0
+      },
+      "background change": {
+        "samples": 3,
+        "instruction_following": 0.17777777777777778,
+        "consistency": 0.5396825396825397,
+        "exact_match": 0.0
+      },
+      "foreground change": {
+        "samples": 3,
+        "instruction_following": 0.5333333333333333,
+        "consistency": 0.3888888888888889,
+        "exact_match": 0.0
+      }
+    }
+  }
+}

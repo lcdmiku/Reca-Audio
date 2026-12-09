@@ -1,0 +1,371 @@
+[
+  {
+    "id": "69e897fbf1844435bec75f33",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "Repeat this audio segment three times"
+          },
+          {
+            "type": "audio",
+            "audio_url": "wav/69e897fbf1844435bec75f33/audio1.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "69e8981d1b20a5f95709b3c7",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "Add café background ambience, including muffled conversational chatter and the sound of a coffee machine operating."
+          },
+          {
+            "type": "audio",
+            "audio_url": "wav/69e8981d1b20a5f95709b3c7/audio1.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "69e897fc1e675a73b8e1a41c",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "Extract only the chewing sounds and remove everything else."
+          },
+          {
+            "type": "audio",
+            "audio_url": "wav/69e897fc1e675a73b8e1a41c/audio1.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "69e898073a050f39ac560854",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "Change the surface material of the footsteps so it sounds like someone is walking on crunchy dry leaves."
+          },
+          {
+            "type": "audio",
+            "audio_url": "wav/69e898073a050f39ac560854/audio1.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "69e89817910050e59546144f",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "Remove the sound of glass shattering from the audio."
+          },
+          {
+            "type": "audio",
+            "audio_url": "wav/69e89817910050e59546144f/audio1.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "69e898101e675a73b8e1dbfb",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "Replace the cat meows with dog barks"
+          },
+          {
+            "type": "audio",
+            "audio_url": "wav/69e898101e675a73b8e1dbfb/audio1.wav"
+          }
+        ]
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "audio",
+            "audio_url": "/dev/shm/uniaudio_restoration_dev.46TxNHf3/edit_scored/restore_reconstruction/69e898101e675a73b8e1dbfb.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "69e89820f1844435bec80853",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "Extend the duration of the scream to the end of this audio."
+          },
+          {
+            "type": "audio",
+            "audio_url": "wav/69e89820f1844435bec80853/audio1.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "69e8981f6508941e55c185e2",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "Add eerie and creepy background music."
+          },
+          {
+            "type": "audio",
+            "audio_url": "wav/69e8981f6508941e55c185e2/audio1.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "69e898013a050f39ac55bf19",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "Extract the explosion sound from the audio"
+          },
+          {
+            "type": "audio",
+            "audio_url": "wav/69e898013a050f39ac55bf19/audio1.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "69e8980ebd490e32ff0d6843",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "Change this dog barking to cat meowing with the same rhythm."
+          },
+          {
+            "type": "audio",
+            "audio_url": "wav/69e8980ebd490e32ff0d6843/audio1.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "69e89817910050e59546140e",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "Remove the siren sound from the 3rd to 4th seconds."
+          },
+          {
+            "type": "audio",
+            "audio_url": "wav/69e89817910050e59546140e/audio1.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "69e898101e675a73b8e1dc4b",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "Change the cat's meow into a dog's bark"
+          },
+          {
+            "type": "audio",
+            "audio_url": "wav/69e898101e675a73b8e1dc4b/audio1.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "69e8980c910050e59545dd0f",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "Add the sound of a sword dropping at the end."
+          },
+          {
+            "type": "audio",
+            "audio_url": "wav/69e8980c910050e59545dd0f/audio1.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "69e8980ebd490e32ff0d685f",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "Make the dog's bark sound more excited."
+          },
+          {
+            "type": "audio",
+            "audio_url": "wav/69e8980ebd490e32ff0d685f/audio1.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "69e8981b3a050f39ac56940b",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "Add the sounds of audience of the interview, nature and suitable"
+          },
+          {
+            "type": "audio",
+            "audio_url": "wav/69e8981b3a050f39ac56940b/audio1.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "69e898093a050f39ac564711",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "Extract the sound of thunder"
+          },
+          {
+            "type": "audio",
+            "audio_url": "wav/69e898093a050f39ac564711/audio1.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "69e89805bd490e32ff0d3ce9",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "Make the wind sound stronger and more intense."
+          },
+          {
+            "type": "audio",
+            "audio_url": "wav/69e89805bd490e32ff0d3ce9/audio1.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "69e89814cb139bd822d14074",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "Only remove the laughter in this audio segment."
+          },
+          {
+            "type": "audio",
+            "audio_url": "wav/69e89814cb139bd822d14074/audio1.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "69e8981d1b20a5f95709b3bc",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "Replace the sharp bell ringing sound in the audio with a loud bomb explosion “boom” sound"
+          },
+          {
+            "type": "audio",
+            "audio_url": "wav/69e8981d1b20a5f95709b3bc/audio1.wav"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "69e898191e675a73b8e21676",
+    "messages": [
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "text",
+            "text": "Add a scratching sound of writing at the five-second mark of the audio."
+          },
+          {
+            "type": "audio",
+            "audio_url": "wav/69e898191e675a73b8e21676/audio1.wav"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,86 @@
+{
+  "overall": {
+    "samples": 20,
+    "instruction_following": 0.41916666666666663,
+    "consistency": 0.6182142857142857,
+    "exact_match": 0.0
+  },
+  "by_modality": {
+    "sound": {
+      "samples": 20,
+      "instruction_following": 0.41916666666666663,
+      "consistency": 0.6182142857142857,
+      "exact_match": 0.0
+    }
+  },
+  "by_complexity": {
+    "single": {
+      "samples": 20,
+      "instruction_following": 0.41916666666666663,
+      "consistency": 0.6182142857142857,
+      "exact_match": 0.0
+    }
+  },
+  "by_complexity_modality": {
+    "single sound": {
+      "samples": 20,
+      "instruction_following": 0.41916666666666663,
+      "consistency": 0.6182142857142857,
+      "exact_match": 0.0
+    }
+  },
+  "single_operations": {
+    "local": {
+      "addition": {
+        "samples": 2,
+        "instruction_following": 0.0,
+        "consistency": 0.5,
+        "exact_match": 0.0
+      },
+      "alteration": {
+        "samples": 1,
+        "instruction_following": 0.0,
+        "consistency": 0.6,
+        "exact_match": 0.0
+      },
+      "extraction": {
+        "samples": 3,
+        "instruction_following": 0.8055555555555555,
+        "consistency": 0.5555555555555555,
+        "exact_match": 0.0
+      },
+      "removal": {
+        "samples": 3,
+        "instruction_following": 0.6666666666666666,
+        "consistency": 0.5238095238095238,
+        "exact_match": 0.0
+      },
+      "replacement": {
+        "samples": 3,
+        "instruction_following": 0.16666666666666666,
+        "consistency": 0.5555555555555555,
+        "exact_match": 0.0
+      }
+    },
+    "global": {
+      "alteration": {
+        "samples": 2,
+        "instruction_following": 0.5,
+        "consistency": 0.775,
+        "exact_match": 0.0
+      },
+      "background change": {
+        "samples": 3,
+        "instruction_following": 0.35555555555555557,
+        "consistency": 0.49206349206349204,
+        "exact_match": 0.0
+      },
+      "foreground change": {
+        "samples": 3,
+        "instruction_following": 0.4666666666666666,
+        "consistency": 0.9444444444444445,
+        "exact_match": 0.0
+      }
+    }
+  }
+}

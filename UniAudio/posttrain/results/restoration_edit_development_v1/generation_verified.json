@@ -1,0 +1,48 @@
+{
+  "tta": {
+    "base": {
+      "expected": 100,
+      "stages": {
+        "generated": 100
+      },
+      "decoded": 100
+    },
+    "restore_reconstruction": {
+      "expected": 100,
+      "stages": {
+        "generated": 100
+      },
+      "decoded": 100
+    },
+    "restore_both": {
+      "expected": 100,
+      "stages": {
+        "generated": 100
+      },
+      "decoded": 100
+    }
+  },
+  "edit": {
+    "base": {
+      "expected": 20,
+      "decoded": 20
+    },
+    "restore_reconstruction": {
+      "expected": 20,
+      "stages": {
+        "reconstruction_eos_before_reasoning_eos": 17,
+        "generated": 1,
+        "missing_reasoning_eos": 2
+      },
+      "decoded": 1
+    },
+    "restore_both": {
+      "expected": 20,
+      "stages": {
+        "generated": 19,
+        "reconstruction_eos_before_reasoning_eos": 1
+      },
+      "decoded": 19
+    }
+  }
+}

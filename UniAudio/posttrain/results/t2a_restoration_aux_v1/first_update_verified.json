@@ -1,0 +1,25 @@
+{
+  "shared_tta_sha256": "412e770c2bcdaf4feea4fee3a1f697b8cd98e7d5e62afb2ed1f76bd584d5318a",
+  "auxiliary_weight": 0.1,
+  "t2a_only_first": {
+    "reason_tokens": 3376,
+    "reconstruction_tokens": 8152,
+    "reason_nll": 4.620725441882961,
+    "reconstruction_nll": 6.133751986188205
+  },
+  "t2a_aux_first": {
+    "t2a": {
+      "reason_tokens": 3376,
+      "reconstruction_tokens": 8152,
+      "reason_nll": 4.620725441882961,
+      "reconstruction_nll": 6.133751986188205
+    },
+    "restore_both": {
+      "reason_tokens": 3376,
+      "reconstruction_tokens": 8152,
+      "reason_nll": 4.928863453074089,
+      "reconstruction_nll": 6.551081574115248
+    }
+  },
+  "base_arm_checkpoint": "/dev/shm/uniaudio_t2a_aux.3JExa002/t2a/step_0256-5d04ab49"
+}

@@ -1,0 +1,13 @@
+{
+  "task": "edit",
+  "update": 0,
+  "base_sha256": "2f71136c7410e3958bc32abe7f82854f36f874a06f3fcd7a4a1eb84aa1801330",
+  "upstream": "dea57db2ee7cc5416dc5ef4f8ce08eb923a0a61c",
+  "temperature": 0.9,
+  "topk": 50,
+  "cfg": 1.0,
+  "source_tokens": "/dev/shm/uniaudio_mmae.uQmFhzwE/source_codec/tokens",
+  "generation_sha256": null,
+  "manifest_sha256": "23930c7651a249444907216abab0ce29729210018aa36a6d91f8634cf6ab1948",
+  "dtype": "float16"
+}

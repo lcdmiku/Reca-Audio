@@ -1,0 +1,72 @@
+{
+  "training_manifest": "runs/Benchmark/_data/audiocaps/official_train_scale_v1/train_7070.jsonl",
+  "training_manifest_sha256": "7ed7039bcc20303f2d2277cf30d3bada1c70e86d2923c7aab70e3af5f4364030",
+  "training_rows": 7070,
+  "unique_training_video_ids": 7070,
+  "training_audio_paths_present": 7070,
+  "heldout": {
+    "development": {
+      "rows": 200,
+      "manifest_sha256": "9bc75160dc7f943007f4c48db7fd46c13ccd4c2f5c284fb63322e27e52de44b2",
+      "youtube_id_count": 160,
+      "sha_count": 200,
+      "audiocaps_id_overlap": 0,
+      "sha_overlap": 0,
+      "youtube_overlap": 0
+    },
+    "audiocaps_test": {
+      "rows": 883,
+      "manifest_sha256": "ebda1c8db51286fca5046024b29bf4b04455b456e9ce47037035a98649e69d56",
+      "youtube_id_count": 883,
+      "sha_count": 883,
+      "audiocaps_id_overlap": 0,
+      "sha_overlap": 0,
+      "youtube_overlap": 0
+    },
+    "musiccaps_test": {
+      "rows": 1000,
+      "manifest_sha256": "dc4cc48524539d30528b17ee18955422fa4161c4e438baf4db889ad8f08dcdea",
+      "youtube_id_count": 1000,
+      "sha_count": 1000,
+      "audiocaps_id_overlap": 0,
+      "sha_overlap": 0,
+      "youtube_overlap": 0
+    },
+    "mmau_test_mini": {
+      "rows": 1000,
+      "manifest_sha256": "d74e2837c13fe78b95d6eeff44f19e3bdc108599567fe4d493f45e351e99f666",
+      "youtube_id_count": 0,
+      "sha_count": 904,
+      "audiocaps_id_overlap": 0,
+      "sha_overlap": 0,
+      "youtube_overlap": 0
+    },
+    "codec_vctk": {
+      "rows": 200,
+      "manifest_sha256": "2e14ff9aec11b103d81bb18a0a86f90b1ed9ea7d0ab8cbd1771fe65c05390d93",
+      "youtube_id_count": 0,
+      "sha_count": 200,
+      "audiocaps_id_overlap": 0,
+      "sha_overlap": 0,
+      "youtube_overlap": 0
+    },
+    "codec_audiocaps_validation": {
+      "rows": 200,
+      "manifest_sha256": "2057ca3a2539c0eb19c6aee754cc5f7c9fda91fa9862998e484e58429f08fd35",
+      "youtube_id_count": 200,
+      "sha_count": 200,
+      "audiocaps_id_overlap": 0,
+      "sha_overlap": 0,
+      "youtube_overlap": 0
+    },
+    "codec_musiccaps": {
+      "rows": 200,
+      "manifest_sha256": "ec94ac2dece763b1efdcbf1d8bc5a704a2c19a770545f9d4a465e030c6fe74ed",
+      "youtube_id_count": 200,
+      "sha_count": 200,
+      "audiocaps_id_overlap": 0,
+      "sha_overlap": 0,
+      "youtube_overlap": 0
+    }
+  }
+}

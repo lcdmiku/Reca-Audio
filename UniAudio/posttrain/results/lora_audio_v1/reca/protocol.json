@@ -1,0 +1,32 @@
+{
+  "arm": "reca",
+  "seed": 26061206,
+  "upstream": "dea57db2ee7cc5416dc5ef4f8ce08eb923a0a61c",
+  "base_sha256": "2f71136c7410e3958bc32abe7f82854f36f874a06f3fcd7a4a1eb84aa1801330",
+  "codec_sha256": "bbbf67435108466f7f36fd098238372148d5cb8d4e10e615a6ed83da1f1a9f45",
+  "config_sha256": "e0501123a254dddc65f3099434977478f9ec7263cc2bd8d060d6c2d8f44f56a5",
+  "order_sha256": "0c64d73f5cb4c6acf58e04c07ca7102817ce31cb5c6ef8f8cdea742f78a4c11f",
+  "manifest_sha256": "d61dc30ae8fe85cc8d9a74519b259bf06772155db6468969b81aae8fedc66428",
+  "token_tree_sha256": "c436ad85669bf14c0986e174b09bd9ff437aff38b524b8d1a523e77ea5819310",
+  "train_budget": 2048,
+  "gradient_accumulation": 4,
+  "precision": "fp16_autocast_fp32_lora_ce",
+  "adapter": {
+    "scope": "audio_generation_expert.attn.{qkv,proj}",
+    "rank": 8,
+    "alpha": 16,
+    "dropout": 0
+  },
+  "max_lr": 5e-05,
+  "final_lr": 5e-06,
+  "warmup_windows": 26,
+  "optimizer": "AdamW",
+  "betas": [
+    0.9,
+    0.999
+  ],
+  "weight_decay": 0,
+  "clip_norm": 1.0,
+  "codebook_weighting": "equal",
+  "data_limit": 2048
+}

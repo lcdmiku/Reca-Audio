@@ -1,0 +1,31 @@
+{
+  "upstream_commit": "dea57db2ee7cc5416dc5ef4f8ce08eb923a0a61c",
+  "checkpoint_revision": "29690cd7c4ca26050b8199a17a831f66a9376f54",
+  "frozen_audit_sha256": "914a150422bdd763f48ca622b5cf0364e38d563d58b468c17a49fa6b0792100a",
+  "source_sha256": {
+    "run_base_stage.py": "45ab1a018a1d676b333a8648160b79e6f4a04b37d1d5ce3990c152c964a76a66",
+    "score_codec.py": "2a063dac673eb31d2cf733ad325eb5fb3b38a3bc2a3287a56a5b065e0d4345fc",
+    "prepare_base_data.py": "35242cad15e4206c8cc8f568ce566672416932a58dbf5aa23e5a739cab54e3d1",
+    "score_generation.py": "f037be6311ff59c649875c277b6d34fdad0bca376b48256d445d0025f9e8e2d1",
+    "score_caption.py": "82e8eb0c61523b506a69278c6483cf6df970fd9936b28c53674daf1990443a9f",
+    "run_base_benchmark.py": "26d96fffc5c0c8e985aef87ae69a9961adfb01a3894d8565c14d3e00e67c546d",
+    "paired_metrics.py": "f10b31cb46260e4e17e5fc87a22110b47e09636d97ea550ac02b2ec6fbf6140f"
+  },
+  "target_seconds": 10,
+  "precision": "float16",
+  "topk_generation": 50,
+  "temperature": 0.9,
+  "cfg": 1.0,
+  "ode_steps": {
+    "sound": 25,
+    "music": 10,
+    "speech": 10
+  },
+  "max_gpus": 8,
+  "pending_scorers": [
+    "OpenL3 FD",
+    "MusicGen FAD and KL",
+    "GPT caption relevance and fluency",
+    "Codec Table 1 metrics beyond STOI"
+  ]
+}

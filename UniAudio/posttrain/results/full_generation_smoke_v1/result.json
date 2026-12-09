@@ -1,0 +1,290 @@
+{
+  "world_size": 8,
+  "micro_batch_per_rank": 1,
+  "exposures": 16,
+  "successful_updates": 2,
+  "condition": "ReCA / true Reasoning to Reconstruction",
+  "lr": 2e-05,
+  "torch_version": "2.6.0+cu124",
+  "upstream": "dea57db2ee7cc5416dc5ef4f8ce08eb923a0a61c",
+  "base_sha256": "2f71136c7410e3958bc32abe7f82854f36f874a06f3fcd7a4a1eb84aa1801330",
+  "codec_sha256": "bbbf67435108466f7f36fd098238372148d5cb8d4e10e615a6ed83da1f1a9f45",
+  "manifest_sha256": "d61dc30ae8fe85cc8d9a74519b259bf06772155db6468969b81aae8fedc66428",
+  "trainable_counts": {
+    "audio_generation_expert": 201341952,
+    "projection": 6291456,
+    "decoder": 243288064,
+    "audio_head": 201785344
+  },
+  "frozen_counts": {
+    "backbone_excluding_text_embedding": 3212749824,
+    "text_embedding": 394002432,
+    "audio_embeddings": 302678016,
+    "audio_understanding_expert": 302011392
+  },
+  "scope_audit": {
+    "audio_generation_expert": {
+      "grad_l2_after_clip": 0.8008075960979767,
+      "delta_l2": 0.42688554477956625,
+      "nonzero_gradient_entries": 201340591,
+      "changed_entries": 201341698
+    },
+    "projection": {
+      "grad_l2_after_clip": 0.20737239718437195,
+      "delta_l2": 0.07670567184686661,
+      "nonzero_gradient_entries": 6291406,
+      "changed_entries": 6291456
+    },
+    "decoder": {
+      "grad_l2_after_clip": 0.5582825260902601,
+      "delta_l2": 0.45319270538882556,
+      "nonzero_gradient_entries": 243286022,
+      "changed_entries": 243287503
+    },
+    "audio_head": {
+      "grad_l2_after_clip": 0.06343858831440982,
+      "delta_l2": 0.2940620444124216,
+      "nonzero_gradient_entries": 200242456,
+      "changed_entries": 201773994
+    }
+  },
+  "steps": [
+    {
+      "update": 1,
+      "supervised_reconstruction_tokens": 8152,
+      "reconstruction_nll": 9.324964109651006,
+      "gradient_norm_before_clip": 89.77904510498047,
+      "scale": 128.0
+    },
+    {
+      "update": 2,
+      "supervised_reconstruction_tokens": 8112,
+      "reconstruction_nll": 7.472242306440305,
+      "gradient_norm_before_clip": 11.70718002319336,
+      "scale": 128.0
+    }
+  ],
+  "ranks": [
+    {
+      "rank": 0,
+      "gpu": "Tesla V100-SXM2-32GB",
+      "samples": [
+        "8517",
+        "7429"
+      ],
+      "frozen_sha256_before": {
+        "backbone_excluding_text_embedding": "3971eece19c8eb047f8e859c6cffdc4d632a7c4930904dd17b049d7d9e3488a7",
+        "text_embedding": "f5eb10ca563a595c23989394f9944c0e6851fc4ab550483aeba3187b3bc5f7ed",
+        "audio_embeddings": "c33fe976e0674e40a40adf8491bad49ed68cd8cc95ab5e8ebf358e07c79b870d",
+        "audio_understanding_expert": "11f3b2c1cb721d2de0d2f11adede4af3640ccfacc7a1db392d96983cac16c6ac"
+      },
+      "frozen_sha256_after": {
+        "backbone_excluding_text_embedding": "3971eece19c8eb047f8e859c6cffdc4d632a7c4930904dd17b049d7d9e3488a7",
+        "text_embedding": "f5eb10ca563a595c23989394f9944c0e6851fc4ab550483aeba3187b3bc5f7ed",
+        "audio_embeddings": "c33fe976e0674e40a40adf8491bad49ed68cd8cc95ab5e8ebf358e07c79b870d",
+        "audio_understanding_expert": "11f3b2c1cb721d2de0d2f11adede4af3640ccfacc7a1db392d96983cac16c6ac"
+      },
+      "frozen_gradients": 0,
+      "peak_load_allocated": 20717244416,
+      "peak_train_allocated": 11831804928,
+      "peak_train_reserved": 15105785856,
+      "load_seconds": 112.08798410900636
+    },
+    {
+      "rank": 1,
+      "gpu": "Tesla V100-SXM2-32GB",
+      "samples": [
+        "49640",
+        "100819"
+      ],
+      "frozen_sha256_before": {
+        "backbone_excluding_text_embedding": "3971eece19c8eb047f8e859c6cffdc4d632a7c4930904dd17b049d7d9e3488a7",
+        "text_embedding": "f5eb10ca563a595c23989394f9944c0e6851fc4ab550483aeba3187b3bc5f7ed",
+        "audio_embeddings": "c33fe976e0674e40a40adf8491bad49ed68cd8cc95ab5e8ebf358e07c79b870d",
+        "audio_understanding_expert": "11f3b2c1cb721d2de0d2f11adede4af3640ccfacc7a1db392d96983cac16c6ac"
+      },
+      "frozen_sha256_after": {
+        "backbone_excluding_text_embedding": "3971eece19c8eb047f8e859c6cffdc4d632a7c4930904dd17b049d7d9e3488a7",
+        "text_embedding": "f5eb10ca563a595c23989394f9944c0e6851fc4ab550483aeba3187b3bc5f7ed",
+        "audio_embeddings": "c33fe976e0674e40a40adf8491bad49ed68cd8cc95ab5e8ebf358e07c79b870d",
+        "audio_understanding_expert": "11f3b2c1cb721d2de0d2f11adede4af3640ccfacc7a1db392d96983cac16c6ac"
+      },
+      "frozen_gradients": 0,
+      "peak_load_allocated": 20717244416,
+      "peak_train_allocated": 11833390080,
+      "peak_train_reserved": 14979956736,
+      "load_seconds": 110.27684969900292
+    },
+    {
+      "rank": 2,
+      "gpu": "Tesla V100-SXM2-32GB",
+      "samples": [
+        "18606",
+        "42195"
+      ],
+      "frozen_sha256_before": {
+        "backbone_excluding_text_embedding": "3971eece19c8eb047f8e859c6cffdc4d632a7c4930904dd17b049d7d9e3488a7",
+        "text_embedding": "f5eb10ca563a595c23989394f9944c0e6851fc4ab550483aeba3187b3bc5f7ed",
+        "audio_embeddings": "c33fe976e0674e40a40adf8491bad49ed68cd8cc95ab5e8ebf358e07c79b870d",
+        "audio_understanding_expert": "11f3b2c1cb721d2de0d2f11adede4af3640ccfacc7a1db392d96983cac16c6ac"
+      },
+      "frozen_sha256_after": {
+        "backbone_excluding_text_embedding": "3971eece19c8eb047f8e859c6cffdc4d632a7c4930904dd17b049d7d9e3488a7",
+        "text_embedding": "f5eb10ca563a595c23989394f9944c0e6851fc4ab550483aeba3187b3bc5f7ed",
+        "audio_embeddings": "c33fe976e0674e40a40adf8491bad49ed68cd8cc95ab5e8ebf358e07c79b870d",
+        "audio_understanding_expert": "11f3b2c1cb721d2de0d2f11adede4af3640ccfacc7a1db392d96983cac16c6ac"
+      },
+      "frozen_gradients": 0,
+      "peak_load_allocated": 20717244416,
+      "peak_train_allocated": 11833994752,
+      "peak_train_reserved": 14927527936,
+      "load_seconds": 113.4886332260212
+    },
+    {
+      "rank": 3,
+      "gpu": "Tesla V100-SXM2-32GB",
+      "samples": [
+        "2794",
+        "32398"
+      ],
+      "frozen_sha256_before": {
+        "backbone_excluding_text_embedding": "3971eece19c8eb047f8e859c6cffdc4d632a7c4930904dd17b049d7d9e3488a7",
+        "text_embedding": "f5eb10ca563a595c23989394f9944c0e6851fc4ab550483aeba3187b3bc5f7ed",
+        "audio_embeddings": "c33fe976e0674e40a40adf8491bad49ed68cd8cc95ab5e8ebf358e07c79b870d",
+        "audio_understanding_expert": "11f3b2c1cb721d2de0d2f11adede4af3640ccfacc7a1db392d96983cac16c6ac"
+      },
+      "frozen_sha256_after": {
+        "backbone_excluding_text_embedding": "3971eece19c8eb047f8e859c6cffdc4d632a7c4930904dd17b049d7d9e3488a7",
+        "text_embedding": "f5eb10ca563a595c23989394f9944c0e6851fc4ab550483aeba3187b3bc5f7ed",
+        "audio_embeddings": "c33fe976e0674e40a40adf8491bad49ed68cd8cc95ab5e8ebf358e07c79b870d",
+        "audio_understanding_expert": "11f3b2c1cb721d2de0d2f11adede4af3640ccfacc7a1db392d96983cac16c6ac"
+      },
+      "frozen_gradients": 0,
+      "peak_load_allocated": 20717244416,
+      "peak_train_allocated": 11826592256,
+      "peak_train_reserved": 14883487744,
+      "load_seconds": 110.28232622198993
+    },
+    {
+      "rank": 4,
+      "gpu": "Tesla V100-SXM2-32GB",
+      "samples": [
+        "7000",
+        "63803"
+      ],
+      "frozen_sha256_before": {
+        "backbone_excluding_text_embedding": "3971eece19c8eb047f8e859c6cffdc4d632a7c4930904dd17b049d7d9e3488a7",
+        "text_embedding": "f5eb10ca563a595c23989394f9944c0e6851fc4ab550483aeba3187b3bc5f7ed",
+        "audio_embeddings": "c33fe976e0674e40a40adf8491bad49ed68cd8cc95ab5e8ebf358e07c79b870d",
+        "audio_understanding_expert": "11f3b2c1cb721d2de0d2f11adede4af3640ccfacc7a1db392d96983cac16c6ac"
+      },
+      "frozen_sha256_after": {
+        "backbone_excluding_text_embedding": "3971eece19c8eb047f8e859c6cffdc4d632a7c4930904dd17b049d7d9e3488a7",
+        "text_embedding": "f5eb10ca563a595c23989394f9944c0e6851fc4ab550483aeba3187b3bc5f7ed",
+        "audio_embeddings": "c33fe976e0674e40a40adf8491bad49ed68cd8cc95ab5e8ebf358e07c79b870d",
+        "audio_understanding_expert": "11f3b2c1cb721d2de0d2f11adede4af3640ccfacc7a1db392d96983cac16c6ac"
+      },
+      "frozen_gradients": 0,
+      "peak_load_allocated": 20717244416,
+      "peak_train_allocated": 11833988608,
+      "peak_train_reserved": 14954790912,
+      "load_seconds": 111.76809748899541
+    },
+    {
+      "rank": 5,
+      "gpu": "Tesla V100-SXM2-32GB",
+      "samples": [
+        "13723",
+        "61685"
+      ],
+      "frozen_sha256_before": {
+        "backbone_excluding_text_embedding": "3971eece19c8eb047f8e859c6cffdc4d632a7c4930904dd17b049d7d9e3488a7",
+        "text_embedding": "f5eb10ca563a595c23989394f9944c0e6851fc4ab550483aeba3187b3bc5f7ed",
+        "audio_embeddings": "c33fe976e0674e40a40adf8491bad49ed68cd8cc95ab5e8ebf358e07c79b870d",
+        "audio_understanding_expert": "11f3b2c1cb721d2de0d2f11adede4af3640ccfacc7a1db392d96983cac16c6ac"
+      },
+      "frozen_sha256_after": {
+        "backbone_excluding_text_embedding": "3971eece19c8eb047f8e859c6cffdc4d632a7c4930904dd17b049d7d9e3488a7",
+        "text_embedding": "f5eb10ca563a595c23989394f9944c0e6851fc4ab550483aeba3187b3bc5f7ed",
+        "audio_embeddings": "c33fe976e0674e40a40adf8491bad49ed68cd8cc95ab5e8ebf358e07c79b870d",
+        "audio_understanding_expert": "11f3b2c1cb721d2de0d2f11adede4af3640ccfacc7a1db392d96983cac16c6ac"
+      },
+      "frozen_gradients": 0,
+      "peak_load_allocated": 20717244416,
+      "peak_train_allocated": 11830560256,
+      "peak_train_reserved": 14954790912,
+      "load_seconds": 112.2023872389982
+    },
+    {
+      "rank": 6,
+      "gpu": "Tesla V100-SXM2-32GB",
+      "samples": [
+        "17546",
+        "15947"
+      ],
+      "frozen_sha256_before": {
+        "backbone_excluding_text_embedding": "3971eece19c8eb047f8e859c6cffdc4d632a7c4930904dd17b049d7d9e3488a7",
+        "text_embedding": "f5eb10ca563a595c23989394f9944c0e6851fc4ab550483aeba3187b3bc5f7ed",
+        "audio_embeddings": "c33fe976e0674e40a40adf8491bad49ed68cd8cc95ab5e8ebf358e07c79b870d",
+        "audio_understanding_expert": "11f3b2c1cb721d2de0d2f11adede4af3640ccfacc7a1db392d96983cac16c6ac"
+      },
+      "frozen_sha256_after": {
+        "backbone_excluding_text_embedding": "3971eece19c8eb047f8e859c6cffdc4d632a7c4930904dd17b049d7d9e3488a7",
+        "text_embedding": "f5eb10ca563a595c23989394f9944c0e6851fc4ab550483aeba3187b3bc5f7ed",
+        "audio_embeddings": "c33fe976e0674e40a40adf8491bad49ed68cd8cc95ab5e8ebf358e07c79b870d",
+        "audio_understanding_expert": "11f3b2c1cb721d2de0d2f11adede4af3640ccfacc7a1db392d96983cac16c6ac"
+      },
+      "frozen_gradients": 0,
+      "peak_load_allocated": 20717244416,
+      "peak_train_allocated": 11833982464,
+      "peak_train_reserved": 14954790912,
+      "load_seconds": 110.69597730200621
+    },
+    {
+      "rank": 7,
+      "gpu": "Tesla V100-SXM2-32GB",
+      "samples": [
+        "47781",
+        "82165"
+      ],
+      "frozen_sha256_before": {
+        "backbone_excluding_text_embedding": "3971eece19c8eb047f8e859c6cffdc4d632a7c4930904dd17b049d7d9e3488a7",
+        "text_embedding": "f5eb10ca563a595c23989394f9944c0e6851fc4ab550483aeba3187b3bc5f7ed",
+        "audio_embeddings": "c33fe976e0674e40a40adf8491bad49ed68cd8cc95ab5e8ebf358e07c79b870d",
+        "audio_understanding_expert": "11f3b2c1cb721d2de0d2f11adede4af3640ccfacc7a1db392d96983cac16c6ac"
+      },
+      "frozen_sha256_after": {
+        "backbone_excluding_text_embedding": "3971eece19c8eb047f8e859c6cffdc4d632a7c4930904dd17b049d7d9e3488a7",
+        "text_embedding": "f5eb10ca563a595c23989394f9944c0e6851fc4ab550483aeba3187b3bc5f7ed",
+        "audio_embeddings": "c33fe976e0674e40a40adf8491bad49ed68cd8cc95ab5e8ebf358e07c79b870d",
+        "audio_understanding_expert": "11f3b2c1cb721d2de0d2f11adede4af3640ccfacc7a1db392d96983cac16c6ac"
+      },
+      "frozen_gradients": 0,
+      "peak_load_allocated": 20717244416,
+      "peak_train_allocated": 11764010496,
+      "peak_train_reserved": 14912847872,
+      "load_seconds": 111.93869159501628
+    }
+  ],
+  "ordered_sample_ids": [
+    "8517",
+    "49640",
+    "18606",
+    "2794",
+    "7000",
+    "13723",
+    "17546",
+    "47781",
+    "7429",
+    "100819",
+    "42195",
+    "32398",
+    "63803",
+    "61685",
+    "15947",
+    "82165"
+  ],
+  "replicated_fp16_frozen_bytes": 8422883328,
+  "sharded_fp32_model_grad_adam_bytes_per_rank": 1305413632.0,
+  "wall_seconds": 142.2492301070015
+}

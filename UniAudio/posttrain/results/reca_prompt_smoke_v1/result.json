@@ -1,0 +1,42 @@
+{
+  "base": "llm_ep3",
+  "gpu": "0",
+  "dtype": "float16",
+  "optimizer_steps": 0,
+  "prompt_bank": {
+    "count": 357,
+    "prompt_sha256": "177e0e922851fc4cbc042c0cfb45cd67d5d057a552b37e58e4303cb9723281b9",
+    "token_sha256": "22aeddd378a34adafd3278e725898c541de3858de12b186f4bdb4a99a1d8529d",
+    "sampling": "reca-prompt-v1:seed:global_exposure_position"
+  },
+  "seed": 26061207,
+  "rows": [
+    {
+      "id": "8517",
+      "position": 0,
+      "reca_prompt_index": 268,
+      "prompt_tokens": 28,
+      "reconstruction_nll": 7.031908988952637,
+      "reason_count": 0,
+      "reason_nll_sum": 0.0,
+      "reason_correct": 0,
+      "reconstruction_count": 1024,
+      "reconstruction_nll_sum": 7200.6748046875,
+      "reconstruction_correct": 28
+    },
+    {
+      "id": "49640",
+      "position": 1,
+      "reca_prompt_index": 350,
+      "prompt_tokens": 30,
+      "reconstruction_nll": 9.390646934509277,
+      "reason_count": 0,
+      "reason_nll_sum": 0.0,
+      "reason_correct": 0,
+      "reconstruction_count": 1024,
+      "reconstruction_nll_sum": 9616.0224609375,
+      "reconstruction_correct": 16
+    }
+  ],
+  "peak_allocated": 20717244416
+}

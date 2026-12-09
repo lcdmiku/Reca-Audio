@@ -1,0 +1,33 @@
+{
+  "protocol": {
+    "world_size": 8,
+    "total_updates": 8,
+    "layout": "full_shard/use_orig_params/block_wrap",
+    "upstream": "dea57db2ee7cc5416dc5ef4f8ce08eb923a0a61c",
+    "base_sha256": "2f71136c7410e3958bc32abe7f82854f36f874a06f3fcd7a4a1eb84aa1801330",
+    "codec_sha256": "bbbf67435108466f7f36fd098238372148d5cb8d4e10e615a6ed83da1f1a9f45",
+    "manifest_sha256": "d61dc30ae8fe85cc8d9a74519b259bf06772155db6468969b81aae8fedc66428",
+    "config_sha256": "e0501123a254dddc65f3099434977478f9ec7263cc2bd8d060d6c2d8f44f56a5",
+    "token_files_sha256": "43258953f8ab5becbf2dfad9f1594a0bc36d6068f447e877d244da55aa97b200",
+    "trainable_counts": {
+      "audio_generation_expert": 201341952,
+      "projection": 6291456,
+      "decoder": 243288064,
+      "audio_head": 201785344
+    },
+    "lr": 2e-05,
+    "optimizer": "adamw/fp32/foreach_false",
+    "seed": 26061207
+  },
+  "update": 4,
+  "digests": [
+    "93f8061d923082d4c40996275bc9789f64c03db805ff88884222ac5012c902f1",
+    "f47b244107c460f8c30d618bfbba853a4836efbadbcf3b63ac74154a57d145e5",
+    "cf568e4c840d9e0cead0bc2ab7e4d8720df397637015314a8df77b07bf7ca760",
+    "f73561ea8938c836022ed6b22a00c06a1fa00860d915c3d6405c93a88a98f1e2",
+    "35ba0a8685080b38861d24b3fdf1ecd84a9dae94bdfe3ce13091260157c3b462",
+    "f83a55640755176c269acf73d5b1ce99d0c2ebe0a6e12931b6b37a6158718bdf",
+    "c1ee5ae1810a25a9c9fea95828aeab2177193d2b9a3e9544e0285d7cc42885e5",
+    "489510a0ce98f3c7786485f9c045619f65e93494dfea55039462ef6078ec73ab"
+  ]
+}

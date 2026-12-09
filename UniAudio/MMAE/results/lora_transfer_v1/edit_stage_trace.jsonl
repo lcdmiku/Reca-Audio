@@ -1,0 +1,12 @@
+{"arm": "base", "id": "69e897fbf1844435bec75f33", "seed": 3516224139, "error": null, "generated_frames": 33, "reason_eos_frame": 11, "reconstruction_eos": false}
+{"arm": "base", "id": "69e8981d1b20a5f95709b3c7", "seed": 1526433410, "error": null, "generated_frames": 298, "reason_eos_frame": 138, "reconstruction_eos": false}
+{"arm": "base", "id": "69e897fc1e675a73b8e1a41c", "seed": 3889136017, "error": null, "generated_frames": 209, "reason_eos_frame": 100, "reconstruction_eos": false}
+{"arm": "reca", "id": "69e897fbf1844435bec75f33", "seed": 3516224139, "error": "RuntimeError: stack expects a non-empty TensorList", "generated_frames": 1, "reason_eos_frame": null, "reconstruction_eos": true}
+{"arm": "reca", "id": "69e8981d1b20a5f95709b3c7", "seed": 1526433410, "error": "RuntimeError: stack expects a non-empty TensorList", "generated_frames": 500, "reason_eos_frame": null, "reconstruction_eos": false}
+{"arm": "reca", "id": "69e897fc1e675a73b8e1a41c", "seed": 3889136017, "error": "RuntimeError: stack expects a non-empty TensorList", "generated_frames": 13, "reason_eos_frame": null, "reconstruction_eos": true}
+{"arm": "t2a", "id": "69e897fbf1844435bec75f33", "seed": 3516224139, "error": null, "generated_frames": 14, "reason_eos_frame": 5, "reconstruction_eos": true}
+{"arm": "t2a", "id": "69e8981d1b20a5f95709b3c7", "seed": 1526433410, "error": null, "generated_frames": 295, "reason_eos_frame": 135, "reconstruction_eos": false}
+{"arm": "t2a", "id": "69e897fc1e675a73b8e1a41c", "seed": 3889136017, "error": null, "generated_frames": 193, "reason_eos_frame": 84, "reconstruction_eos": false}
+{"arm": "mix", "id": "69e897fbf1844435bec75f33", "seed": 3516224139, "error": "RuntimeError: stack expects a non-empty TensorList", "generated_frames": 1, "reason_eos_frame": null, "reconstruction_eos": true}
+{"arm": "mix", "id": "69e8981d1b20a5f95709b3c7", "seed": 1526433410, "error": "RuntimeError: stack expects a non-empty TensorList", "generated_frames": 500, "reason_eos_frame": null, "reconstruction_eos": false}
+{"arm": "mix", "id": "69e897fc1e675a73b8e1a41c", "seed": 3889136017, "error": "RuntimeError: stack expects a non-empty TensorList", "generated_frames": 13, "reason_eos_frame": null, "reconstruction_eos": true}
