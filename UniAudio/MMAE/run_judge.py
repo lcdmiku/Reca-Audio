@@ -185,7 +185,7 @@ async def run(args):
     try:
         stages = [] if preflight else [("judge_smoke", "copy", 1, 1)]
         if not args.interface_only:
-            stages.extend((mode, mode, 20, args.concurrency) for mode in args.modes)
+            stages.extend((mode, mode, args.limit, args.concurrency) for mode in args.modes)
         for name, mode, limit, concurrency in stages:
             out = args.out/name
             await official(SimpleNamespace(audio_root=str(args.audio_root), metadata=str(args.meta),
@@ -217,6 +217,7 @@ if __name__ == "__main__":
     for flag in ("checkpoint", "official", "meta", "audio-root", "predictions", "out"):
         parser.add_argument("--"+flag, type=lambda p: Path(p).resolve(), required=True)
     parser.add_argument("--batch", type=int, default=4)
+    parser.add_argument("--limit", type=int, default=20, help="Number of frozen items for each scored arm")
     parser.add_argument("--concurrency", type=int, default=8)
     parser.add_argument("--timeout", type=float, default=300.0)
     parser.add_argument("--capacity-gib", type=int, default=24)
@@ -225,6 +226,8 @@ if __name__ == "__main__":
     parser.add_argument("--modes", nargs="+", choices=(*MODES, "reca", "t2a", "mix", "restore_reconstruction",
                                                       "restore_both", "t2a_restore_aux"), default=MODES)
     opts = parser.parse_args()
+    if opts.limit <= 0:
+        parser.error("--limit must be positive")
     if len(set(opts.modes)) != len(opts.modes):
         parser.error("Judge modes must be unique")
     asyncio.run(run(opts))

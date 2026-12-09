@@ -264,3 +264,9 @@ B 成功生成了 A 的失败样本 `69e897fc1e675a73b8e1a41c`。B 在另一条 
 #### 与纯恢复训练对照
 
 在相同 100 条 AudioCaps 上，B 的 CLAP 比历史双监督纯恢复高 +0.0535［+0.0190, +0.0883］，KL 低 −0.6792［−1.0471, −0.3279］。在共同出音的 19 条 MMAE 上，B 与历史双监督纯恢复的 CR 差为 −1.54［−10.21, +7.04］个百分点。历史训练同时改变 T2A 曝光、恢复损失权重及 FSDP 拓扑。当前 A/B 对照支持内容保留的正向信号，指令执行、出音稳定性和纯文本生成收益仍需更大独立样本验证。 [历史逐样本配对](results/t2a_restoration_aux_v1/paired_audit.json)
+
+#### 独立 MMAE 扩展验证
+
+固定上一轮的 A、B 终点与推理协议，使用相同冻结 MMAE 版本下另外 60 条环境声编辑。预先按 Add、Remove 和其他编辑各取 20 条。沿用单任务、单音源和 0.5–20 秒筛选，并按固定 seed 排序。按 ID 和音频文件 SHA256 排除前一轮 20 条、2,048 条训练样本及本轮重复项。文件 SHA256 可检出字节相同的音源。
+
+两组共享编解码器、源 Token、编辑前缀、时长及逐样本 seed。沿用 Qwen3-Omni FP16 和同样的 MMAE Rubric 判分参数。报告整体及分项的出音覆盖，并对 IFR、CR、EMR 分别给出官方失败计零和共同出音的配对区间。按三类任务等额抽样，因此整体均值对应这个诊断集的组成。结果在独立服务器目录 `~/Reca-Audio/UniAudio/posttrain/t2a_restoration_aux_edit_extension_v1` 留存。 [评测入口](../MMAE/run_edit_extension.sh) · [配对分析](../MMAE/report_edit_extension.py)
