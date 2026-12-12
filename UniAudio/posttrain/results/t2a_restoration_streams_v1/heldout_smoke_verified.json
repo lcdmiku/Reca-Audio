@@ -1,0 +1,155 @@
+{
+  "both": {
+    "ar": {
+      "id": "audiocaps:108798",
+      "prompt_index": 2,
+      "seed": 647247133,
+      "prefix_sha256": "400f4fed893cf994260b22787b7801d4f41a9663293cb0fba2fa597510f2d3d0",
+      "reconstruction_frame_cap": 125,
+      "status": "ok",
+      "token_frames": {
+        "reason": 51,
+        "semantic": 125
+      },
+      "sampled_frames": 179,
+      "reasoning_eos": true,
+      "reconstruction_eos": false,
+      "reason_bos": true,
+      "reconstruction_bos": true
+    },
+    "teacher": {
+      "id": "audiocaps:108798",
+      "prompt_index": 2,
+      "reason_count": 424,
+      "reason_nll_sum": 2023.471923828125,
+      "reason_correct": 69,
+      "reconstruction_count": 1024,
+      "reconstruction_nll_sum": 5227.7802734375,
+      "reconstruction_correct": 141,
+      "boundaries": [
+        [
+          1.0,
+          1.8954096958623268e-05,
+          20.3291015625
+        ],
+        [
+          1.0,
+          2.145764938177308e-06,
+          23.763671875
+        ],
+        [
+          1.0,
+          6.9141146923357155e-06,
+          18.546875
+        ],
+        [
+          1.0,
+          2.7418097943154862e-06,
+          0.0
+        ]
+      ]
+    }
+  },
+  "reason": {
+    "ar": {
+      "id": "audiocaps:108798",
+      "prompt_index": 2,
+      "seed": 647247133,
+      "prefix_sha256": "8456b54314bc614bff48b5f568c3e3571962f38039d78fa3e0850ccae745b4fe",
+      "reconstruction_frame_cap": 125,
+      "status": "ok",
+      "token_frames": {
+        "reason": 31,
+        "semantic": 125
+      },
+      "sampled_frames": 159,
+      "reasoning_eos": true,
+      "reconstruction_eos": false,
+      "reason_bos": false,
+      "reconstruction_bos": true
+    },
+    "teacher": {
+      "id": "audiocaps:108798",
+      "prompt_index": 2,
+      "reason_count": 424,
+      "reason_nll_sum": 2030.2113037109375,
+      "reason_correct": 70,
+      "reconstruction_count": 1024,
+      "reconstruction_nll_sum": 5595.9658203125,
+      "reconstruction_correct": 109,
+      "boundaries": [
+        [
+          0.0,
+          3.748422145843506,
+          8.4765625
+        ],
+        [
+          1.0,
+          2.825220326485578e-05,
+          22.65625
+        ],
+        [
+          1.0,
+          1.0609570381348021e-05,
+          18.62109375
+        ],
+        [
+          1.0,
+          5.483612312673358e-06,
+          0.0
+        ]
+      ]
+    }
+  },
+  "reconstruction": {
+    "ar": {
+      "id": "audiocaps:108798",
+      "prompt_index": 2,
+      "seed": 647247133,
+      "prefix_sha256": "6cbc1cb75f8d93a3df2cdd57946f66893c169ef762c1baf638dee4c8b79f5011",
+      "reconstruction_frame_cap": 125,
+      "status": "ok",
+      "token_frames": {
+        "reason": 51,
+        "semantic": 125
+      },
+      "sampled_frames": 179,
+      "reasoning_eos": true,
+      "reconstruction_eos": false,
+      "reason_bos": true,
+      "reconstruction_bos": true
+    },
+    "teacher": {
+      "id": "audiocaps:108798",
+      "prompt_index": 2,
+      "reason_count": 424,
+      "reason_nll_sum": 2283.990478515625,
+      "reason_correct": 52,
+      "reconstruction_count": 1024,
+      "reconstruction_nll_sum": 5085.0458984375,
+      "reconstruction_correct": 152,
+      "boundaries": [
+        [
+          1.0,
+          0.19456160068511963,
+          7.25390625
+        ],
+        [
+          1.0,
+          7.152555099310121e-07,
+          24.484375
+        ],
+        [
+          1.0,
+          4.768360213347478e-06,
+          18.78125
+        ],
+        [
+          1.0,
+          4.529942543740617e-06,
+          0.0
+        ]
+      ]
+    }
+  }
+}

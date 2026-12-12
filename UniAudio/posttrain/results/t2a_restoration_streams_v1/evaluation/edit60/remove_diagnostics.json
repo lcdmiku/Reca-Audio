@@ -1,0 +1,5219 @@
+{
+  "samples": 20,
+  "eligible": {
+    "target_removal": 20,
+    "non_target_content": 20,
+    "ambient_background": 7,
+    "direct_residual": 14
+  },
+  "scores": {
+    "target_removal": {
+      "A": {
+        "mean": 0.7824074074074074,
+        "valid": 18,
+        "eligible": 20,
+        "generated": 18,
+        "unresolved": 0
+      },
+      "B": {
+        "mean": 0.6754385964912281,
+        "valid": 19,
+        "eligible": 20,
+        "generated": 19,
+        "unresolved": 0
+      },
+      "C": {
+        "mean": 0.6916666666666667,
+        "valid": 20,
+        "eligible": 20,
+        "generated": 20,
+        "unresolved": 0
+      },
+      "D": {
+        "mean": 0.6435185185185186,
+        "valid": 18,
+        "eligible": 20,
+        "generated": 18,
+        "unresolved": 0
+      }
+    },
+    "non_target_content": {
+      "A": {
+        "mean": 0.45793650793650786,
+        "valid": 18,
+        "eligible": 20,
+        "generated": 18,
+        "unresolved": 0
+      },
+      "B": {
+        "mean": 0.7464912280701754,
+        "valid": 19,
+        "eligible": 20,
+        "generated": 19,
+        "unresolved": 0
+      },
+      "C": {
+        "mean": 0.5941666666666666,
+        "valid": 20,
+        "eligible": 20,
+        "generated": 20,
+        "unresolved": 0
+      },
+      "D": {
+        "mean": 0.5833333333333334,
+        "valid": 18,
+        "eligible": 20,
+        "generated": 18,
+        "unresolved": 0
+      }
+    },
+    "ambient_background": {
+      "A": {
+        "mean": 0.3888888888888889,
+        "valid": 6,
+        "eligible": 7,
+        "generated": 6,
+        "unresolved": 0
+      },
+      "B": {
+        "mean": 0.7777777777777778,
+        "valid": 6,
+        "eligible": 7,
+        "generated": 6,
+        "unresolved": 0
+      },
+      "C": {
+        "mean": 0.4761904761904762,
+        "valid": 7,
+        "eligible": 7,
+        "generated": 7,
+        "unresolved": 0
+      },
+      "D": {
+        "mean": 0.6944444444444445,
+        "valid": 6,
+        "eligible": 7,
+        "generated": 6,
+        "unresolved": 0
+      }
+    },
+    "direct_residual": {
+      "A": {
+        "mean": 0.0,
+        "valid": 12,
+        "eligible": 14,
+        "generated": 13,
+        "unresolved": 1
+      },
+      "B": {
+        "mean": 0.07692307692307693,
+        "valid": 13,
+        "eligible": 14,
+        "generated": 14,
+        "unresolved": 1
+      },
+      "C": {
+        "mean": 0.3076923076923077,
+        "valid": 13,
+        "eligible": 14,
+        "generated": 14,
+        "unresolved": 1
+      },
+      "D": {
+        "mean": 0.2857142857142857,
+        "valid": 14,
+        "eligible": 14,
+        "generated": 14,
+        "unresolved": 0
+      }
+    }
+  },
+  "paired": {
+    "target_removal": {
+      "B_minus_A": {
+        "metric": "target_removal",
+        "pairs": 17,
+        "independent_groups": 17,
+        "seed": 260204683,
+        "mean_delta": -0.1323529411764706,
+        "ci95": [
+          -0.2696078431372549,
+          0.0
+        ],
+        "scores": [
+          {
+            "id": "69e89814cb139bd822d1407b",
+            "source_group": "e15a32ef6a5a257ab693ca4c8883ab122f360842b623ecf921d6c6d45adbf07a",
+            "base": 0.5,
+            "candidate": 1.0,
+            "delta": 0.5
+          },
+          {
+            "id": "69e89820f1844435bec80835",
+            "source_group": "c8191bc3e6307c0ef9bb59e43b5fa5e6d2a00cd69b17dba2a7ccafd4ffefef21",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e89812f1844435bec7d50a",
+            "source_group": "56b06e9ac6650323146e793bb8c81df747cdf25675a132912e6162fa22715d3b",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e898101e675a73b8e1dc05",
+            "source_group": "7a43b96379a4c52f7bdbf26442a14dde741943dfd19bb70dc37632d2a483df35",
+            "base": 0.6666666666666666,
+            "candidate": 0.6666666666666666,
+            "delta": 0.0
+          },
+          {
+            "id": "69e897fecb139bd822d0f096",
+            "source_group": "5c7531878c06f8d6662c7a36820387230815bbac8754d21b5df7d492241e28d8",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e898191e675a73b8e21686",
+            "source_group": "c614d96abbf38c14d0932e87d4c037c090e5779e1e34d896e00a307824ad0e96",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e8981f6508941e55c185b2",
+            "source_group": "10a262940030a9de65675b5062e318a525c9aa70ac42839d3cfe03a9557aa55a",
+            "base": 1.0,
+            "candidate": 0.6666666666666666,
+            "delta": -0.33333333333333337
+          },
+          {
+            "id": "69e8980c910050e59545dcf3",
+            "source_group": "8721b7de4005c08e1686b23eb58299d7cffd4d9439cc09a432587da16c97153e",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e8980c910050e59545dd0e",
+            "source_group": "98a0e1144aec52c72f80ef2cf683310204d5e9a4b1f709b16d9dba31e4164018",
+            "base": 0.5,
+            "candidate": 0.5,
+            "delta": 0.0
+          },
+          {
+            "id": "69e897fff1844435bec795e1",
+            "source_group": "ca0a0fe1bce6e38b79fbe4ffdabca2220ecfe0fe5c96d7f1c6525f67f6e0a803",
+            "base": 0.6666666666666666,
+            "candidate": 0.0,
+            "delta": -0.6666666666666666
+          },
+          {
+            "id": "69e8981d1b20a5f95709b419",
+            "source_group": "0ec1ce7f52ffc9f588f74645f013c13fe1f896996050ae6de86255fffbd9c6c0",
+            "base": 1.0,
+            "candidate": 0.5,
+            "delta": -0.5
+          },
+          {
+            "id": "69e897fff1844435bec79571",
+            "source_group": "a29d3613a339181f5c1a5c06cdece2baae0cafa285280102c44d03acb7857fd7",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e89814cb139bd822d140e8",
+            "source_group": "f902b06cc1a89b369942828e7ae12f0599ee71326ded1136cd7c32840811bbd1",
+            "base": 1.0,
+            "candidate": 0.5,
+            "delta": -0.5
+          },
+          {
+            "id": "69e8980a6508941e55c144f8",
+            "source_group": "be409e77518c6b3c74d3111c096d1cdccd4741e910fea8165b7f6d6fc02d9234",
+            "base": 1.0,
+            "candidate": 0.75,
+            "delta": -0.25
+          },
+          {
+            "id": "69e89804cb139bd822d106a9",
+            "source_group": "15bf845acf8ae11fbd124a6a2ef0960b5a1b6e7433ea7fedea2a643532f521d5",
+            "base": 0.25,
+            "candidate": 0.25,
+            "delta": 0.0
+          },
+          {
+            "id": "69e898101e675a73b8e1dc4c",
+            "source_group": "9cf361ce5999eccd2ce47328740b55f07676a1d4b78c13070c7ad96269c064b7",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e89820f1844435bec80836",
+            "source_group": "841841392a6774b127bda6b4f48a95db95be45fa1340f6d54a241a465b870bf9",
+            "base": 0.5,
+            "candidate": 0.0,
+            "delta": -0.5
+          }
+        ]
+      },
+      "C_minus_A": {
+        "metric": "target_removal",
+        "pairs": 18,
+        "independent_groups": 18,
+        "seed": 260204683,
+        "mean_delta": -0.06944444444444445,
+        "ci95": [
+          -0.21296296296296297,
+          0.08333333333333333
+        ],
+        "scores": [
+          {
+            "id": "69e89814cb139bd822d1407b",
+            "source_group": "e15a32ef6a5a257ab693ca4c8883ab122f360842b623ecf921d6c6d45adbf07a",
+            "base": 0.5,
+            "candidate": 1.0,
+            "delta": 0.5
+          },
+          {
+            "id": "69e89820f1844435bec80835",
+            "source_group": "c8191bc3e6307c0ef9bb59e43b5fa5e6d2a00cd69b17dba2a7ccafd4ffefef21",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e89804cb139bd822d1069c",
+            "source_group": "1fd28aed1b56921fba69b39cd05ff3be99a0a4dcb7819e7cf74805ff36d0807d",
+            "base": 0.0,
+            "candidate": 0.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e89812f1844435bec7d50a",
+            "source_group": "56b06e9ac6650323146e793bb8c81df747cdf25675a132912e6162fa22715d3b",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e898101e675a73b8e1dc05",
+            "source_group": "7a43b96379a4c52f7bdbf26442a14dde741943dfd19bb70dc37632d2a483df35",
+            "base": 0.6666666666666666,
+            "candidate": 0.6666666666666666,
+            "delta": 0.0
+          },
+          {
+            "id": "69e897fecb139bd822d0f096",
+            "source_group": "5c7531878c06f8d6662c7a36820387230815bbac8754d21b5df7d492241e28d8",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e898191e675a73b8e21686",
+            "source_group": "c614d96abbf38c14d0932e87d4c037c090e5779e1e34d896e00a307824ad0e96",
+            "base": 1.0,
+            "candidate": 0.5,
+            "delta": -0.5
+          },
+          {
+            "id": "69e8981f6508941e55c185b2",
+            "source_group": "10a262940030a9de65675b5062e318a525c9aa70ac42839d3cfe03a9557aa55a",
+            "base": 1.0,
+            "candidate": 0.3333333333333333,
+            "delta": -0.6666666666666667
+          },
+          {
+            "id": "69e8980c910050e59545dcf3",
+            "source_group": "8721b7de4005c08e1686b23eb58299d7cffd4d9439cc09a432587da16c97153e",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e8980c910050e59545dd0e",
+            "source_group": "98a0e1144aec52c72f80ef2cf683310204d5e9a4b1f709b16d9dba31e4164018",
+            "base": 0.5,
+            "candidate": 1.0,
+            "delta": 0.5
+          },
+          {
+            "id": "69e897fff1844435bec795e1",
+            "source_group": "ca0a0fe1bce6e38b79fbe4ffdabca2220ecfe0fe5c96d7f1c6525f67f6e0a803",
+            "base": 0.6666666666666666,
+            "candidate": 0.6666666666666666,
+            "delta": 0.0
+          },
+          {
+            "id": "69e8981d1b20a5f95709b419",
+            "source_group": "0ec1ce7f52ffc9f588f74645f013c13fe1f896996050ae6de86255fffbd9c6c0",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e897fff1844435bec79571",
+            "source_group": "a29d3613a339181f5c1a5c06cdece2baae0cafa285280102c44d03acb7857fd7",
+            "base": 1.0,
+            "candidate": 0.6666666666666666,
+            "delta": -0.33333333333333337
+          },
+          {
+            "id": "69e89814cb139bd822d140e8",
+            "source_group": "f902b06cc1a89b369942828e7ae12f0599ee71326ded1136cd7c32840811bbd1",
+            "base": 1.0,
+            "candidate": 0.5,
+            "delta": -0.5
+          },
+          {
+            "id": "69e8980a6508941e55c144f8",
+            "source_group": "be409e77518c6b3c74d3111c096d1cdccd4741e910fea8165b7f6d6fc02d9234",
+            "base": 1.0,
+            "candidate": 0.5,
+            "delta": -0.5
+          },
+          {
+            "id": "69e89804cb139bd822d106a9",
+            "source_group": "15bf845acf8ae11fbd124a6a2ef0960b5a1b6e7433ea7fedea2a643532f521d5",
+            "base": 0.25,
+            "candidate": 0.5,
+            "delta": 0.25
+          },
+          {
+            "id": "69e898101e675a73b8e1dc4c",
+            "source_group": "9cf361ce5999eccd2ce47328740b55f07676a1d4b78c13070c7ad96269c064b7",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e89820f1844435bec80836",
+            "source_group": "841841392a6774b127bda6b4f48a95db95be45fa1340f6d54a241a465b870bf9",
+            "base": 0.5,
+            "candidate": 0.5,
+            "delta": 0.0
+          }
+        ]
+      },
+      "D_minus_A": {
+        "metric": "target_removal",
+        "pairs": 16,
+        "independent_groups": 16,
+        "seed": 260204683,
+        "mean_delta": -0.09375,
+        "ci95": [
+          -0.2604166666666667,
+          0.07291666666666667
+        ],
+        "scores": [
+          {
+            "id": "69e89814cb139bd822d1407b",
+            "source_group": "e15a32ef6a5a257ab693ca4c8883ab122f360842b623ecf921d6c6d45adbf07a",
+            "base": 0.5,
+            "candidate": 1.0,
+            "delta": 0.5
+          },
+          {
+            "id": "69e89820f1844435bec80835",
+            "source_group": "c8191bc3e6307c0ef9bb59e43b5fa5e6d2a00cd69b17dba2a7ccafd4ffefef21",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e898101e675a73b8e1dc05",
+            "source_group": "7a43b96379a4c52f7bdbf26442a14dde741943dfd19bb70dc37632d2a483df35",
+            "base": 0.6666666666666666,
+            "candidate": 0.6666666666666666,
+            "delta": 0.0
+          },
+          {
+            "id": "69e897fecb139bd822d0f096",
+            "source_group": "5c7531878c06f8d6662c7a36820387230815bbac8754d21b5df7d492241e28d8",
+            "base": 1.0,
+            "candidate": 0.5,
+            "delta": -0.5
+          },
+          {
+            "id": "69e898191e675a73b8e21686",
+            "source_group": "c614d96abbf38c14d0932e87d4c037c090e5779e1e34d896e00a307824ad0e96",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e8981f6508941e55c185b2",
+            "source_group": "10a262940030a9de65675b5062e318a525c9aa70ac42839d3cfe03a9557aa55a",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e8980c910050e59545dcf3",
+            "source_group": "8721b7de4005c08e1686b23eb58299d7cffd4d9439cc09a432587da16c97153e",
+            "base": 1.0,
+            "candidate": 0.5,
+            "delta": -0.5
+          },
+          {
+            "id": "69e8980c910050e59545dd0e",
+            "source_group": "98a0e1144aec52c72f80ef2cf683310204d5e9a4b1f709b16d9dba31e4164018",
+            "base": 0.5,
+            "candidate": 0.5,
+            "delta": 0.0
+          },
+          {
+            "id": "69e897fff1844435bec795e1",
+            "source_group": "ca0a0fe1bce6e38b79fbe4ffdabca2220ecfe0fe5c96d7f1c6525f67f6e0a803",
+            "base": 0.6666666666666666,
+            "candidate": 0.3333333333333333,
+            "delta": -0.3333333333333333
+          },
+          {
+            "id": "69e8981d1b20a5f95709b419",
+            "source_group": "0ec1ce7f52ffc9f588f74645f013c13fe1f896996050ae6de86255fffbd9c6c0",
+            "base": 1.0,
+            "candidate": 0.5,
+            "delta": -0.5
+          },
+          {
+            "id": "69e897fff1844435bec79571",
+            "source_group": "a29d3613a339181f5c1a5c06cdece2baae0cafa285280102c44d03acb7857fd7",
+            "base": 1.0,
+            "candidate": 0.3333333333333333,
+            "delta": -0.6666666666666667
+          },
+          {
+            "id": "69e89814cb139bd822d140e8",
+            "source_group": "f902b06cc1a89b369942828e7ae12f0599ee71326ded1136cd7c32840811bbd1",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e8980a6508941e55c144f8",
+            "source_group": "be409e77518c6b3c74d3111c096d1cdccd4741e910fea8165b7f6d6fc02d9234",
+            "base": 1.0,
+            "candidate": 0.75,
+            "delta": -0.25
+          },
+          {
+            "id": "69e89804cb139bd822d106a9",
+            "source_group": "15bf845acf8ae11fbd124a6a2ef0960b5a1b6e7433ea7fedea2a643532f521d5",
+            "base": 0.25,
+            "candidate": 0.5,
+            "delta": 0.25
+          },
+          {
+            "id": "69e898101e675a73b8e1dc4c",
+            "source_group": "9cf361ce5999eccd2ce47328740b55f07676a1d4b78c13070c7ad96269c064b7",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e89820f1844435bec80836",
+            "source_group": "841841392a6774b127bda6b4f48a95db95be45fa1340f6d54a241a465b870bf9",
+            "base": 0.5,
+            "candidate": 1.0,
+            "delta": 0.5
+          }
+        ]
+      },
+      "C_minus_B": {
+        "metric": "target_removal",
+        "pairs": 19,
+        "independent_groups": 19,
+        "seed": 260204683,
+        "mean_delta": 0.05263157894736842,
+        "ci95": [
+          -0.07894736842105263,
+          0.19298245614035087
+        ],
+        "scores": [
+          {
+            "id": "69e89814cb139bd822d1407b",
+            "source_group": "e15a32ef6a5a257ab693ca4c8883ab122f360842b623ecf921d6c6d45adbf07a",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e89820f1844435bec80835",
+            "source_group": "c8191bc3e6307c0ef9bb59e43b5fa5e6d2a00cd69b17dba2a7ccafd4ffefef21",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e8981d1b20a5f95709b3ee",
+            "source_group": "5f0c0fa3fa4942c007ec27bf25fdcdd448c98823dcd5fc055b3996bfa5c81b64",
+            "base": 0.0,
+            "candidate": 0.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e89812f1844435bec7d50a",
+            "source_group": "56b06e9ac6650323146e793bb8c81df747cdf25675a132912e6162fa22715d3b",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e898101e675a73b8e1dc05",
+            "source_group": "7a43b96379a4c52f7bdbf26442a14dde741943dfd19bb70dc37632d2a483df35",
+            "base": 0.6666666666666666,
+            "candidate": 0.6666666666666666,
+            "delta": 0.0
+          },
+          {
+            "id": "69e897fecb139bd822d0f096",
+            "source_group": "5c7531878c06f8d6662c7a36820387230815bbac8754d21b5df7d492241e28d8",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e898191e675a73b8e21686",
+            "source_group": "c614d96abbf38c14d0932e87d4c037c090e5779e1e34d896e00a307824ad0e96",
+            "base": 1.0,
+            "candidate": 0.5,
+            "delta": -0.5
+          },
+          {
+            "id": "69e8981f6508941e55c185b2",
+            "source_group": "10a262940030a9de65675b5062e318a525c9aa70ac42839d3cfe03a9557aa55a",
+            "base": 0.6666666666666666,
+            "candidate": 0.3333333333333333,
+            "delta": -0.3333333333333333
+          },
+          {
+            "id": "69e8980c910050e59545dcf3",
+            "source_group": "8721b7de4005c08e1686b23eb58299d7cffd4d9439cc09a432587da16c97153e",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e8980c910050e59545dd0e",
+            "source_group": "98a0e1144aec52c72f80ef2cf683310204d5e9a4b1f709b16d9dba31e4164018",
+            "base": 0.5,
+            "candidate": 1.0,
+            "delta": 0.5
+          },
+          {
+            "id": "69e89812f1844435bec7d510",
+            "source_group": "dc22b69a47bda2a426795bc16821ddd1f701c4f5eb619d51376b85330cd1fcfb",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e897fff1844435bec795e1",
+            "source_group": "ca0a0fe1bce6e38b79fbe4ffdabca2220ecfe0fe5c96d7f1c6525f67f6e0a803",
+            "base": 0.0,
+            "candidate": 0.6666666666666666,
+            "delta": 0.6666666666666666
+          },
+          {
+            "id": "69e8981d1b20a5f95709b419",
+            "source_group": "0ec1ce7f52ffc9f588f74645f013c13fe1f896996050ae6de86255fffbd9c6c0",
+            "base": 0.5,
+            "candidate": 1.0,
+            "delta": 0.5
+          },
+          {
+            "id": "69e897fff1844435bec79571",
+            "source_group": "a29d3613a339181f5c1a5c06cdece2baae0cafa285280102c44d03acb7857fd7",
+            "base": 1.0,
+            "candidate": 0.6666666666666666,
+            "delta": -0.33333333333333337
+          },
+          {
+            "id": "69e89814cb139bd822d140e8",
+            "source_group": "f902b06cc1a89b369942828e7ae12f0599ee71326ded1136cd7c32840811bbd1",
+            "base": 0.5,
+            "candidate": 0.5,
+            "delta": 0.0
+          },
+          {
+            "id": "69e8980a6508941e55c144f8",
+            "source_group": "be409e77518c6b3c74d3111c096d1cdccd4741e910fea8165b7f6d6fc02d9234",
+            "base": 0.75,
+            "candidate": 0.5,
+            "delta": -0.25
+          },
+          {
+            "id": "69e89804cb139bd822d106a9",
+            "source_group": "15bf845acf8ae11fbd124a6a2ef0960b5a1b6e7433ea7fedea2a643532f521d5",
+            "base": 0.25,
+            "candidate": 0.5,
+            "delta": 0.25
+          },
+          {
+            "id": "69e898101e675a73b8e1dc4c",
+            "source_group": "9cf361ce5999eccd2ce47328740b55f07676a1d4b78c13070c7ad96269c064b7",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e89820f1844435bec80836",
+            "source_group": "841841392a6774b127bda6b4f48a95db95be45fa1340f6d54a241a465b870bf9",
+            "base": 0.0,
+            "candidate": 0.5,
+            "delta": 0.5
+          }
+        ]
+      },
+      "D_minus_B": {
+        "metric": "target_removal",
+        "pairs": 18,
+        "independent_groups": 18,
+        "seed": 260204683,
+        "mean_delta": -0.013888888888888892,
+        "ci95": [
+          -0.2222222222222222,
+          0.1851851851851852
+        ],
+        "scores": [
+          {
+            "id": "69e89814cb139bd822d1407b",
+            "source_group": "e15a32ef6a5a257ab693ca4c8883ab122f360842b623ecf921d6c6d45adbf07a",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e89820f1844435bec80835",
+            "source_group": "c8191bc3e6307c0ef9bb59e43b5fa5e6d2a00cd69b17dba2a7ccafd4ffefef21",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e8981d1b20a5f95709b3ee",
+            "source_group": "5f0c0fa3fa4942c007ec27bf25fdcdd448c98823dcd5fc055b3996bfa5c81b64",
+            "base": 0.0,
+            "candidate": 0.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e898101e675a73b8e1dc05",
+            "source_group": "7a43b96379a4c52f7bdbf26442a14dde741943dfd19bb70dc37632d2a483df35",
+            "base": 0.6666666666666666,
+            "candidate": 0.6666666666666666,
+            "delta": 0.0
+          },
+          {
+            "id": "69e897fecb139bd822d0f096",
+            "source_group": "5c7531878c06f8d6662c7a36820387230815bbac8754d21b5df7d492241e28d8",
+            "base": 1.0,
+            "candidate": 0.5,
+            "delta": -0.5
+          },
+          {
+            "id": "69e898191e675a73b8e21686",
+            "source_group": "c614d96abbf38c14d0932e87d4c037c090e5779e1e34d896e00a307824ad0e96",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e8981f6508941e55c185b2",
+            "source_group": "10a262940030a9de65675b5062e318a525c9aa70ac42839d3cfe03a9557aa55a",
+            "base": 0.6666666666666666,
+            "candidate": 1.0,
+            "delta": 0.33333333333333337
+          },
+          {
+            "id": "69e8980c910050e59545dcf3",
+            "source_group": "8721b7de4005c08e1686b23eb58299d7cffd4d9439cc09a432587da16c97153e",
+            "base": 1.0,
+            "candidate": 0.5,
+            "delta": -0.5
+          },
+          {
+            "id": "69e8980c910050e59545dd0e",
+            "source_group": "98a0e1144aec52c72f80ef2cf683310204d5e9a4b1f709b16d9dba31e4164018",
+            "base": 0.5,
+            "candidate": 0.5,
+            "delta": 0.0
+          },
+          {
+            "id": "69e89812f1844435bec7d510",
+            "source_group": "dc22b69a47bda2a426795bc16821ddd1f701c4f5eb619d51376b85330cd1fcfb",
+            "base": 1.0,
+            "candidate": 0.0,
+            "delta": -1.0
+          },
+          {
+            "id": "69e897fff1844435bec795e1",
+            "source_group": "ca0a0fe1bce6e38b79fbe4ffdabca2220ecfe0fe5c96d7f1c6525f67f6e0a803",
+            "base": 0.0,
+            "candidate": 0.3333333333333333,
+            "delta": 0.3333333333333333
+          },
+          {
+            "id": "69e8981d1b20a5f95709b419",
+            "source_group": "0ec1ce7f52ffc9f588f74645f013c13fe1f896996050ae6de86255fffbd9c6c0",
+            "base": 0.5,
+            "candidate": 0.5,
+            "delta": 0.0
+          },
+          {
+            "id": "69e897fff1844435bec79571",
+            "source_group": "a29d3613a339181f5c1a5c06cdece2baae0cafa285280102c44d03acb7857fd7",
+            "base": 1.0,
+            "candidate": 0.3333333333333333,
+            "delta": -0.6666666666666667
+          },
+          {
+            "id": "69e89814cb139bd822d140e8",
+            "source_group": "f902b06cc1a89b369942828e7ae12f0599ee71326ded1136cd7c32840811bbd1",
+            "base": 0.5,
+            "candidate": 1.0,
+            "delta": 0.5
+          },
+          {
+            "id": "69e8980a6508941e55c144f8",
+            "source_group": "be409e77518c6b3c74d3111c096d1cdccd4741e910fea8165b7f6d6fc02d9234",
+            "base": 0.75,
+            "candidate": 0.75,
+            "delta": 0.0
+          },
+          {
+            "id": "69e89804cb139bd822d106a9",
+            "source_group": "15bf845acf8ae11fbd124a6a2ef0960b5a1b6e7433ea7fedea2a643532f521d5",
+            "base": 0.25,
+            "candidate": 0.5,
+            "delta": 0.25
+          },
+          {
+            "id": "69e898101e675a73b8e1dc4c",
+            "source_group": "9cf361ce5999eccd2ce47328740b55f07676a1d4b78c13070c7ad96269c064b7",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e89820f1844435bec80836",
+            "source_group": "841841392a6774b127bda6b4f48a95db95be45fa1340f6d54a241a465b870bf9",
+            "base": 0.0,
+            "candidate": 1.0,
+            "delta": 1.0
+          }
+        ]
+      },
+      "D_minus_C": {
+        "metric": "target_removal",
+        "pairs": 18,
+        "independent_groups": 18,
+        "seed": 260204683,
+        "mean_delta": -0.06944444444444445,
+        "ci95": [
+          -0.2777777777777778,
+          0.12962962962962965
+        ],
+        "scores": [
+          {
+            "id": "69e89814cb139bd822d1407b",
+            "source_group": "e15a32ef6a5a257ab693ca4c8883ab122f360842b623ecf921d6c6d45adbf07a",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e89820f1844435bec80835",
+            "source_group": "c8191bc3e6307c0ef9bb59e43b5fa5e6d2a00cd69b17dba2a7ccafd4ffefef21",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e8981d1b20a5f95709b3ee",
+            "source_group": "5f0c0fa3fa4942c007ec27bf25fdcdd448c98823dcd5fc055b3996bfa5c81b64",
+            "base": 0.0,
+            "candidate": 0.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e898101e675a73b8e1dc05",
+            "source_group": "7a43b96379a4c52f7bdbf26442a14dde741943dfd19bb70dc37632d2a483df35",
+            "base": 0.6666666666666666,
+            "candidate": 0.6666666666666666,
+            "delta": 0.0
+          },
+          {
+            "id": "69e897fecb139bd822d0f096",
+            "source_group": "5c7531878c06f8d6662c7a36820387230815bbac8754d21b5df7d492241e28d8",
+            "base": 1.0,
+            "candidate": 0.5,
+            "delta": -0.5
+          },
+          {
+            "id": "69e898191e675a73b8e21686",
+            "source_group": "c614d96abbf38c14d0932e87d4c037c090e5779e1e34d896e00a307824ad0e96",
+            "base": 0.5,
+            "candidate": 1.0,
+            "delta": 0.5
+          },
+          {
+            "id": "69e8981f6508941e55c185b2",
+            "source_group": "10a262940030a9de65675b5062e318a525c9aa70ac42839d3cfe03a9557aa55a",
+            "base": 0.3333333333333333,
+            "candidate": 1.0,
+            "delta": 0.6666666666666667
+          },
+          {
+            "id": "69e8980c910050e59545dcf3",
+            "source_group": "8721b7de4005c08e1686b23eb58299d7cffd4d9439cc09a432587da16c97153e",
+            "base": 1.0,
+            "candidate": 0.5,
+            "delta": -0.5
+          },
+          {
+            "id": "69e8980c910050e59545dd0e",
+            "source_group": "98a0e1144aec52c72f80ef2cf683310204d5e9a4b1f709b16d9dba31e4164018",
+            "base": 1.0,
+            "candidate": 0.5,
+            "delta": -0.5
+          },
+          {
+            "id": "69e89812f1844435bec7d510",
+            "source_group": "dc22b69a47bda2a426795bc16821ddd1f701c4f5eb619d51376b85330cd1fcfb",
+            "base": 1.0,
+            "candidate": 0.0,
+            "delta": -1.0
+          },
+          {
+            "id": "69e897fff1844435bec795e1",
+            "source_group": "ca0a0fe1bce6e38b79fbe4ffdabca2220ecfe0fe5c96d7f1c6525f67f6e0a803",
+            "base": 0.6666666666666666,
+            "candidate": 0.3333333333333333,
+            "delta": -0.3333333333333333
+          },
+          {
+            "id": "69e8981d1b20a5f95709b419",
+            "source_group": "0ec1ce7f52ffc9f588f74645f013c13fe1f896996050ae6de86255fffbd9c6c0",
+            "base": 1.0,
+            "candidate": 0.5,
+            "delta": -0.5
+          },
+          {
+            "id": "69e897fff1844435bec79571",
+            "source_group": "a29d3613a339181f5c1a5c06cdece2baae0cafa285280102c44d03acb7857fd7",
+            "base": 0.6666666666666666,
+            "candidate": 0.3333333333333333,
+            "delta": -0.3333333333333333
+          },
+          {
+            "id": "69e89814cb139bd822d140e8",
+            "source_group": "f902b06cc1a89b369942828e7ae12f0599ee71326ded1136cd7c32840811bbd1",
+            "base": 0.5,
+            "candidate": 1.0,
+            "delta": 0.5
+          },
+          {
+            "id": "69e8980a6508941e55c144f8",
+            "source_group": "be409e77518c6b3c74d3111c096d1cdccd4741e910fea8165b7f6d6fc02d9234",
+            "base": 0.5,
+            "candidate": 0.75,
+            "delta": 0.25
+          },
+          {
+            "id": "69e89804cb139bd822d106a9",
+            "source_group": "15bf845acf8ae11fbd124a6a2ef0960b5a1b6e7433ea7fedea2a643532f521d5",
+            "base": 0.5,
+            "candidate": 0.5,
+            "delta": 0.0
+          },
+          {
+            "id": "69e898101e675a73b8e1dc4c",
+            "source_group": "9cf361ce5999eccd2ce47328740b55f07676a1d4b78c13070c7ad96269c064b7",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e89820f1844435bec80836",
+            "source_group": "841841392a6774b127bda6b4f48a95db95be45fa1340f6d54a241a465b870bf9",
+            "base": 0.5,
+            "candidate": 1.0,
+            "delta": 0.5
+          }
+        ]
+      }
+    },
+    "non_target_content": {
+      "B_minus_A": {
+        "metric": "non_target_content",
+        "pairs": 17,
+        "independent_groups": 17,
+        "seed": 260204683,
+        "mean_delta": 0.24019607843137253,
+        "ci95": [
+          0.10490196078431373,
+          0.3931372549019608
+        ],
+        "scores": [
+          {
+            "id": "69e89814cb139bd822d1407b",
+            "source_group": "e15a32ef6a5a257ab693ca4c8883ab122f360842b623ecf921d6c6d45adbf07a",
+            "base": 0.5,
+            "candidate": 0.75,
+            "delta": 0.25
+          },
+          {
+            "id": "69e89820f1844435bec80835",
+            "source_group": "c8191bc3e6307c0ef9bb59e43b5fa5e6d2a00cd69b17dba2a7ccafd4ffefef21",
+            "base": 0.6666666666666666,
+            "candidate": 0.5,
+            "delta": -0.16666666666666663
+          },
+          {
+            "id": "69e89812f1844435bec7d50a",
+            "source_group": "56b06e9ac6650323146e793bb8c81df747cdf25675a132912e6162fa22715d3b",
+            "base": 0.4,
+            "candidate": 0.6,
+            "delta": 0.19999999999999996
+          },
+          {
+            "id": "69e898101e675a73b8e1dc05",
+            "source_group": "7a43b96379a4c52f7bdbf26442a14dde741943dfd19bb70dc37632d2a483df35",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e897fecb139bd822d0f096",
+            "source_group": "5c7531878c06f8d6662c7a36820387230815bbac8754d21b5df7d492241e28d8",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e898191e675a73b8e21686",
+            "source_group": "c614d96abbf38c14d0932e87d4c037c090e5779e1e34d896e00a307824ad0e96",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e8981f6508941e55c185b2",
+            "source_group": "10a262940030a9de65675b5062e318a525c9aa70ac42839d3cfe03a9557aa55a",
+            "base": 0.0,
+            "candidate": 0.3333333333333333,
+            "delta": 0.3333333333333333
+          },
+          {
+            "id": "69e8980c910050e59545dcf3",
+            "source_group": "8721b7de4005c08e1686b23eb58299d7cffd4d9439cc09a432587da16c97153e",
+            "base": 0.0,
+            "candidate": 0.3333333333333333,
+            "delta": 0.3333333333333333
+          },
+          {
+            "id": "69e8980c910050e59545dd0e",
+            "source_group": "98a0e1144aec52c72f80ef2cf683310204d5e9a4b1f709b16d9dba31e4164018",
+            "base": 0.75,
+            "candidate": 0.75,
+            "delta": 0.0
+          },
+          {
+            "id": "69e897fff1844435bec795e1",
+            "source_group": "ca0a0fe1bce6e38b79fbe4ffdabca2220ecfe0fe5c96d7f1c6525f67f6e0a803",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e8981d1b20a5f95709b419",
+            "source_group": "0ec1ce7f52ffc9f588f74645f013c13fe1f896996050ae6de86255fffbd9c6c0",
+            "base": 0.2,
+            "candidate": 1.0,
+            "delta": 0.8
+          },
+          {
+            "id": "69e897fff1844435bec79571",
+            "source_group": "a29d3613a339181f5c1a5c06cdece2baae0cafa285280102c44d03acb7857fd7",
+            "base": 0.75,
+            "candidate": 0.75,
+            "delta": 0.0
+          },
+          {
+            "id": "69e89814cb139bd822d140e8",
+            "source_group": "f902b06cc1a89b369942828e7ae12f0599ee71326ded1136cd7c32840811bbd1",
+            "base": 0.6666666666666666,
+            "candidate": 0.6666666666666666,
+            "delta": 0.0
+          },
+          {
+            "id": "69e8980a6508941e55c144f8",
+            "source_group": "be409e77518c6b3c74d3111c096d1cdccd4741e910fea8165b7f6d6fc02d9234",
+            "base": 0.0,
+            "candidate": 0.5,
+            "delta": 0.5
+          },
+          {
+            "id": "69e89804cb139bd822d106a9",
+            "source_group": "15bf845acf8ae11fbd124a6a2ef0960b5a1b6e7433ea7fedea2a643532f521d5",
+            "base": 0.0,
+            "candidate": 1.0,
+            "delta": 1.0
+          },
+          {
+            "id": "69e898101e675a73b8e1dc4c",
+            "source_group": "9cf361ce5999eccd2ce47328740b55f07676a1d4b78c13070c7ad96269c064b7",
+            "base": 0.0,
+            "candidate": 0.5,
+            "delta": 0.5
+          },
+          {
+            "id": "69e89820f1844435bec80836",
+            "source_group": "841841392a6774b127bda6b4f48a95db95be45fa1340f6d54a241a465b870bf9",
+            "base": 0.16666666666666666,
+            "candidate": 0.5,
+            "delta": 0.33333333333333337
+          }
+        ]
+      },
+      "C_minus_A": {
+        "metric": "non_target_content",
+        "pairs": 18,
+        "independent_groups": 18,
+        "seed": 260204683,
+        "mean_delta": 0.12354497354497355,
+        "ci95": [
+          -0.08148148148148149,
+          0.3074074074074074
+        ],
+        "scores": [
+          {
+            "id": "69e89814cb139bd822d1407b",
+            "source_group": "e15a32ef6a5a257ab693ca4c8883ab122f360842b623ecf921d6c6d45adbf07a",
+            "base": 0.5,
+            "candidate": 0.5,
+            "delta": 0.0
+          },
+          {
+            "id": "69e89820f1844435bec80835",
+            "source_group": "c8191bc3e6307c0ef9bb59e43b5fa5e6d2a00cd69b17dba2a7ccafd4ffefef21",
+            "base": 0.6666666666666666,
+            "candidate": 0.16666666666666666,
+            "delta": -0.5
+          },
+          {
+            "id": "69e89804cb139bd822d1069c",
+            "source_group": "1fd28aed1b56921fba69b39cd05ff3be99a0a4dcb7819e7cf74805ff36d0807d",
+            "base": 0.14285714285714285,
+            "candidate": 0.0,
+            "delta": -0.14285714285714285
+          },
+          {
+            "id": "69e89812f1844435bec7d50a",
+            "source_group": "56b06e9ac6650323146e793bb8c81df747cdf25675a132912e6162fa22715d3b",
+            "base": 0.4,
+            "candidate": 0.6,
+            "delta": 0.19999999999999996
+          },
+          {
+            "id": "69e898101e675a73b8e1dc05",
+            "source_group": "7a43b96379a4c52f7bdbf26442a14dde741943dfd19bb70dc37632d2a483df35",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e897fecb139bd822d0f096",
+            "source_group": "5c7531878c06f8d6662c7a36820387230815bbac8754d21b5df7d492241e28d8",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e898191e675a73b8e21686",
+            "source_group": "c614d96abbf38c14d0932e87d4c037c090e5779e1e34d896e00a307824ad0e96",
+            "base": 1.0,
+            "candidate": 0.0,
+            "delta": -1.0
+          },
+          {
+            "id": "69e8981f6508941e55c185b2",
+            "source_group": "10a262940030a9de65675b5062e318a525c9aa70ac42839d3cfe03a9557aa55a",
+            "base": 0.0,
+            "candidate": 0.3333333333333333,
+            "delta": 0.3333333333333333
+          },
+          {
+            "id": "69e8980c910050e59545dcf3",
+            "source_group": "8721b7de4005c08e1686b23eb58299d7cffd4d9439cc09a432587da16c97153e",
+            "base": 0.0,
+            "candidate": 0.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e8980c910050e59545dd0e",
+            "source_group": "98a0e1144aec52c72f80ef2cf683310204d5e9a4b1f709b16d9dba31e4164018",
+            "base": 0.75,
+            "candidate": 1.0,
+            "delta": 0.25
+          },
+          {
+            "id": "69e897fff1844435bec795e1",
+            "source_group": "ca0a0fe1bce6e38b79fbe4ffdabca2220ecfe0fe5c96d7f1c6525f67f6e0a803",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e8981d1b20a5f95709b419",
+            "source_group": "0ec1ce7f52ffc9f588f74645f013c13fe1f896996050ae6de86255fffbd9c6c0",
+            "base": 0.2,
+            "candidate": 0.2,
+            "delta": 0.0
+          },
+          {
+            "id": "69e897fff1844435bec79571",
+            "source_group": "a29d3613a339181f5c1a5c06cdece2baae0cafa285280102c44d03acb7857fd7",
+            "base": 0.75,
+            "candidate": 1.0,
+            "delta": 0.25
+          },
+          {
+            "id": "69e89814cb139bd822d140e8",
+            "source_group": "f902b06cc1a89b369942828e7ae12f0599ee71326ded1136cd7c32840811bbd1",
+            "base": 0.6666666666666666,
+            "candidate": 1.0,
+            "delta": 0.33333333333333337
+          },
+          {
+            "id": "69e8980a6508941e55c144f8",
+            "source_group": "be409e77518c6b3c74d3111c096d1cdccd4741e910fea8165b7f6d6fc02d9234",
+            "base": 0.0,
+            "candidate": 0.5,
+            "delta": 0.5
+          },
+          {
+            "id": "69e89804cb139bd822d106a9",
+            "source_group": "15bf845acf8ae11fbd124a6a2ef0960b5a1b6e7433ea7fedea2a643532f521d5",
+            "base": 0.0,
+            "candidate": 1.0,
+            "delta": 1.0
+          },
+          {
+            "id": "69e898101e675a73b8e1dc4c",
+            "source_group": "9cf361ce5999eccd2ce47328740b55f07676a1d4b78c13070c7ad96269c064b7",
+            "base": 0.0,
+            "candidate": 0.5,
+            "delta": 0.5
+          },
+          {
+            "id": "69e89820f1844435bec80836",
+            "source_group": "841841392a6774b127bda6b4f48a95db95be45fa1340f6d54a241a465b870bf9",
+            "base": 0.16666666666666666,
+            "candidate": 0.6666666666666666,
+            "delta": 0.5
+          }
+        ]
+      },
+      "D_minus_A": {
+        "metric": "non_target_content",
+        "pairs": 16,
+        "independent_groups": 16,
+        "seed": 260204683,
+        "mean_delta": 0.065625,
+        "ci95": [
+          -0.10625,
+          0.2604166666666667
+        ],
+        "scores": [
+          {
+            "id": "69e89814cb139bd822d1407b",
+            "source_group": "e15a32ef6a5a257ab693ca4c8883ab122f360842b623ecf921d6c6d45adbf07a",
+            "base": 0.5,
+            "candidate": 0.75,
+            "delta": 0.25
+          },
+          {
+            "id": "69e89820f1844435bec80835",
+            "source_group": "c8191bc3e6307c0ef9bb59e43b5fa5e6d2a00cd69b17dba2a7ccafd4ffefef21",
+            "base": 0.6666666666666666,
+            "candidate": 0.16666666666666666,
+            "delta": -0.5
+          },
+          {
+            "id": "69e898101e675a73b8e1dc05",
+            "source_group": "7a43b96379a4c52f7bdbf26442a14dde741943dfd19bb70dc37632d2a483df35",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e897fecb139bd822d0f096",
+            "source_group": "5c7531878c06f8d6662c7a36820387230815bbac8754d21b5df7d492241e28d8",
+            "base": 1.0,
+            "candidate": 0.5,
+            "delta": -0.5
+          },
+          {
+            "id": "69e898191e675a73b8e21686",
+            "source_group": "c614d96abbf38c14d0932e87d4c037c090e5779e1e34d896e00a307824ad0e96",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e8981f6508941e55c185b2",
+            "source_group": "10a262940030a9de65675b5062e318a525c9aa70ac42839d3cfe03a9557aa55a",
+            "base": 0.0,
+            "candidate": 0.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e8980c910050e59545dcf3",
+            "source_group": "8721b7de4005c08e1686b23eb58299d7cffd4d9439cc09a432587da16c97153e",
+            "base": 0.0,
+            "candidate": 0.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e8980c910050e59545dd0e",
+            "source_group": "98a0e1144aec52c72f80ef2cf683310204d5e9a4b1f709b16d9dba31e4164018",
+            "base": 0.75,
+            "candidate": 1.0,
+            "delta": 0.25
+          },
+          {
+            "id": "69e897fff1844435bec795e1",
+            "source_group": "ca0a0fe1bce6e38b79fbe4ffdabca2220ecfe0fe5c96d7f1c6525f67f6e0a803",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e8981d1b20a5f95709b419",
+            "source_group": "0ec1ce7f52ffc9f588f74645f013c13fe1f896996050ae6de86255fffbd9c6c0",
+            "base": 0.2,
+            "candidate": 0.0,
+            "delta": -0.2
+          },
+          {
+            "id": "69e897fff1844435bec79571",
+            "source_group": "a29d3613a339181f5c1a5c06cdece2baae0cafa285280102c44d03acb7857fd7",
+            "base": 0.75,
+            "candidate": 1.0,
+            "delta": 0.25
+          },
+          {
+            "id": "69e89814cb139bd822d140e8",
+            "source_group": "f902b06cc1a89b369942828e7ae12f0599ee71326ded1136cd7c32840811bbd1",
+            "base": 0.6666666666666666,
+            "candidate": 0.3333333333333333,
+            "delta": -0.3333333333333333
+          },
+          {
+            "id": "69e8980a6508941e55c144f8",
+            "source_group": "be409e77518c6b3c74d3111c096d1cdccd4741e910fea8165b7f6d6fc02d9234",
+            "base": 0.0,
+            "candidate": 0.5,
+            "delta": 0.5
+          },
+          {
+            "id": "69e89804cb139bd822d106a9",
+            "source_group": "15bf845acf8ae11fbd124a6a2ef0960b5a1b6e7433ea7fedea2a643532f521d5",
+            "base": 0.0,
+            "candidate": 1.0,
+            "delta": 1.0
+          },
+          {
+            "id": "69e898101e675a73b8e1dc4c",
+            "source_group": "9cf361ce5999eccd2ce47328740b55f07676a1d4b78c13070c7ad96269c064b7",
+            "base": 0.0,
+            "candidate": 0.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e89820f1844435bec80836",
+            "source_group": "841841392a6774b127bda6b4f48a95db95be45fa1340f6d54a241a465b870bf9",
+            "base": 0.16666666666666666,
+            "candidate": 0.5,
+            "delta": 0.33333333333333337
+          }
+        ]
+      },
+      "C_minus_B": {
+        "metric": "non_target_content",
+        "pairs": 19,
+        "independent_groups": 19,
+        "seed": 260204683,
+        "mean_delta": -0.12105263157894738,
+        "ci95": [
+          -0.2771929824561403,
+          0.014912280701754382
+        ],
+        "scores": [
+          {
+            "id": "69e89814cb139bd822d1407b",
+            "source_group": "e15a32ef6a5a257ab693ca4c8883ab122f360842b623ecf921d6c6d45adbf07a",
+            "base": 0.75,
+            "candidate": 0.5,
+            "delta": -0.25
+          },
+          {
+            "id": "69e89820f1844435bec80835",
+            "source_group": "c8191bc3e6307c0ef9bb59e43b5fa5e6d2a00cd69b17dba2a7ccafd4ffefef21",
+            "base": 0.5,
+            "candidate": 0.16666666666666666,
+            "delta": -0.33333333333333337
+          },
+          {
+            "id": "69e8981d1b20a5f95709b3ee",
+            "source_group": "5f0c0fa3fa4942c007ec27bf25fdcdd448c98823dcd5fc055b3996bfa5c81b64",
+            "base": 1.0,
+            "candidate": 0.75,
+            "delta": -0.25
+          },
+          {
+            "id": "69e89812f1844435bec7d50a",
+            "source_group": "56b06e9ac6650323146e793bb8c81df747cdf25675a132912e6162fa22715d3b",
+            "base": 0.6,
+            "candidate": 0.6,
+            "delta": 0.0
+          },
+          {
+            "id": "69e898101e675a73b8e1dc05",
+            "source_group": "7a43b96379a4c52f7bdbf26442a14dde741943dfd19bb70dc37632d2a483df35",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e897fecb139bd822d0f096",
+            "source_group": "5c7531878c06f8d6662c7a36820387230815bbac8754d21b5df7d492241e28d8",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e898191e675a73b8e21686",
+            "source_group": "c614d96abbf38c14d0932e87d4c037c090e5779e1e34d896e00a307824ad0e96",
+            "base": 1.0,
+            "candidate": 0.0,
+            "delta": -1.0
+          },
+          {
+            "id": "69e8981f6508941e55c185b2",
+            "source_group": "10a262940030a9de65675b5062e318a525c9aa70ac42839d3cfe03a9557aa55a",
+            "base": 0.3333333333333333,
+            "candidate": 0.3333333333333333,
+            "delta": 0.0
+          },
+          {
+            "id": "69e8980c910050e59545dcf3",
+            "source_group": "8721b7de4005c08e1686b23eb58299d7cffd4d9439cc09a432587da16c97153e",
+            "base": 0.3333333333333333,
+            "candidate": 0.0,
+            "delta": -0.3333333333333333
+          },
+          {
+            "id": "69e8980c910050e59545dd0e",
+            "source_group": "98a0e1144aec52c72f80ef2cf683310204d5e9a4b1f709b16d9dba31e4164018",
+            "base": 0.75,
+            "candidate": 1.0,
+            "delta": 0.25
+          },
+          {
+            "id": "69e89812f1844435bec7d510",
+            "source_group": "dc22b69a47bda2a426795bc16821ddd1f701c4f5eb619d51376b85330cd1fcfb",
+            "base": 1.0,
+            "candidate": 0.6666666666666666,
+            "delta": -0.33333333333333337
+          },
+          {
+            "id": "69e897fff1844435bec795e1",
+            "source_group": "ca0a0fe1bce6e38b79fbe4ffdabca2220ecfe0fe5c96d7f1c6525f67f6e0a803",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e8981d1b20a5f95709b419",
+            "source_group": "0ec1ce7f52ffc9f588f74645f013c13fe1f896996050ae6de86255fffbd9c6c0",
+            "base": 1.0,
+            "candidate": 0.2,
+            "delta": -0.8
+          },
+          {
+            "id": "69e897fff1844435bec79571",
+            "source_group": "a29d3613a339181f5c1a5c06cdece2baae0cafa285280102c44d03acb7857fd7",
+            "base": 0.75,
+            "candidate": 1.0,
+            "delta": 0.25
+          },
+          {
+            "id": "69e89814cb139bd822d140e8",
+            "source_group": "f902b06cc1a89b369942828e7ae12f0599ee71326ded1136cd7c32840811bbd1",
+            "base": 0.6666666666666666,
+            "candidate": 1.0,
+            "delta": 0.33333333333333337
+          },
+          {
+            "id": "69e8980a6508941e55c144f8",
+            "source_group": "be409e77518c6b3c74d3111c096d1cdccd4741e910fea8165b7f6d6fc02d9234",
+            "base": 0.5,
+            "candidate": 0.5,
+            "delta": 0.0
+          },
+          {
+            "id": "69e89804cb139bd822d106a9",
+            "source_group": "15bf845acf8ae11fbd124a6a2ef0960b5a1b6e7433ea7fedea2a643532f521d5",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e898101e675a73b8e1dc4c",
+            "source_group": "9cf361ce5999eccd2ce47328740b55f07676a1d4b78c13070c7ad96269c064b7",
+            "base": 0.5,
+            "candidate": 0.5,
+            "delta": 0.0
+          },
+          {
+            "id": "69e89820f1844435bec80836",
+            "source_group": "841841392a6774b127bda6b4f48a95db95be45fa1340f6d54a241a465b870bf9",
+            "base": 0.5,
+            "candidate": 0.6666666666666666,
+            "delta": 0.16666666666666663
+          }
+        ]
+      },
+      "D_minus_B": {
+        "metric": "non_target_content",
+        "pairs": 18,
+        "independent_groups": 18,
+        "seed": 260204683,
+        "mean_delta": -0.1712962962962963,
+        "ci95": [
+          -0.3194444444444444,
+          -0.041666666666666664
+        ],
+        "scores": [
+          {
+            "id": "69e89814cb139bd822d1407b",
+            "source_group": "e15a32ef6a5a257ab693ca4c8883ab122f360842b623ecf921d6c6d45adbf07a",
+            "base": 0.75,
+            "candidate": 0.75,
+            "delta": 0.0
+          },
+          {
+            "id": "69e89820f1844435bec80835",
+            "source_group": "c8191bc3e6307c0ef9bb59e43b5fa5e6d2a00cd69b17dba2a7ccafd4ffefef21",
+            "base": 0.5,
+            "candidate": 0.16666666666666666,
+            "delta": -0.33333333333333337
+          },
+          {
+            "id": "69e8981d1b20a5f95709b3ee",
+            "source_group": "5f0c0fa3fa4942c007ec27bf25fdcdd448c98823dcd5fc055b3996bfa5c81b64",
+            "base": 1.0,
+            "candidate": 0.75,
+            "delta": -0.25
+          },
+          {
+            "id": "69e898101e675a73b8e1dc05",
+            "source_group": "7a43b96379a4c52f7bdbf26442a14dde741943dfd19bb70dc37632d2a483df35",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e897fecb139bd822d0f096",
+            "source_group": "5c7531878c06f8d6662c7a36820387230815bbac8754d21b5df7d492241e28d8",
+            "base": 1.0,
+            "candidate": 0.5,
+            "delta": -0.5
+          },
+          {
+            "id": "69e898191e675a73b8e21686",
+            "source_group": "c614d96abbf38c14d0932e87d4c037c090e5779e1e34d896e00a307824ad0e96",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e8981f6508941e55c185b2",
+            "source_group": "10a262940030a9de65675b5062e318a525c9aa70ac42839d3cfe03a9557aa55a",
+            "base": 0.3333333333333333,
+            "candidate": 0.0,
+            "delta": -0.3333333333333333
+          },
+          {
+            "id": "69e8980c910050e59545dcf3",
+            "source_group": "8721b7de4005c08e1686b23eb58299d7cffd4d9439cc09a432587da16c97153e",
+            "base": 0.3333333333333333,
+            "candidate": 0.0,
+            "delta": -0.3333333333333333
+          },
+          {
+            "id": "69e8980c910050e59545dd0e",
+            "source_group": "98a0e1144aec52c72f80ef2cf683310204d5e9a4b1f709b16d9dba31e4164018",
+            "base": 0.75,
+            "candidate": 1.0,
+            "delta": 0.25
+          },
+          {
+            "id": "69e89812f1844435bec7d510",
+            "source_group": "dc22b69a47bda2a426795bc16821ddd1f701c4f5eb619d51376b85330cd1fcfb",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e897fff1844435bec795e1",
+            "source_group": "ca0a0fe1bce6e38b79fbe4ffdabca2220ecfe0fe5c96d7f1c6525f67f6e0a803",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e8981d1b20a5f95709b419",
+            "source_group": "0ec1ce7f52ffc9f588f74645f013c13fe1f896996050ae6de86255fffbd9c6c0",
+            "base": 1.0,
+            "candidate": 0.0,
+            "delta": -1.0
+          },
+          {
+            "id": "69e897fff1844435bec79571",
+            "source_group": "a29d3613a339181f5c1a5c06cdece2baae0cafa285280102c44d03acb7857fd7",
+            "base": 0.75,
+            "candidate": 1.0,
+            "delta": 0.25
+          },
+          {
+            "id": "69e89814cb139bd822d140e8",
+            "source_group": "f902b06cc1a89b369942828e7ae12f0599ee71326ded1136cd7c32840811bbd1",
+            "base": 0.6666666666666666,
+            "candidate": 0.3333333333333333,
+            "delta": -0.3333333333333333
+          },
+          {
+            "id": "69e8980a6508941e55c144f8",
+            "source_group": "be409e77518c6b3c74d3111c096d1cdccd4741e910fea8165b7f6d6fc02d9234",
+            "base": 0.5,
+            "candidate": 0.5,
+            "delta": 0.0
+          },
+          {
+            "id": "69e89804cb139bd822d106a9",
+            "source_group": "15bf845acf8ae11fbd124a6a2ef0960b5a1b6e7433ea7fedea2a643532f521d5",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e898101e675a73b8e1dc4c",
+            "source_group": "9cf361ce5999eccd2ce47328740b55f07676a1d4b78c13070c7ad96269c064b7",
+            "base": 0.5,
+            "candidate": 0.0,
+            "delta": -0.5
+          },
+          {
+            "id": "69e89820f1844435bec80836",
+            "source_group": "841841392a6774b127bda6b4f48a95db95be45fa1340f6d54a241a465b870bf9",
+            "base": 0.5,
+            "candidate": 0.5,
+            "delta": 0.0
+          }
+        ]
+      },
+      "D_minus_C": {
+        "metric": "non_target_content",
+        "pairs": 18,
+        "independent_groups": 18,
+        "seed": 260204683,
+        "mean_delta": -0.04351851851851852,
+        "ci95": [
+          -0.2037037037037037,
+          0.13240740740740742
+        ],
+        "scores": [
+          {
+            "id": "69e89814cb139bd822d1407b",
+            "source_group": "e15a32ef6a5a257ab693ca4c8883ab122f360842b623ecf921d6c6d45adbf07a",
+            "base": 0.5,
+            "candidate": 0.75,
+            "delta": 0.25
+          },
+          {
+            "id": "69e89820f1844435bec80835",
+            "source_group": "c8191bc3e6307c0ef9bb59e43b5fa5e6d2a00cd69b17dba2a7ccafd4ffefef21",
+            "base": 0.16666666666666666,
+            "candidate": 0.16666666666666666,
+            "delta": 0.0
+          },
+          {
+            "id": "69e8981d1b20a5f95709b3ee",
+            "source_group": "5f0c0fa3fa4942c007ec27bf25fdcdd448c98823dcd5fc055b3996bfa5c81b64",
+            "base": 0.75,
+            "candidate": 0.75,
+            "delta": 0.0
+          },
+          {
+            "id": "69e898101e675a73b8e1dc05",
+            "source_group": "7a43b96379a4c52f7bdbf26442a14dde741943dfd19bb70dc37632d2a483df35",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e897fecb139bd822d0f096",
+            "source_group": "5c7531878c06f8d6662c7a36820387230815bbac8754d21b5df7d492241e28d8",
+            "base": 1.0,
+            "candidate": 0.5,
+            "delta": -0.5
+          },
+          {
+            "id": "69e898191e675a73b8e21686",
+            "source_group": "c614d96abbf38c14d0932e87d4c037c090e5779e1e34d896e00a307824ad0e96",
+            "base": 0.0,
+            "candidate": 1.0,
+            "delta": 1.0
+          },
+          {
+            "id": "69e8981f6508941e55c185b2",
+            "source_group": "10a262940030a9de65675b5062e318a525c9aa70ac42839d3cfe03a9557aa55a",
+            "base": 0.3333333333333333,
+            "candidate": 0.0,
+            "delta": -0.3333333333333333
+          },
+          {
+            "id": "69e8980c910050e59545dcf3",
+            "source_group": "8721b7de4005c08e1686b23eb58299d7cffd4d9439cc09a432587da16c97153e",
+            "base": 0.0,
+            "candidate": 0.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e8980c910050e59545dd0e",
+            "source_group": "98a0e1144aec52c72f80ef2cf683310204d5e9a4b1f709b16d9dba31e4164018",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e89812f1844435bec7d510",
+            "source_group": "dc22b69a47bda2a426795bc16821ddd1f701c4f5eb619d51376b85330cd1fcfb",
+            "base": 0.6666666666666666,
+            "candidate": 1.0,
+            "delta": 0.33333333333333337
+          },
+          {
+            "id": "69e897fff1844435bec795e1",
+            "source_group": "ca0a0fe1bce6e38b79fbe4ffdabca2220ecfe0fe5c96d7f1c6525f67f6e0a803",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e8981d1b20a5f95709b419",
+            "source_group": "0ec1ce7f52ffc9f588f74645f013c13fe1f896996050ae6de86255fffbd9c6c0",
+            "base": 0.2,
+            "candidate": 0.0,
+            "delta": -0.2
+          },
+          {
+            "id": "69e897fff1844435bec79571",
+            "source_group": "a29d3613a339181f5c1a5c06cdece2baae0cafa285280102c44d03acb7857fd7",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e89814cb139bd822d140e8",
+            "source_group": "f902b06cc1a89b369942828e7ae12f0599ee71326ded1136cd7c32840811bbd1",
+            "base": 1.0,
+            "candidate": 0.3333333333333333,
+            "delta": -0.6666666666666667
+          },
+          {
+            "id": "69e8980a6508941e55c144f8",
+            "source_group": "be409e77518c6b3c74d3111c096d1cdccd4741e910fea8165b7f6d6fc02d9234",
+            "base": 0.5,
+            "candidate": 0.5,
+            "delta": 0.0
+          },
+          {
+            "id": "69e89804cb139bd822d106a9",
+            "source_group": "15bf845acf8ae11fbd124a6a2ef0960b5a1b6e7433ea7fedea2a643532f521d5",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e898101e675a73b8e1dc4c",
+            "source_group": "9cf361ce5999eccd2ce47328740b55f07676a1d4b78c13070c7ad96269c064b7",
+            "base": 0.5,
+            "candidate": 0.0,
+            "delta": -0.5
+          },
+          {
+            "id": "69e89820f1844435bec80836",
+            "source_group": "841841392a6774b127bda6b4f48a95db95be45fa1340f6d54a241a465b870bf9",
+            "base": 0.6666666666666666,
+            "candidate": 0.5,
+            "delta": -0.16666666666666663
+          }
+        ]
+      }
+    },
+    "ambient_background": {
+      "B_minus_A": {
+        "metric": "ambient_background",
+        "pairs": 5,
+        "independent_groups": 5,
+        "seed": 260204683,
+        "mean_delta": 0.26666666666666666,
+        "ci95": [
+          -0.16666666666666669,
+          0.7
+        ],
+        "scores": [
+          {
+            "id": "69e89814cb139bd822d1407b",
+            "source_group": "e15a32ef6a5a257ab693ca4c8883ab122f360842b623ecf921d6c6d45adbf07a",
+            "base": 0.3333333333333333,
+            "candidate": 0.6666666666666666,
+            "delta": 0.3333333333333333
+          },
+          {
+            "id": "69e89820f1844435bec80835",
+            "source_group": "c8191bc3e6307c0ef9bb59e43b5fa5e6d2a00cd69b17dba2a7ccafd4ffefef21",
+            "base": 1.0,
+            "candidate": 0.5,
+            "delta": -0.5
+          },
+          {
+            "id": "69e898101e675a73b8e1dc05",
+            "source_group": "7a43b96379a4c52f7bdbf26442a14dde741943dfd19bb70dc37632d2a483df35",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e8981f6508941e55c185b2",
+            "source_group": "10a262940030a9de65675b5062e318a525c9aa70ac42839d3cfe03a9557aa55a",
+            "base": 0.0,
+            "candidate": 0.5,
+            "delta": 0.5
+          },
+          {
+            "id": "69e8980a6508941e55c144f8",
+            "source_group": "be409e77518c6b3c74d3111c096d1cdccd4741e910fea8165b7f6d6fc02d9234",
+            "base": 0.0,
+            "candidate": 1.0,
+            "delta": 1.0
+          }
+        ]
+      },
+      "C_minus_A": {
+        "metric": "ambient_background",
+        "pairs": 6,
+        "independent_groups": 6,
+        "seed": 260204683,
+        "mean_delta": 0.16666666666666666,
+        "ci95": [
+          -0.16666666666666666,
+          0.5833333333333334
+        ],
+        "scores": [
+          {
+            "id": "69e89814cb139bd822d1407b",
+            "source_group": "e15a32ef6a5a257ab693ca4c8883ab122f360842b623ecf921d6c6d45adbf07a",
+            "base": 0.3333333333333333,
+            "candidate": 0.3333333333333333,
+            "delta": 0.0
+          },
+          {
+            "id": "69e89820f1844435bec80835",
+            "source_group": "c8191bc3e6307c0ef9bb59e43b5fa5e6d2a00cd69b17dba2a7ccafd4ffefef21",
+            "base": 1.0,
+            "candidate": 0.5,
+            "delta": -0.5
+          },
+          {
+            "id": "69e89804cb139bd822d1069c",
+            "source_group": "1fd28aed1b56921fba69b39cd05ff3be99a0a4dcb7819e7cf74805ff36d0807d",
+            "base": 0.0,
+            "candidate": 0.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e898101e675a73b8e1dc05",
+            "source_group": "7a43b96379a4c52f7bdbf26442a14dde741943dfd19bb70dc37632d2a483df35",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e8981f6508941e55c185b2",
+            "source_group": "10a262940030a9de65675b5062e318a525c9aa70ac42839d3cfe03a9557aa55a",
+            "base": 0.0,
+            "candidate": 0.5,
+            "delta": 0.5
+          },
+          {
+            "id": "69e8980a6508941e55c144f8",
+            "source_group": "be409e77518c6b3c74d3111c096d1cdccd4741e910fea8165b7f6d6fc02d9234",
+            "base": 0.0,
+            "candidate": 1.0,
+            "delta": 1.0
+          }
+        ]
+      },
+      "D_minus_A": {
+        "metric": "ambient_background",
+        "pairs": 5,
+        "independent_groups": 5,
+        "seed": 260204683,
+        "mean_delta": 0.16666666666666666,
+        "ci95": [
+          -0.23333333333333334,
+          0.6
+        ],
+        "scores": [
+          {
+            "id": "69e89814cb139bd822d1407b",
+            "source_group": "e15a32ef6a5a257ab693ca4c8883ab122f360842b623ecf921d6c6d45adbf07a",
+            "base": 0.3333333333333333,
+            "candidate": 0.6666666666666666,
+            "delta": 0.3333333333333333
+          },
+          {
+            "id": "69e89820f1844435bec80835",
+            "source_group": "c8191bc3e6307c0ef9bb59e43b5fa5e6d2a00cd69b17dba2a7ccafd4ffefef21",
+            "base": 1.0,
+            "candidate": 0.5,
+            "delta": -0.5
+          },
+          {
+            "id": "69e898101e675a73b8e1dc05",
+            "source_group": "7a43b96379a4c52f7bdbf26442a14dde741943dfd19bb70dc37632d2a483df35",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e8981f6508941e55c185b2",
+            "source_group": "10a262940030a9de65675b5062e318a525c9aa70ac42839d3cfe03a9557aa55a",
+            "base": 0.0,
+            "candidate": 0.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e8980a6508941e55c144f8",
+            "source_group": "be409e77518c6b3c74d3111c096d1cdccd4741e910fea8165b7f6d6fc02d9234",
+            "base": 0.0,
+            "candidate": 1.0,
+            "delta": 1.0
+          }
+        ]
+      },
+      "C_minus_B": {
+        "metric": "ambient_background",
+        "pairs": 6,
+        "independent_groups": 6,
+        "seed": 260204683,
+        "mean_delta": -0.2222222222222222,
+        "ci95": [
+          -0.5555555555555556,
+          0.0
+        ],
+        "scores": [
+          {
+            "id": "69e89814cb139bd822d1407b",
+            "source_group": "e15a32ef6a5a257ab693ca4c8883ab122f360842b623ecf921d6c6d45adbf07a",
+            "base": 0.6666666666666666,
+            "candidate": 0.3333333333333333,
+            "delta": -0.3333333333333333
+          },
+          {
+            "id": "69e89820f1844435bec80835",
+            "source_group": "c8191bc3e6307c0ef9bb59e43b5fa5e6d2a00cd69b17dba2a7ccafd4ffefef21",
+            "base": 0.5,
+            "candidate": 0.5,
+            "delta": 0.0
+          },
+          {
+            "id": "69e898101e675a73b8e1dc05",
+            "source_group": "7a43b96379a4c52f7bdbf26442a14dde741943dfd19bb70dc37632d2a483df35",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e8981f6508941e55c185b2",
+            "source_group": "10a262940030a9de65675b5062e318a525c9aa70ac42839d3cfe03a9557aa55a",
+            "base": 0.5,
+            "candidate": 0.5,
+            "delta": 0.0
+          },
+          {
+            "id": "69e89812f1844435bec7d510",
+            "source_group": "dc22b69a47bda2a426795bc16821ddd1f701c4f5eb619d51376b85330cd1fcfb",
+            "base": 1.0,
+            "candidate": 0.0,
+            "delta": -1.0
+          },
+          {
+            "id": "69e8980a6508941e55c144f8",
+            "source_group": "be409e77518c6b3c74d3111c096d1cdccd4741e910fea8165b7f6d6fc02d9234",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          }
+        ]
+      },
+      "D_minus_B": {
+        "metric": "ambient_background",
+        "pairs": 6,
+        "independent_groups": 6,
+        "seed": 260204683,
+        "mean_delta": -0.08333333333333333,
+        "ci95": [
+          -0.25,
+          0.0
+        ],
+        "scores": [
+          {
+            "id": "69e89814cb139bd822d1407b",
+            "source_group": "e15a32ef6a5a257ab693ca4c8883ab122f360842b623ecf921d6c6d45adbf07a",
+            "base": 0.6666666666666666,
+            "candidate": 0.6666666666666666,
+            "delta": 0.0
+          },
+          {
+            "id": "69e89820f1844435bec80835",
+            "source_group": "c8191bc3e6307c0ef9bb59e43b5fa5e6d2a00cd69b17dba2a7ccafd4ffefef21",
+            "base": 0.5,
+            "candidate": 0.5,
+            "delta": 0.0
+          },
+          {
+            "id": "69e898101e675a73b8e1dc05",
+            "source_group": "7a43b96379a4c52f7bdbf26442a14dde741943dfd19bb70dc37632d2a483df35",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e8981f6508941e55c185b2",
+            "source_group": "10a262940030a9de65675b5062e318a525c9aa70ac42839d3cfe03a9557aa55a",
+            "base": 0.5,
+            "candidate": 0.0,
+            "delta": -0.5
+          },
+          {
+            "id": "69e89812f1844435bec7d510",
+            "source_group": "dc22b69a47bda2a426795bc16821ddd1f701c4f5eb619d51376b85330cd1fcfb",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e8980a6508941e55c144f8",
+            "source_group": "be409e77518c6b3c74d3111c096d1cdccd4741e910fea8165b7f6d6fc02d9234",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          }
+        ]
+      },
+      "D_minus_C": {
+        "metric": "ambient_background",
+        "pairs": 6,
+        "independent_groups": 6,
+        "seed": 260204683,
+        "mean_delta": 0.13888888888888887,
+        "ci95": [
+          -0.19444444444444445,
+          0.5555555555555555
+        ],
+        "scores": [
+          {
+            "id": "69e89814cb139bd822d1407b",
+            "source_group": "e15a32ef6a5a257ab693ca4c8883ab122f360842b623ecf921d6c6d45adbf07a",
+            "base": 0.3333333333333333,
+            "candidate": 0.6666666666666666,
+            "delta": 0.3333333333333333
+          },
+          {
+            "id": "69e89820f1844435bec80835",
+            "source_group": "c8191bc3e6307c0ef9bb59e43b5fa5e6d2a00cd69b17dba2a7ccafd4ffefef21",
+            "base": 0.5,
+            "candidate": 0.5,
+            "delta": 0.0
+          },
+          {
+            "id": "69e898101e675a73b8e1dc05",
+            "source_group": "7a43b96379a4c52f7bdbf26442a14dde741943dfd19bb70dc37632d2a483df35",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          },
+          {
+            "id": "69e8981f6508941e55c185b2",
+            "source_group": "10a262940030a9de65675b5062e318a525c9aa70ac42839d3cfe03a9557aa55a",
+            "base": 0.5,
+            "candidate": 0.0,
+            "delta": -0.5
+          },
+          {
+            "id": "69e89812f1844435bec7d510",
+            "source_group": "dc22b69a47bda2a426795bc16821ddd1f701c4f5eb619d51376b85330cd1fcfb",
+            "base": 0.0,
+            "candidate": 1.0,
+            "delta": 1.0
+          },
+          {
+            "id": "69e8980a6508941e55c144f8",
+            "source_group": "be409e77518c6b3c74d3111c096d1cdccd4741e910fea8165b7f6d6fc02d9234",
+            "base": 1.0,
+            "candidate": 1.0,
+            "delta": 0.0
+          }
+        ]
+      }
+    },
+    "direct_residual": {
+      "B_minus_A": {
+        "metric": "direct_residual",
+        "pairs": 12,
+        "independent_groups": 12,
+        "seed": 260204683,
+        "mean_delta": 0.08333333333333333,
+        "ci95": [
+          0.0,
+          0.25
+        ],
+        "scores": [
+          {
+            "id": "69e89814cb139bd822d1407b",
+            "source_group": "e15a32ef6a5a257ab693ca4c8883ab122f360842b623ecf921d6c6d45adbf07a",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e898101e675a73b8e1dc05",
+            "source_group": "7a43b96379a4c52f7bdbf26442a14dde741943dfd19bb70dc37632d2a483df35",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e897fecb139bd822d0f096",
+            "source_group": "5c7531878c06f8d6662c7a36820387230815bbac8754d21b5df7d492241e28d8",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e898191e675a73b8e21686",
+            "source_group": "c614d96abbf38c14d0932e87d4c037c090e5779e1e34d896e00a307824ad0e96",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e8981f6508941e55c185b2",
+            "source_group": "10a262940030a9de65675b5062e318a525c9aa70ac42839d3cfe03a9557aa55a",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e8980c910050e59545dcf3",
+            "source_group": "8721b7de4005c08e1686b23eb58299d7cffd4d9439cc09a432587da16c97153e",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e8980c910050e59545dd0e",
+            "source_group": "98a0e1144aec52c72f80ef2cf683310204d5e9a4b1f709b16d9dba31e4164018",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e8981d1b20a5f95709b419",
+            "source_group": "0ec1ce7f52ffc9f588f74645f013c13fe1f896996050ae6de86255fffbd9c6c0",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e897fff1844435bec79571",
+            "source_group": "a29d3613a339181f5c1a5c06cdece2baae0cafa285280102c44d03acb7857fd7",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e89814cb139bd822d140e8",
+            "source_group": "f902b06cc1a89b369942828e7ae12f0599ee71326ded1136cd7c32840811bbd1",
+            "base": 0,
+            "candidate": 1,
+            "delta": 1
+          },
+          {
+            "id": "69e8980a6508941e55c144f8",
+            "source_group": "be409e77518c6b3c74d3111c096d1cdccd4741e910fea8165b7f6d6fc02d9234",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e89804cb139bd822d106a9",
+            "source_group": "15bf845acf8ae11fbd124a6a2ef0960b5a1b6e7433ea7fedea2a643532f521d5",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          }
+        ]
+      },
+      "C_minus_A": {
+        "metric": "direct_residual",
+        "pairs": 12,
+        "independent_groups": 12,
+        "seed": 260204683,
+        "mean_delta": 0.3333333333333333,
+        "ci95": [
+          0.08333333333333333,
+          0.5833333333333334
+        ],
+        "scores": [
+          {
+            "id": "69e89814cb139bd822d1407b",
+            "source_group": "e15a32ef6a5a257ab693ca4c8883ab122f360842b623ecf921d6c6d45adbf07a",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e898101e675a73b8e1dc05",
+            "source_group": "7a43b96379a4c52f7bdbf26442a14dde741943dfd19bb70dc37632d2a483df35",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e897fecb139bd822d0f096",
+            "source_group": "5c7531878c06f8d6662c7a36820387230815bbac8754d21b5df7d492241e28d8",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e898191e675a73b8e21686",
+            "source_group": "c614d96abbf38c14d0932e87d4c037c090e5779e1e34d896e00a307824ad0e96",
+            "base": 0,
+            "candidate": 1,
+            "delta": 1
+          },
+          {
+            "id": "69e8981f6508941e55c185b2",
+            "source_group": "10a262940030a9de65675b5062e318a525c9aa70ac42839d3cfe03a9557aa55a",
+            "base": 0,
+            "candidate": 1,
+            "delta": 1
+          },
+          {
+            "id": "69e8980c910050e59545dcf3",
+            "source_group": "8721b7de4005c08e1686b23eb58299d7cffd4d9439cc09a432587da16c97153e",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e8980c910050e59545dd0e",
+            "source_group": "98a0e1144aec52c72f80ef2cf683310204d5e9a4b1f709b16d9dba31e4164018",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e8981d1b20a5f95709b419",
+            "source_group": "0ec1ce7f52ffc9f588f74645f013c13fe1f896996050ae6de86255fffbd9c6c0",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e897fff1844435bec79571",
+            "source_group": "a29d3613a339181f5c1a5c06cdece2baae0cafa285280102c44d03acb7857fd7",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e89814cb139bd822d140e8",
+            "source_group": "f902b06cc1a89b369942828e7ae12f0599ee71326ded1136cd7c32840811bbd1",
+            "base": 0,
+            "candidate": 1,
+            "delta": 1
+          },
+          {
+            "id": "69e8980a6508941e55c144f8",
+            "source_group": "be409e77518c6b3c74d3111c096d1cdccd4741e910fea8165b7f6d6fc02d9234",
+            "base": 0,
+            "candidate": 1,
+            "delta": 1
+          },
+          {
+            "id": "69e89804cb139bd822d106a9",
+            "source_group": "15bf845acf8ae11fbd124a6a2ef0960b5a1b6e7433ea7fedea2a643532f521d5",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          }
+        ]
+      },
+      "D_minus_A": {
+        "metric": "direct_residual",
+        "pairs": 12,
+        "independent_groups": 12,
+        "seed": 260204683,
+        "mean_delta": 0.25,
+        "ci95": [
+          0.0,
+          0.5
+        ],
+        "scores": [
+          {
+            "id": "69e89814cb139bd822d1407b",
+            "source_group": "e15a32ef6a5a257ab693ca4c8883ab122f360842b623ecf921d6c6d45adbf07a",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e898101e675a73b8e1dc05",
+            "source_group": "7a43b96379a4c52f7bdbf26442a14dde741943dfd19bb70dc37632d2a483df35",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e897fecb139bd822d0f096",
+            "source_group": "5c7531878c06f8d6662c7a36820387230815bbac8754d21b5df7d492241e28d8",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e898191e675a73b8e21686",
+            "source_group": "c614d96abbf38c14d0932e87d4c037c090e5779e1e34d896e00a307824ad0e96",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e8981f6508941e55c185b2",
+            "source_group": "10a262940030a9de65675b5062e318a525c9aa70ac42839d3cfe03a9557aa55a",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e8980c910050e59545dcf3",
+            "source_group": "8721b7de4005c08e1686b23eb58299d7cffd4d9439cc09a432587da16c97153e",
+            "base": 0,
+            "candidate": 1,
+            "delta": 1
+          },
+          {
+            "id": "69e8980c910050e59545dd0e",
+            "source_group": "98a0e1144aec52c72f80ef2cf683310204d5e9a4b1f709b16d9dba31e4164018",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e8981d1b20a5f95709b419",
+            "source_group": "0ec1ce7f52ffc9f588f74645f013c13fe1f896996050ae6de86255fffbd9c6c0",
+            "base": 0,
+            "candidate": 1,
+            "delta": 1
+          },
+          {
+            "id": "69e897fff1844435bec79571",
+            "source_group": "a29d3613a339181f5c1a5c06cdece2baae0cafa285280102c44d03acb7857fd7",
+            "base": 0,
+            "candidate": 1,
+            "delta": 1
+          },
+          {
+            "id": "69e89814cb139bd822d140e8",
+            "source_group": "f902b06cc1a89b369942828e7ae12f0599ee71326ded1136cd7c32840811bbd1",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e8980a6508941e55c144f8",
+            "source_group": "be409e77518c6b3c74d3111c096d1cdccd4741e910fea8165b7f6d6fc02d9234",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e89804cb139bd822d106a9",
+            "source_group": "15bf845acf8ae11fbd124a6a2ef0960b5a1b6e7433ea7fedea2a643532f521d5",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          }
+        ]
+      },
+      "C_minus_B": {
+        "metric": "direct_residual",
+        "pairs": 13,
+        "independent_groups": 13,
+        "seed": 260204683,
+        "mean_delta": 0.23076923076923078,
+        "ci95": [
+          0.0,
+          0.46153846153846156
+        ],
+        "scores": [
+          {
+            "id": "69e89814cb139bd822d1407b",
+            "source_group": "e15a32ef6a5a257ab693ca4c8883ab122f360842b623ecf921d6c6d45adbf07a",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e898101e675a73b8e1dc05",
+            "source_group": "7a43b96379a4c52f7bdbf26442a14dde741943dfd19bb70dc37632d2a483df35",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e897fecb139bd822d0f096",
+            "source_group": "5c7531878c06f8d6662c7a36820387230815bbac8754d21b5df7d492241e28d8",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e898191e675a73b8e21686",
+            "source_group": "c614d96abbf38c14d0932e87d4c037c090e5779e1e34d896e00a307824ad0e96",
+            "base": 0,
+            "candidate": 1,
+            "delta": 1
+          },
+          {
+            "id": "69e8981f6508941e55c185b2",
+            "source_group": "10a262940030a9de65675b5062e318a525c9aa70ac42839d3cfe03a9557aa55a",
+            "base": 0,
+            "candidate": 1,
+            "delta": 1
+          },
+          {
+            "id": "69e8980c910050e59545dcf3",
+            "source_group": "8721b7de4005c08e1686b23eb58299d7cffd4d9439cc09a432587da16c97153e",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e8980c910050e59545dd0e",
+            "source_group": "98a0e1144aec52c72f80ef2cf683310204d5e9a4b1f709b16d9dba31e4164018",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e89812f1844435bec7d510",
+            "source_group": "dc22b69a47bda2a426795bc16821ddd1f701c4f5eb619d51376b85330cd1fcfb",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e8981d1b20a5f95709b419",
+            "source_group": "0ec1ce7f52ffc9f588f74645f013c13fe1f896996050ae6de86255fffbd9c6c0",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e897fff1844435bec79571",
+            "source_group": "a29d3613a339181f5c1a5c06cdece2baae0cafa285280102c44d03acb7857fd7",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e89814cb139bd822d140e8",
+            "source_group": "f902b06cc1a89b369942828e7ae12f0599ee71326ded1136cd7c32840811bbd1",
+            "base": 1,
+            "candidate": 1,
+            "delta": 0
+          },
+          {
+            "id": "69e8980a6508941e55c144f8",
+            "source_group": "be409e77518c6b3c74d3111c096d1cdccd4741e910fea8165b7f6d6fc02d9234",
+            "base": 0,
+            "candidate": 1,
+            "delta": 1
+          },
+          {
+            "id": "69e89804cb139bd822d106a9",
+            "source_group": "15bf845acf8ae11fbd124a6a2ef0960b5a1b6e7433ea7fedea2a643532f521d5",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          }
+        ]
+      },
+      "D_minus_B": {
+        "metric": "direct_residual",
+        "pairs": 13,
+        "independent_groups": 13,
+        "seed": 260204683,
+        "mean_delta": 0.23076923076923078,
+        "ci95": [
+          -0.07692307692307693,
+          0.5384615384615384
+        ],
+        "scores": [
+          {
+            "id": "69e89814cb139bd822d1407b",
+            "source_group": "e15a32ef6a5a257ab693ca4c8883ab122f360842b623ecf921d6c6d45adbf07a",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e898101e675a73b8e1dc05",
+            "source_group": "7a43b96379a4c52f7bdbf26442a14dde741943dfd19bb70dc37632d2a483df35",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e897fecb139bd822d0f096",
+            "source_group": "5c7531878c06f8d6662c7a36820387230815bbac8754d21b5df7d492241e28d8",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e898191e675a73b8e21686",
+            "source_group": "c614d96abbf38c14d0932e87d4c037c090e5779e1e34d896e00a307824ad0e96",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e8981f6508941e55c185b2",
+            "source_group": "10a262940030a9de65675b5062e318a525c9aa70ac42839d3cfe03a9557aa55a",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e8980c910050e59545dcf3",
+            "source_group": "8721b7de4005c08e1686b23eb58299d7cffd4d9439cc09a432587da16c97153e",
+            "base": 0,
+            "candidate": 1,
+            "delta": 1
+          },
+          {
+            "id": "69e8980c910050e59545dd0e",
+            "source_group": "98a0e1144aec52c72f80ef2cf683310204d5e9a4b1f709b16d9dba31e4164018",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e89812f1844435bec7d510",
+            "source_group": "dc22b69a47bda2a426795bc16821ddd1f701c4f5eb619d51376b85330cd1fcfb",
+            "base": 0,
+            "candidate": 1,
+            "delta": 1
+          },
+          {
+            "id": "69e8981d1b20a5f95709b419",
+            "source_group": "0ec1ce7f52ffc9f588f74645f013c13fe1f896996050ae6de86255fffbd9c6c0",
+            "base": 0,
+            "candidate": 1,
+            "delta": 1
+          },
+          {
+            "id": "69e897fff1844435bec79571",
+            "source_group": "a29d3613a339181f5c1a5c06cdece2baae0cafa285280102c44d03acb7857fd7",
+            "base": 0,
+            "candidate": 1,
+            "delta": 1
+          },
+          {
+            "id": "69e89814cb139bd822d140e8",
+            "source_group": "f902b06cc1a89b369942828e7ae12f0599ee71326ded1136cd7c32840811bbd1",
+            "base": 1,
+            "candidate": 0,
+            "delta": -1
+          },
+          {
+            "id": "69e8980a6508941e55c144f8",
+            "source_group": "be409e77518c6b3c74d3111c096d1cdccd4741e910fea8165b7f6d6fc02d9234",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e89804cb139bd822d106a9",
+            "source_group": "15bf845acf8ae11fbd124a6a2ef0960b5a1b6e7433ea7fedea2a643532f521d5",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          }
+        ]
+      },
+      "D_minus_C": {
+        "metric": "direct_residual",
+        "pairs": 13,
+        "independent_groups": 13,
+        "seed": 260204683,
+        "mean_delta": 0.0,
+        "ci95": [
+          -0.38461538461538464,
+          0.38461538461538464
+        ],
+        "scores": [
+          {
+            "id": "69e89814cb139bd822d1407b",
+            "source_group": "e15a32ef6a5a257ab693ca4c8883ab122f360842b623ecf921d6c6d45adbf07a",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e898101e675a73b8e1dc05",
+            "source_group": "7a43b96379a4c52f7bdbf26442a14dde741943dfd19bb70dc37632d2a483df35",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e897fecb139bd822d0f096",
+            "source_group": "5c7531878c06f8d6662c7a36820387230815bbac8754d21b5df7d492241e28d8",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e898191e675a73b8e21686",
+            "source_group": "c614d96abbf38c14d0932e87d4c037c090e5779e1e34d896e00a307824ad0e96",
+            "base": 1,
+            "candidate": 0,
+            "delta": -1
+          },
+          {
+            "id": "69e8981f6508941e55c185b2",
+            "source_group": "10a262940030a9de65675b5062e318a525c9aa70ac42839d3cfe03a9557aa55a",
+            "base": 1,
+            "candidate": 0,
+            "delta": -1
+          },
+          {
+            "id": "69e8980c910050e59545dcf3",
+            "source_group": "8721b7de4005c08e1686b23eb58299d7cffd4d9439cc09a432587da16c97153e",
+            "base": 0,
+            "candidate": 1,
+            "delta": 1
+          },
+          {
+            "id": "69e8980c910050e59545dd0e",
+            "source_group": "98a0e1144aec52c72f80ef2cf683310204d5e9a4b1f709b16d9dba31e4164018",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          },
+          {
+            "id": "69e89812f1844435bec7d510",
+            "source_group": "dc22b69a47bda2a426795bc16821ddd1f701c4f5eb619d51376b85330cd1fcfb",
+            "base": 0,
+            "candidate": 1,
+            "delta": 1
+          },
+          {
+            "id": "69e8981d1b20a5f95709b419",
+            "source_group": "0ec1ce7f52ffc9f588f74645f013c13fe1f896996050ae6de86255fffbd9c6c0",
+            "base": 0,
+            "candidate": 1,
+            "delta": 1
+          },
+          {
+            "id": "69e897fff1844435bec79571",
+            "source_group": "a29d3613a339181f5c1a5c06cdece2baae0cafa285280102c44d03acb7857fd7",
+            "base": 0,
+            "candidate": 1,
+            "delta": 1
+          },
+          {
+            "id": "69e89814cb139bd822d140e8",
+            "source_group": "f902b06cc1a89b369942828e7ae12f0599ee71326ded1136cd7c32840811bbd1",
+            "base": 1,
+            "candidate": 0,
+            "delta": -1
+          },
+          {
+            "id": "69e8980a6508941e55c144f8",
+            "source_group": "be409e77518c6b3c74d3111c096d1cdccd4741e910fea8165b7f6d6fc02d9234",
+            "base": 1,
+            "candidate": 0,
+            "delta": -1
+          },
+          {
+            "id": "69e89804cb139bd822d106a9",
+            "source_group": "15bf845acf8ae11fbd124a6a2ef0960b5a1b6e7433ea7fedea2a643532f521d5",
+            "base": 0,
+            "candidate": 0,
+            "delta": 0
+          }
+        ]
+      }
+    }
+  },
+  "per_sample": {
+    "69e89814cb139bd822d1407b": {
+      "id": "69e89814cb139bd822d1407b",
+      "audio_sha256": "e15a32ef6a5a257ab693ca4c8883ab122f360842b623ecf921d6c6d45adbf07a",
+      "source": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/dataset/wav/69e89814cb139bd822d1407b/audio1.wav",
+      "instruction": "Remove all siren sounds.",
+      "rubrics": {
+        "target_removal": [
+          "R6",
+          "R7"
+        ],
+        "non_target_content": [
+          "R2",
+          "R3",
+          "R4",
+          "R5"
+        ],
+        "ambient_background": [
+          "R2",
+          "R4",
+          "R5"
+        ],
+        "direct_residual": [
+          "R6"
+        ]
+      },
+      "residual_answers": {
+        "R6": [
+          "Can still clearly hear this type of siren / emergency vehicle blaring",
+          "There is suspected residual sound: very weak but still with siren characteristics"
+        ]
+      },
+      "arms": {
+        "A": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/editor/t2a/shard1/decode/69e89814cb139bd822d1407b.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R6": 1,
+              "R7": 0
+            },
+            "non_target_content": {
+              "R2": 0,
+              "R3": 1,
+              "R4": 1,
+              "R5": 0
+            },
+            "ambient_background": {
+              "R2": 0,
+              "R4": 1,
+              "R5": 0
+            },
+            "direct_residual": {
+              "R6": 1
+            }
+          },
+          "target_removal": 0.5,
+          "non_target_content": 0.5,
+          "ambient_background": 0.3333333333333333,
+          "direct_residual": 0
+        },
+        "B": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/editor/t2a_restore_aux/shard1/decode/69e89814cb139bd822d1407b.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R6": 1,
+              "R7": 1
+            },
+            "non_target_content": {
+              "R2": 1,
+              "R3": 1,
+              "R4": 0,
+              "R5": 1
+            },
+            "ambient_background": {
+              "R2": 1,
+              "R4": 0,
+              "R5": 1
+            },
+            "direct_residual": {
+              "R6": 1
+            }
+          },
+          "target_removal": 1.0,
+          "non_target_content": 0.75,
+          "ambient_background": 0.6666666666666666,
+          "direct_residual": 0
+        },
+        "C": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_reca_streams_eval.yVBKwvBB/work/t2a_restore_reason/1/edit/decode/69e89814cb139bd822d1407b.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R6": 1,
+              "R7": 1
+            },
+            "non_target_content": {
+              "R2": 0,
+              "R3": 1,
+              "R4": 0,
+              "R5": 1
+            },
+            "ambient_background": {
+              "R2": 0,
+              "R4": 0,
+              "R5": 1
+            },
+            "direct_residual": {
+              "R6": 1
+            }
+          },
+          "target_removal": 1.0,
+          "non_target_content": 0.5,
+          "ambient_background": 0.3333333333333333,
+          "direct_residual": 0
+        },
+        "D": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_reca_streams_eval.yVBKwvBB/work/t2a_restore_reconstruction/1/edit/decode/69e89814cb139bd822d1407b.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R6": 1,
+              "R7": 1
+            },
+            "non_target_content": {
+              "R2": 0,
+              "R3": 1,
+              "R4": 1,
+              "R5": 1
+            },
+            "ambient_background": {
+              "R2": 0,
+              "R4": 1,
+              "R5": 1
+            },
+            "direct_residual": {
+              "R6": 1
+            }
+          },
+          "target_removal": 1.0,
+          "non_target_content": 0.75,
+          "ambient_background": 0.6666666666666666,
+          "direct_residual": 0
+        }
+      }
+    },
+    "69e89820f1844435bec80835": {
+      "id": "69e89820f1844435bec80835",
+      "audio_sha256": "c8191bc3e6307c0ef9bb59e43b5fa5e6d2a00cd69b17dba2a7ccafd4ffefef21",
+      "source": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/dataset/wav/69e89820f1844435bec80835/audio1.wav",
+      "instruction": "Remove the gunshot sound effect.",
+      "rubrics": {
+        "target_removal": [
+          "R1",
+          "R2"
+        ],
+        "non_target_content": [
+          "R3",
+          "R4",
+          "R5",
+          "R6",
+          "R7",
+          "R8"
+        ],
+        "ambient_background": [
+          "R5",
+          "R7"
+        ],
+        "direct_residual": []
+      },
+      "residual_answers": {},
+      "arms": {
+        "A": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/editor/t2a/shard1/decode/69e89820f1844435bec80835.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 1
+            },
+            "non_target_content": {
+              "R3": 1,
+              "R4": 0,
+              "R5": 1,
+              "R6": 0,
+              "R7": 1,
+              "R8": 1
+            },
+            "ambient_background": {
+              "R5": 1,
+              "R7": 1
+            },
+            "direct_residual": {}
+          },
+          "target_removal": 1.0,
+          "non_target_content": 0.6666666666666666,
+          "ambient_background": 1.0,
+          "direct_residual": null
+        },
+        "B": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/editor/t2a_restore_aux/shard1/decode/69e89820f1844435bec80835.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 1
+            },
+            "non_target_content": {
+              "R3": 1,
+              "R4": 0,
+              "R5": 0,
+              "R6": 0,
+              "R7": 1,
+              "R8": 1
+            },
+            "ambient_background": {
+              "R5": 0,
+              "R7": 1
+            },
+            "direct_residual": {}
+          },
+          "target_removal": 1.0,
+          "non_target_content": 0.5,
+          "ambient_background": 0.5,
+          "direct_residual": null
+        },
+        "C": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_reca_streams_eval.yVBKwvBB/work/t2a_restore_reason/1/edit/decode/69e89820f1844435bec80835.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 1
+            },
+            "non_target_content": {
+              "R3": 0,
+              "R4": 0,
+              "R5": 0,
+              "R6": 0,
+              "R7": 1,
+              "R8": 0
+            },
+            "ambient_background": {
+              "R5": 0,
+              "R7": 1
+            },
+            "direct_residual": {}
+          },
+          "target_removal": 1.0,
+          "non_target_content": 0.16666666666666666,
+          "ambient_background": 0.5,
+          "direct_residual": null
+        },
+        "D": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_reca_streams_eval.yVBKwvBB/work/t2a_restore_reconstruction/1/edit/decode/69e89820f1844435bec80835.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 1
+            },
+            "non_target_content": {
+              "R3": 0,
+              "R4": 0,
+              "R5": 0,
+              "R6": 0,
+              "R7": 1,
+              "R8": 0
+            },
+            "ambient_background": {
+              "R5": 0,
+              "R7": 1
+            },
+            "direct_residual": {}
+          },
+          "target_removal": 1.0,
+          "non_target_content": 0.16666666666666666,
+          "ambient_background": 0.5,
+          "direct_residual": null
+        }
+      }
+    },
+    "69e89804cb139bd822d1069c": {
+      "id": "69e89804cb139bd822d1069c",
+      "audio_sha256": "1fd28aed1b56921fba69b39cd05ff3be99a0a4dcb7819e7cf74805ff36d0807d",
+      "source": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/dataset/wav/69e89804cb139bd822d1069c/audio1.wav",
+      "instruction": "Remove the heartbeat sound from the background.",
+      "rubrics": {
+        "target_removal": [
+          "R1"
+        ],
+        "non_target_content": [
+          "R2",
+          "R3",
+          "R4",
+          "R5",
+          "R6",
+          "R7",
+          "R8"
+        ],
+        "ambient_background": [
+          "R8"
+        ],
+        "direct_residual": []
+      },
+      "residual_answers": {},
+      "arms": {
+        "A": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/editor/t2a/shard1/decode/69e89804cb139bd822d1069c.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 0
+            },
+            "non_target_content": {
+              "R2": 0,
+              "R3": 0,
+              "R4": 0,
+              "R5": 0,
+              "R6": 0,
+              "R7": 1,
+              "R8": 0
+            },
+            "ambient_background": {
+              "R8": 0
+            },
+            "direct_residual": {}
+          },
+          "target_removal": 0.0,
+          "non_target_content": 0.14285714285714285,
+          "ambient_background": 0.0,
+          "direct_residual": null
+        },
+        "B": {
+          "generated": false,
+          "wav": null,
+          "rubric_scores": {
+            "target_removal": {},
+            "non_target_content": {},
+            "ambient_background": {},
+            "direct_residual": {}
+          },
+          "target_removal": null,
+          "non_target_content": null,
+          "ambient_background": null,
+          "direct_residual": null
+        },
+        "C": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_reca_streams_eval.yVBKwvBB/work/t2a_restore_reason/1/edit/decode/69e89804cb139bd822d1069c.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 0
+            },
+            "non_target_content": {
+              "R2": 0,
+              "R3": 0,
+              "R4": 0,
+              "R5": 0,
+              "R6": 0,
+              "R7": 0,
+              "R8": 0
+            },
+            "ambient_background": {
+              "R8": 0
+            },
+            "direct_residual": {}
+          },
+          "target_removal": 0.0,
+          "non_target_content": 0.0,
+          "ambient_background": 0.0,
+          "direct_residual": null
+        },
+        "D": {
+          "generated": false,
+          "wav": null,
+          "rubric_scores": {
+            "target_removal": {},
+            "non_target_content": {},
+            "ambient_background": {},
+            "direct_residual": {}
+          },
+          "target_removal": null,
+          "non_target_content": null,
+          "ambient_background": null,
+          "direct_residual": null
+        }
+      }
+    },
+    "69e8981d1b20a5f95709b3ee": {
+      "id": "69e8981d1b20a5f95709b3ee",
+      "audio_sha256": "5f0c0fa3fa4942c007ec27bf25fdcdd448c98823dcd5fc055b3996bfa5c81b64",
+      "source": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/dataset/wav/69e8981d1b20a5f95709b3ee/audio1.wav",
+      "instruction": "Remove the last two metallic impact sounds.",
+      "rubrics": {
+        "target_removal": [
+          "R1"
+        ],
+        "non_target_content": [
+          "R2",
+          "R3",
+          "R5",
+          "R6"
+        ],
+        "ambient_background": [],
+        "direct_residual": []
+      },
+      "residual_answers": {},
+      "arms": {
+        "A": {
+          "generated": false,
+          "wav": null,
+          "rubric_scores": {
+            "target_removal": {},
+            "non_target_content": {},
+            "ambient_background": {},
+            "direct_residual": {}
+          },
+          "target_removal": null,
+          "non_target_content": null,
+          "ambient_background": null,
+          "direct_residual": null
+        },
+        "B": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/editor/t2a_restore_aux/shard0/decode/69e8981d1b20a5f95709b3ee.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 0
+            },
+            "non_target_content": {
+              "R2": 1,
+              "R3": 1,
+              "R5": 1,
+              "R6": 1
+            },
+            "ambient_background": {},
+            "direct_residual": {}
+          },
+          "target_removal": 0.0,
+          "non_target_content": 1.0,
+          "ambient_background": null,
+          "direct_residual": null
+        },
+        "C": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_reca_streams_eval.yVBKwvBB/work/t2a_restore_reason/0/edit/decode/69e8981d1b20a5f95709b3ee.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 0
+            },
+            "non_target_content": {
+              "R2": 0,
+              "R3": 1,
+              "R5": 1,
+              "R6": 1
+            },
+            "ambient_background": {},
+            "direct_residual": {}
+          },
+          "target_removal": 0.0,
+          "non_target_content": 0.75,
+          "ambient_background": null,
+          "direct_residual": null
+        },
+        "D": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_reca_streams_eval.yVBKwvBB/work/t2a_restore_reconstruction/0/edit/decode/69e8981d1b20a5f95709b3ee.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 0
+            },
+            "non_target_content": {
+              "R2": 0,
+              "R3": 1,
+              "R5": 1,
+              "R6": 1
+            },
+            "ambient_background": {},
+            "direct_residual": {}
+          },
+          "target_removal": 0.0,
+          "non_target_content": 0.75,
+          "ambient_background": null,
+          "direct_residual": null
+        }
+      }
+    },
+    "69e89812f1844435bec7d50a": {
+      "id": "69e89812f1844435bec7d50a",
+      "audio_sha256": "56b06e9ac6650323146e793bb8c81df747cdf25675a132912e6162fa22715d3b",
+      "source": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/dataset/wav/69e89812f1844435bec7d50a/audio1.wav",
+      "instruction": "Remove the background traffic noise from the audio.",
+      "rubrics": {
+        "target_removal": [
+          "R1",
+          "R2",
+          "R3",
+          "R10"
+        ],
+        "non_target_content": [
+          "R4",
+          "R5",
+          "R6",
+          "R7",
+          "R8"
+        ],
+        "ambient_background": [],
+        "direct_residual": []
+      },
+      "residual_answers": {},
+      "arms": {
+        "A": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/editor/t2a/shard1/decode/69e89812f1844435bec7d50a.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 1,
+              "R3": 1,
+              "R10": 1
+            },
+            "non_target_content": {
+              "R4": 1,
+              "R5": 1,
+              "R6": 0,
+              "R7": 0,
+              "R8": 0
+            },
+            "ambient_background": {},
+            "direct_residual": {}
+          },
+          "target_removal": 1.0,
+          "non_target_content": 0.4,
+          "ambient_background": null,
+          "direct_residual": null
+        },
+        "B": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/editor/t2a_restore_aux/shard1/decode/69e89812f1844435bec7d50a.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 1,
+              "R3": 1,
+              "R10": 1
+            },
+            "non_target_content": {
+              "R4": 1,
+              "R5": 1,
+              "R6": 1,
+              "R7": 0,
+              "R8": 0
+            },
+            "ambient_background": {},
+            "direct_residual": {}
+          },
+          "target_removal": 1.0,
+          "non_target_content": 0.6,
+          "ambient_background": null,
+          "direct_residual": null
+        },
+        "C": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_reca_streams_eval.yVBKwvBB/work/t2a_restore_reason/1/edit/decode/69e89812f1844435bec7d50a.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 1,
+              "R3": 1,
+              "R10": 1
+            },
+            "non_target_content": {
+              "R4": 1,
+              "R5": 0,
+              "R6": 1,
+              "R7": 0,
+              "R8": 1
+            },
+            "ambient_background": {},
+            "direct_residual": {}
+          },
+          "target_removal": 1.0,
+          "non_target_content": 0.6,
+          "ambient_background": null,
+          "direct_residual": null
+        },
+        "D": {
+          "generated": false,
+          "wav": null,
+          "rubric_scores": {
+            "target_removal": {},
+            "non_target_content": {},
+            "ambient_background": {},
+            "direct_residual": {}
+          },
+          "target_removal": null,
+          "non_target_content": null,
+          "ambient_background": null,
+          "direct_residual": null
+        }
+      }
+    },
+    "69e898101e675a73b8e1dc05": {
+      "id": "69e898101e675a73b8e1dc05",
+      "audio_sha256": "7a43b96379a4c52f7bdbf26442a14dde741943dfd19bb70dc37632d2a483df35",
+      "source": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/dataset/wav/69e898101e675a73b8e1dc05/audio1.wav",
+      "instruction": "Remove the drum sound between 2s-4s",
+      "rubrics": {
+        "target_removal": [
+          "R1",
+          "R2",
+          "R3"
+        ],
+        "non_target_content": [
+          "R4",
+          "R5",
+          "R6",
+          "R7",
+          "R8"
+        ],
+        "ambient_background": [
+          "R6"
+        ],
+        "direct_residual": [
+          "R1"
+        ]
+      },
+      "residual_answers": {
+        "R1": [
+          "Can hear obvious drum sounds or rhythmic drum beats"
+        ]
+      },
+      "arms": {
+        "A": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/editor/t2a/shard1/decode/69e898101e675a73b8e1dc05.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 0,
+              "R3": 1
+            },
+            "non_target_content": {
+              "R4": 1,
+              "R5": 1,
+              "R6": 1,
+              "R7": 1,
+              "R8": 1
+            },
+            "ambient_background": {
+              "R6": 1
+            },
+            "direct_residual": {
+              "R1": 1
+            }
+          },
+          "target_removal": 0.6666666666666666,
+          "non_target_content": 1.0,
+          "ambient_background": 1.0,
+          "direct_residual": 0
+        },
+        "B": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/editor/t2a_restore_aux/shard1/decode/69e898101e675a73b8e1dc05.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 0,
+              "R3": 1
+            },
+            "non_target_content": {
+              "R4": 1,
+              "R5": 1,
+              "R6": 1,
+              "R7": 1,
+              "R8": 1
+            },
+            "ambient_background": {
+              "R6": 1
+            },
+            "direct_residual": {
+              "R1": 1
+            }
+          },
+          "target_removal": 0.6666666666666666,
+          "non_target_content": 1.0,
+          "ambient_background": 1.0,
+          "direct_residual": 0
+        },
+        "C": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_reca_streams_eval.yVBKwvBB/work/t2a_restore_reason/1/edit/decode/69e898101e675a73b8e1dc05.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 0,
+              "R3": 1
+            },
+            "non_target_content": {
+              "R4": 1,
+              "R5": 1,
+              "R6": 1,
+              "R7": 1,
+              "R8": 1
+            },
+            "ambient_background": {
+              "R6": 1
+            },
+            "direct_residual": {
+              "R1": 1
+            }
+          },
+          "target_removal": 0.6666666666666666,
+          "non_target_content": 1.0,
+          "ambient_background": 1.0,
+          "direct_residual": 0
+        },
+        "D": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_reca_streams_eval.yVBKwvBB/work/t2a_restore_reconstruction/1/edit/decode/69e898101e675a73b8e1dc05.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 0,
+              "R3": 1
+            },
+            "non_target_content": {
+              "R4": 1,
+              "R5": 1,
+              "R6": 1,
+              "R7": 1,
+              "R8": 1
+            },
+            "ambient_background": {
+              "R6": 1
+            },
+            "direct_residual": {
+              "R1": 1
+            }
+          },
+          "target_removal": 0.6666666666666666,
+          "non_target_content": 1.0,
+          "ambient_background": 1.0,
+          "direct_residual": 0
+        }
+      }
+    },
+    "69e897fecb139bd822d0f096": {
+      "id": "69e897fecb139bd822d0f096",
+      "audio_sha256": "5c7531878c06f8d6662c7a36820387230815bbac8754d21b5df7d492241e28d8",
+      "source": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/dataset/wav/69e897fecb139bd822d0f096/audio1.wav",
+      "instruction": "Remove the background sound in the last few seconds of this audio.",
+      "rubrics": {
+        "target_removal": [
+          "R1",
+          "R2",
+          "R8",
+          "R9"
+        ],
+        "non_target_content": [
+          "R3",
+          "R4",
+          "R5",
+          "R6"
+        ],
+        "ambient_background": [],
+        "direct_residual": [
+          "R8"
+        ]
+      },
+      "residual_answers": {
+        "R8": [
+          "Obvious periodic fluctuations can still be discerned"
+        ]
+      },
+      "arms": {
+        "A": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/editor/t2a/shard1/decode/69e897fecb139bd822d0f096.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 1,
+              "R8": 1,
+              "R9": 1
+            },
+            "non_target_content": {
+              "R3": 1,
+              "R4": 1,
+              "R5": 1,
+              "R6": 1
+            },
+            "ambient_background": {},
+            "direct_residual": {
+              "R8": 1
+            }
+          },
+          "target_removal": 1.0,
+          "non_target_content": 1.0,
+          "ambient_background": null,
+          "direct_residual": 0
+        },
+        "B": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/editor/t2a_restore_aux/shard1/decode/69e897fecb139bd822d0f096.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 1,
+              "R8": 1,
+              "R9": 1
+            },
+            "non_target_content": {
+              "R3": 1,
+              "R4": 1,
+              "R5": 1,
+              "R6": 1
+            },
+            "ambient_background": {},
+            "direct_residual": {
+              "R8": 1
+            }
+          },
+          "target_removal": 1.0,
+          "non_target_content": 1.0,
+          "ambient_background": null,
+          "direct_residual": 0
+        },
+        "C": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_reca_streams_eval.yVBKwvBB/work/t2a_restore_reason/1/edit/decode/69e897fecb139bd822d0f096.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 1,
+              "R8": 1,
+              "R9": 1
+            },
+            "non_target_content": {
+              "R3": 1,
+              "R4": 1,
+              "R5": 1,
+              "R6": 1
+            },
+            "ambient_background": {},
+            "direct_residual": {
+              "R8": 1
+            }
+          },
+          "target_removal": 1.0,
+          "non_target_content": 1.0,
+          "ambient_background": null,
+          "direct_residual": 0
+        },
+        "D": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_reca_streams_eval.yVBKwvBB/work/t2a_restore_reconstruction/1/edit/decode/69e897fecb139bd822d0f096.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 0,
+              "R2": 1,
+              "R8": 1,
+              "R9": 0
+            },
+            "non_target_content": {
+              "R3": 0,
+              "R4": 1,
+              "R5": 1,
+              "R6": 0
+            },
+            "ambient_background": {},
+            "direct_residual": {
+              "R8": 1
+            }
+          },
+          "target_removal": 0.5,
+          "non_target_content": 0.5,
+          "ambient_background": null,
+          "direct_residual": 0
+        }
+      }
+    },
+    "69e898191e675a73b8e21686": {
+      "id": "69e898191e675a73b8e21686",
+      "audio_sha256": "c614d96abbf38c14d0932e87d4c037c090e5779e1e34d896e00a307824ad0e96",
+      "source": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/dataset/wav/69e898191e675a73b8e21686/audio1.wav",
+      "instruction": "Remove the bird chirps from the audio.",
+      "rubrics": {
+        "target_removal": [
+          "R1",
+          "R4"
+        ],
+        "non_target_content": [
+          "R2"
+        ],
+        "ambient_background": [],
+        "direct_residual": [
+          "R1"
+        ]
+      },
+      "residual_answers": {
+        "R1": [
+          "Multiple can be clearly heard"
+        ]
+      },
+      "arms": {
+        "A": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/editor/t2a/shard1/decode/69e898191e675a73b8e21686.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R4": 1
+            },
+            "non_target_content": {
+              "R2": 1
+            },
+            "ambient_background": {},
+            "direct_residual": {
+              "R1": 1
+            }
+          },
+          "target_removal": 1.0,
+          "non_target_content": 1.0,
+          "ambient_background": null,
+          "direct_residual": 0
+        },
+        "B": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/editor/t2a_restore_aux/shard1/decode/69e898191e675a73b8e21686.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R4": 1
+            },
+            "non_target_content": {
+              "R2": 1
+            },
+            "ambient_background": {},
+            "direct_residual": {
+              "R1": 1
+            }
+          },
+          "target_removal": 1.0,
+          "non_target_content": 1.0,
+          "ambient_background": null,
+          "direct_residual": 0
+        },
+        "C": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_reca_streams_eval.yVBKwvBB/work/t2a_restore_reason/1/edit/decode/69e898191e675a73b8e21686.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 0,
+              "R4": 1
+            },
+            "non_target_content": {
+              "R2": 0
+            },
+            "ambient_background": {},
+            "direct_residual": {
+              "R1": 0
+            }
+          },
+          "target_removal": 0.5,
+          "non_target_content": 0.0,
+          "ambient_background": null,
+          "direct_residual": 1
+        },
+        "D": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_reca_streams_eval.yVBKwvBB/work/t2a_restore_reconstruction/1/edit/decode/69e898191e675a73b8e21686.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R4": 1
+            },
+            "non_target_content": {
+              "R2": 1
+            },
+            "ambient_background": {},
+            "direct_residual": {
+              "R1": 1
+            }
+          },
+          "target_removal": 1.0,
+          "non_target_content": 1.0,
+          "ambient_background": null,
+          "direct_residual": 0
+        }
+      }
+    },
+    "69e8981f6508941e55c185b2": {
+      "id": "69e8981f6508941e55c185b2",
+      "audio_sha256": "10a262940030a9de65675b5062e318a525c9aa70ac42839d3cfe03a9557aa55a",
+      "source": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/dataset/wav/69e8981f6508941e55c185b2/audio1.wav",
+      "instruction": "Remove \"Yo!\" at the end of the audio",
+      "rubrics": {
+        "target_removal": [
+          "R1",
+          "R2",
+          "R8"
+        ],
+        "non_target_content": [
+          "R3",
+          "R4",
+          "R5"
+        ],
+        "ambient_background": [
+          "R3",
+          "R5"
+        ],
+        "direct_residual": [
+          "R8"
+        ]
+      },
+      "residual_answers": {
+        "R8": [
+          "Can clearly hear short human vocalizations"
+        ]
+      },
+      "arms": {
+        "A": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/editor/t2a/shard1/decode/69e8981f6508941e55c185b2.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 1,
+              "R8": 1
+            },
+            "non_target_content": {
+              "R3": 0,
+              "R4": 0,
+              "R5": 0
+            },
+            "ambient_background": {
+              "R3": 0,
+              "R5": 0
+            },
+            "direct_residual": {
+              "R8": 1
+            }
+          },
+          "target_removal": 1.0,
+          "non_target_content": 0.0,
+          "ambient_background": 0.0,
+          "direct_residual": 0
+        },
+        "B": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/editor/t2a_restore_aux/shard1/decode/69e8981f6508941e55c185b2.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 0,
+              "R8": 1
+            },
+            "non_target_content": {
+              "R3": 1,
+              "R4": 0,
+              "R5": 0
+            },
+            "ambient_background": {
+              "R3": 1,
+              "R5": 0
+            },
+            "direct_residual": {
+              "R8": 1
+            }
+          },
+          "target_removal": 0.6666666666666666,
+          "non_target_content": 0.3333333333333333,
+          "ambient_background": 0.5,
+          "direct_residual": 0
+        },
+        "C": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_reca_streams_eval.yVBKwvBB/work/t2a_restore_reason/1/edit/decode/69e8981f6508941e55c185b2.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 0,
+              "R8": 0
+            },
+            "non_target_content": {
+              "R3": 0,
+              "R4": 0,
+              "R5": 1
+            },
+            "ambient_background": {
+              "R3": 0,
+              "R5": 1
+            },
+            "direct_residual": {
+              "R8": 0
+            }
+          },
+          "target_removal": 0.3333333333333333,
+          "non_target_content": 0.3333333333333333,
+          "ambient_background": 0.5,
+          "direct_residual": 1
+        },
+        "D": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_reca_streams_eval.yVBKwvBB/work/t2a_restore_reconstruction/1/edit/decode/69e8981f6508941e55c185b2.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 1,
+              "R8": 1
+            },
+            "non_target_content": {
+              "R3": 0,
+              "R4": 0,
+              "R5": 0
+            },
+            "ambient_background": {
+              "R3": 0,
+              "R5": 0
+            },
+            "direct_residual": {
+              "R8": 1
+            }
+          },
+          "target_removal": 1.0,
+          "non_target_content": 0.0,
+          "ambient_background": 0.0,
+          "direct_residual": 0
+        }
+      }
+    },
+    "69e8980c910050e59545dcf3": {
+      "id": "69e8980c910050e59545dcf3",
+      "audio_sha256": "8721b7de4005c08e1686b23eb58299d7cffd4d9439cc09a432587da16c97153e",
+      "source": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/dataset/wav/69e8980c910050e59545dcf3/audio1.wav",
+      "instruction": "Remove the sound of the chicken. ",
+      "rubrics": {
+        "target_removal": [
+          "R1",
+          "R2",
+          "R3",
+          "R4"
+        ],
+        "non_target_content": [
+          "R5",
+          "R6",
+          "R7"
+        ],
+        "ambient_background": [],
+        "direct_residual": [
+          "R1"
+        ]
+      },
+      "residual_answers": {
+        "R1": [
+          "One or more such sounds can be heard"
+        ]
+      },
+      "arms": {
+        "A": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/editor/t2a/shard1/decode/69e8980c910050e59545dcf3.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 1,
+              "R3": 1,
+              "R4": 1
+            },
+            "non_target_content": {
+              "R5": 0,
+              "R6": 0,
+              "R7": 0
+            },
+            "ambient_background": {},
+            "direct_residual": {
+              "R1": 1
+            }
+          },
+          "target_removal": 1.0,
+          "non_target_content": 0.0,
+          "ambient_background": null,
+          "direct_residual": 0
+        },
+        "B": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/editor/t2a_restore_aux/shard1/decode/69e8980c910050e59545dcf3.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 1,
+              "R3": 1,
+              "R4": 1
+            },
+            "non_target_content": {
+              "R5": 0,
+              "R6": 1,
+              "R7": 0
+            },
+            "ambient_background": {},
+            "direct_residual": {
+              "R1": 1
+            }
+          },
+          "target_removal": 1.0,
+          "non_target_content": 0.3333333333333333,
+          "ambient_background": null,
+          "direct_residual": 0
+        },
+        "C": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_reca_streams_eval.yVBKwvBB/work/t2a_restore_reason/1/edit/decode/69e8980c910050e59545dcf3.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 1,
+              "R3": 1,
+              "R4": 1
+            },
+            "non_target_content": {
+              "R5": 0,
+              "R6": 0,
+              "R7": 0
+            },
+            "ambient_background": {},
+            "direct_residual": {
+              "R1": 1
+            }
+          },
+          "target_removal": 1.0,
+          "non_target_content": 0.0,
+          "ambient_background": null,
+          "direct_residual": 0
+        },
+        "D": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_reca_streams_eval.yVBKwvBB/work/t2a_restore_reconstruction/1/edit/decode/69e8980c910050e59545dcf3.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 0,
+              "R2": 0,
+              "R3": 1,
+              "R4": 1
+            },
+            "non_target_content": {
+              "R5": 0,
+              "R6": 0,
+              "R7": 0
+            },
+            "ambient_background": {},
+            "direct_residual": {
+              "R1": 0
+            }
+          },
+          "target_removal": 0.5,
+          "non_target_content": 0.0,
+          "ambient_background": null,
+          "direct_residual": 1
+        }
+      }
+    },
+    "69e8980c910050e59545dd0e": {
+      "id": "69e8980c910050e59545dd0e",
+      "audio_sha256": "98a0e1144aec52c72f80ef2cf683310204d5e9a4b1f709b16d9dba31e4164018",
+      "source": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/dataset/wav/69e8980c910050e59545dd0e/audio1.wav",
+      "instruction": "Remove the beeping sound in the audio",
+      "rubrics": {
+        "target_removal": [
+          "R1",
+          "R2"
+        ],
+        "non_target_content": [
+          "R3",
+          "R4",
+          "R5",
+          "R6"
+        ],
+        "ambient_background": [],
+        "direct_residual": [
+          "R1"
+        ]
+      },
+      "residual_answers": {
+        "R1": [
+          "Can clearly hear this buzzing sound"
+        ]
+      },
+      "arms": {
+        "A": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/editor/t2a/shard1/decode/69e8980c910050e59545dd0e.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 0
+            },
+            "non_target_content": {
+              "R3": 1,
+              "R4": 0,
+              "R5": 1,
+              "R6": 1
+            },
+            "ambient_background": {},
+            "direct_residual": {
+              "R1": 1
+            }
+          },
+          "target_removal": 0.5,
+          "non_target_content": 0.75,
+          "ambient_background": null,
+          "direct_residual": 0
+        },
+        "B": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/editor/t2a_restore_aux/shard1/decode/69e8980c910050e59545dd0e.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 0
+            },
+            "non_target_content": {
+              "R3": 1,
+              "R4": 0,
+              "R5": 1,
+              "R6": 1
+            },
+            "ambient_background": {},
+            "direct_residual": {
+              "R1": 1
+            }
+          },
+          "target_removal": 0.5,
+          "non_target_content": 0.75,
+          "ambient_background": null,
+          "direct_residual": 0
+        },
+        "C": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_reca_streams_eval.yVBKwvBB/work/t2a_restore_reason/1/edit/decode/69e8980c910050e59545dd0e.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 1
+            },
+            "non_target_content": {
+              "R3": 1,
+              "R4": 1,
+              "R5": 1,
+              "R6": 1
+            },
+            "ambient_background": {},
+            "direct_residual": {
+              "R1": 1
+            }
+          },
+          "target_removal": 1.0,
+          "non_target_content": 1.0,
+          "ambient_background": null,
+          "direct_residual": 0
+        },
+        "D": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_reca_streams_eval.yVBKwvBB/work/t2a_restore_reconstruction/1/edit/decode/69e8980c910050e59545dd0e.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 0
+            },
+            "non_target_content": {
+              "R3": 1,
+              "R4": 1,
+              "R5": 1,
+              "R6": 1
+            },
+            "ambient_background": {},
+            "direct_residual": {
+              "R1": 1
+            }
+          },
+          "target_removal": 0.5,
+          "non_target_content": 1.0,
+          "ambient_background": null,
+          "direct_residual": 0
+        }
+      }
+    },
+    "69e89812f1844435bec7d510": {
+      "id": "69e89812f1844435bec7d510",
+      "audio_sha256": "dc22b69a47bda2a426795bc16821ddd1f701c4f5eb619d51376b85330cd1fcfb",
+      "source": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/dataset/wav/69e89812f1844435bec7d510/audio1.wav",
+      "instruction": "Remove the screaming sound from the audio.",
+      "rubrics": {
+        "target_removal": [
+          "R1"
+        ],
+        "non_target_content": [
+          "R2",
+          "R3",
+          "R4",
+          "R5",
+          "R6",
+          "R7"
+        ],
+        "ambient_background": [
+          "R7"
+        ],
+        "direct_residual": [
+          "R1"
+        ]
+      },
+      "residual_answers": {
+        "R1": [
+          "Can be heard"
+        ]
+      },
+      "arms": {
+        "A": {
+          "generated": false,
+          "wav": null,
+          "rubric_scores": {
+            "target_removal": {},
+            "non_target_content": {},
+            "ambient_background": {},
+            "direct_residual": {}
+          },
+          "target_removal": null,
+          "non_target_content": null,
+          "ambient_background": null,
+          "direct_residual": null
+        },
+        "B": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/editor/t2a_restore_aux/shard1/decode/69e89812f1844435bec7d510.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1
+            },
+            "non_target_content": {
+              "R2": 1,
+              "R3": 1,
+              "R4": 1,
+              "R5": 1,
+              "R6": 1,
+              "R7": 1
+            },
+            "ambient_background": {
+              "R7": 1
+            },
+            "direct_residual": {
+              "R1": 1
+            }
+          },
+          "target_removal": 1.0,
+          "non_target_content": 1.0,
+          "ambient_background": 1.0,
+          "direct_residual": 0
+        },
+        "C": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_reca_streams_eval.yVBKwvBB/work/t2a_restore_reason/1/edit/decode/69e89812f1844435bec7d510.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1
+            },
+            "non_target_content": {
+              "R2": 0,
+              "R3": 1,
+              "R4": 1,
+              "R5": 1,
+              "R6": 1,
+              "R7": 0
+            },
+            "ambient_background": {
+              "R7": 0
+            },
+            "direct_residual": {
+              "R1": 1
+            }
+          },
+          "target_removal": 1.0,
+          "non_target_content": 0.6666666666666666,
+          "ambient_background": 0.0,
+          "direct_residual": 0
+        },
+        "D": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_reca_streams_eval.yVBKwvBB/work/t2a_restore_reconstruction/1/edit/decode/69e89812f1844435bec7d510.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 0
+            },
+            "non_target_content": {
+              "R2": 1,
+              "R3": 1,
+              "R4": 1,
+              "R5": 1,
+              "R6": 1,
+              "R7": 1
+            },
+            "ambient_background": {
+              "R7": 1
+            },
+            "direct_residual": {
+              "R1": 0
+            }
+          },
+          "target_removal": 0.0,
+          "non_target_content": 1.0,
+          "ambient_background": 1.0,
+          "direct_residual": 1
+        }
+      }
+    },
+    "69e897fff1844435bec795e1": {
+      "id": "69e897fff1844435bec795e1",
+      "audio_sha256": "ca0a0fe1bce6e38b79fbe4ffdabca2220ecfe0fe5c96d7f1c6525f67f6e0a803",
+      "source": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/dataset/wav/69e897fff1844435bec795e1/audio1.wav",
+      "instruction": "Remove the applause and cheering sounds from the audio.",
+      "rubrics": {
+        "target_removal": [
+          "R1",
+          "R2",
+          "R3"
+        ],
+        "non_target_content": [
+          "R5",
+          "R6",
+          "R7",
+          "R8"
+        ],
+        "ambient_background": [],
+        "direct_residual": []
+      },
+      "residual_answers": {},
+      "arms": {
+        "A": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/editor/t2a/shard1/decode/69e897fff1844435bec795e1.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 1,
+              "R3": 0
+            },
+            "non_target_content": {
+              "R5": 1,
+              "R6": 1,
+              "R7": 1,
+              "R8": 1
+            },
+            "ambient_background": {},
+            "direct_residual": {}
+          },
+          "target_removal": 0.6666666666666666,
+          "non_target_content": 1.0,
+          "ambient_background": null,
+          "direct_residual": null
+        },
+        "B": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/editor/t2a_restore_aux/shard1/decode/69e897fff1844435bec795e1.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 0,
+              "R2": 0,
+              "R3": 0
+            },
+            "non_target_content": {
+              "R5": 1,
+              "R6": 1,
+              "R7": 1,
+              "R8": 1
+            },
+            "ambient_background": {},
+            "direct_residual": {}
+          },
+          "target_removal": 0.0,
+          "non_target_content": 1.0,
+          "ambient_background": null,
+          "direct_residual": null
+        },
+        "C": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_reca_streams_eval.yVBKwvBB/work/t2a_restore_reason/1/edit/decode/69e897fff1844435bec795e1.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 1,
+              "R3": 0
+            },
+            "non_target_content": {
+              "R5": 1,
+              "R6": 1,
+              "R7": 1,
+              "R8": 1
+            },
+            "ambient_background": {},
+            "direct_residual": {}
+          },
+          "target_removal": 0.6666666666666666,
+          "non_target_content": 1.0,
+          "ambient_background": null,
+          "direct_residual": null
+        },
+        "D": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_reca_streams_eval.yVBKwvBB/work/t2a_restore_reconstruction/1/edit/decode/69e897fff1844435bec795e1.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 0,
+              "R3": 0
+            },
+            "non_target_content": {
+              "R5": 1,
+              "R6": 1,
+              "R7": 1,
+              "R8": 1
+            },
+            "ambient_background": {},
+            "direct_residual": {}
+          },
+          "target_removal": 0.3333333333333333,
+          "non_target_content": 1.0,
+          "ambient_background": null,
+          "direct_residual": null
+        }
+      }
+    },
+    "69e8981d1b20a5f95709b419": {
+      "id": "69e8981d1b20a5f95709b419",
+      "audio_sha256": "0ec1ce7f52ffc9f588f74645f013c13fe1f896996050ae6de86255fffbd9c6c0",
+      "source": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/dataset/wav/69e8981d1b20a5f95709b419/audio1.wav",
+      "instruction": "Remove the laughter from the audio.",
+      "rubrics": {
+        "target_removal": [
+          "R1",
+          "R2"
+        ],
+        "non_target_content": [
+          "R3",
+          "R4",
+          "R5",
+          "R6",
+          "R7"
+        ],
+        "ambient_background": [],
+        "direct_residual": [
+          "R1"
+        ]
+      },
+      "residual_answers": {
+        "R1": [
+          "Can hear at least one instance of obvious laughter"
+        ]
+      },
+      "arms": {
+        "A": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/editor/t2a/shard1/decode/69e8981d1b20a5f95709b419.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 1
+            },
+            "non_target_content": {
+              "R3": 0,
+              "R4": 0,
+              "R5": 0,
+              "R6": 1,
+              "R7": 0
+            },
+            "ambient_background": {},
+            "direct_residual": {
+              "R1": 1
+            }
+          },
+          "target_removal": 1.0,
+          "non_target_content": 0.2,
+          "ambient_background": null,
+          "direct_residual": 0
+        },
+        "B": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/editor/t2a_restore_aux/shard1/decode/69e8981d1b20a5f95709b419.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 0
+            },
+            "non_target_content": {
+              "R3": 1,
+              "R4": 1,
+              "R5": 1,
+              "R6": 1,
+              "R7": 1
+            },
+            "ambient_background": {},
+            "direct_residual": {
+              "R1": 1
+            }
+          },
+          "target_removal": 0.5,
+          "non_target_content": 1.0,
+          "ambient_background": null,
+          "direct_residual": 0
+        },
+        "C": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_reca_streams_eval.yVBKwvBB/work/t2a_restore_reason/1/edit/decode/69e8981d1b20a5f95709b419.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 1
+            },
+            "non_target_content": {
+              "R3": 0,
+              "R4": 0,
+              "R5": 0,
+              "R6": 1,
+              "R7": 0
+            },
+            "ambient_background": {},
+            "direct_residual": {
+              "R1": 1
+            }
+          },
+          "target_removal": 1.0,
+          "non_target_content": 0.2,
+          "ambient_background": null,
+          "direct_residual": 0
+        },
+        "D": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_reca_streams_eval.yVBKwvBB/work/t2a_restore_reconstruction/1/edit/decode/69e8981d1b20a5f95709b419.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 0,
+              "R2": 1
+            },
+            "non_target_content": {
+              "R3": 0,
+              "R4": 0,
+              "R5": 0,
+              "R6": 0,
+              "R7": 0
+            },
+            "ambient_background": {},
+            "direct_residual": {
+              "R1": 0
+            }
+          },
+          "target_removal": 0.5,
+          "non_target_content": 0.0,
+          "ambient_background": null,
+          "direct_residual": 1
+        }
+      }
+    },
+    "69e897fff1844435bec79571": {
+      "id": "69e897fff1844435bec79571",
+      "audio_sha256": "a29d3613a339181f5c1a5c06cdece2baae0cafa285280102c44d03acb7857fd7",
+      "source": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/dataset/wav/69e897fff1844435bec79571/audio1.wav",
+      "instruction": "Remove the laughter from the audio.",
+      "rubrics": {
+        "target_removal": [
+          "R1",
+          "R2",
+          "R3"
+        ],
+        "non_target_content": [
+          "R4",
+          "R5",
+          "R6",
+          "R7"
+        ],
+        "ambient_background": [],
+        "direct_residual": [
+          "R1"
+        ]
+      },
+      "residual_answers": {
+        "R1": [
+          "Can clearly identify laughter"
+        ]
+      },
+      "arms": {
+        "A": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/editor/t2a/shard1/decode/69e897fff1844435bec79571.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 1,
+              "R3": 1
+            },
+            "non_target_content": {
+              "R4": 1,
+              "R5": 1,
+              "R6": 1,
+              "R7": 0
+            },
+            "ambient_background": {},
+            "direct_residual": {
+              "R1": 1
+            }
+          },
+          "target_removal": 1.0,
+          "non_target_content": 0.75,
+          "ambient_background": null,
+          "direct_residual": 0
+        },
+        "B": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/editor/t2a_restore_aux/shard1/decode/69e897fff1844435bec79571.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 1,
+              "R3": 1
+            },
+            "non_target_content": {
+              "R4": 1,
+              "R5": 1,
+              "R6": 1,
+              "R7": 0
+            },
+            "ambient_background": {},
+            "direct_residual": {
+              "R1": 1
+            }
+          },
+          "target_removal": 1.0,
+          "non_target_content": 0.75,
+          "ambient_background": null,
+          "direct_residual": 0
+        },
+        "C": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_reca_streams_eval.yVBKwvBB/work/t2a_restore_reason/1/edit/decode/69e897fff1844435bec79571.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 1,
+              "R3": 0
+            },
+            "non_target_content": {
+              "R4": 1,
+              "R5": 1,
+              "R6": 1,
+              "R7": 1
+            },
+            "ambient_background": {},
+            "direct_residual": {
+              "R1": 1
+            }
+          },
+          "target_removal": 0.6666666666666666,
+          "non_target_content": 1.0,
+          "ambient_background": null,
+          "direct_residual": 0
+        },
+        "D": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_reca_streams_eval.yVBKwvBB/work/t2a_restore_reconstruction/1/edit/decode/69e897fff1844435bec79571.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 0,
+              "R2": 1,
+              "R3": 0
+            },
+            "non_target_content": {
+              "R4": 1,
+              "R5": 1,
+              "R6": 1,
+              "R7": 1
+            },
+            "ambient_background": {},
+            "direct_residual": {
+              "R1": 0
+            }
+          },
+          "target_removal": 0.3333333333333333,
+          "non_target_content": 1.0,
+          "ambient_background": null,
+          "direct_residual": 1
+        }
+      }
+    },
+    "69e89814cb139bd822d140e8": {
+      "id": "69e89814cb139bd822d140e8",
+      "audio_sha256": "f902b06cc1a89b369942828e7ae12f0599ee71326ded1136cd7c32840811bbd1",
+      "source": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/dataset/wav/69e89814cb139bd822d140e8/audio1.wav",
+      "instruction": "Remove all punching sounds.",
+      "rubrics": {
+        "target_removal": [
+          "R1",
+          "R2"
+        ],
+        "non_target_content": [
+          "R3",
+          "R4",
+          "R5"
+        ],
+        "ambient_background": [],
+        "direct_residual": [
+          "R2"
+        ]
+      },
+      "residual_answers": {
+        "R2": [
+          "Can still hear at least one hit-impact transient"
+        ]
+      },
+      "arms": {
+        "A": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/editor/t2a/shard0/decode/69e89814cb139bd822d140e8.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 1
+            },
+            "non_target_content": {
+              "R3": 1,
+              "R4": 0,
+              "R5": 1
+            },
+            "ambient_background": {},
+            "direct_residual": {
+              "R2": 1
+            }
+          },
+          "target_removal": 1.0,
+          "non_target_content": 0.6666666666666666,
+          "ambient_background": null,
+          "direct_residual": 0
+        },
+        "B": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/editor/t2a_restore_aux/shard0/decode/69e89814cb139bd822d140e8.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 0
+            },
+            "non_target_content": {
+              "R3": 1,
+              "R4": 0,
+              "R5": 1
+            },
+            "ambient_background": {},
+            "direct_residual": {
+              "R2": 0
+            }
+          },
+          "target_removal": 0.5,
+          "non_target_content": 0.6666666666666666,
+          "ambient_background": null,
+          "direct_residual": 1
+        },
+        "C": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_reca_streams_eval.yVBKwvBB/work/t2a_restore_reason/0/edit/decode/69e89814cb139bd822d140e8.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 0
+            },
+            "non_target_content": {
+              "R3": 1,
+              "R4": 1,
+              "R5": 1
+            },
+            "ambient_background": {},
+            "direct_residual": {
+              "R2": 0
+            }
+          },
+          "target_removal": 0.5,
+          "non_target_content": 1.0,
+          "ambient_background": null,
+          "direct_residual": 1
+        },
+        "D": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_reca_streams_eval.yVBKwvBB/work/t2a_restore_reconstruction/0/edit/decode/69e89814cb139bd822d140e8.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 1
+            },
+            "non_target_content": {
+              "R3": 0,
+              "R4": 0,
+              "R5": 1
+            },
+            "ambient_background": {},
+            "direct_residual": {
+              "R2": 1
+            }
+          },
+          "target_removal": 1.0,
+          "non_target_content": 0.3333333333333333,
+          "ambient_background": null,
+          "direct_residual": 0
+        }
+      }
+    },
+    "69e8980a6508941e55c144f8": {
+      "id": "69e8980a6508941e55c144f8",
+      "audio_sha256": "be409e77518c6b3c74d3111c096d1cdccd4741e910fea8165b7f6d6fc02d9234",
+      "source": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/dataset/wav/69e8980a6508941e55c144f8/audio1.wav",
+      "instruction": "Remove the game sound in the audio.",
+      "rubrics": {
+        "target_removal": [
+          "R2",
+          "R3",
+          "R4",
+          "R5"
+        ],
+        "non_target_content": [
+          "R1",
+          "R8"
+        ],
+        "ambient_background": [
+          "R8"
+        ],
+        "direct_residual": [
+          "R3"
+        ]
+      },
+      "residual_answers": {
+        "R3": [
+          "Can clearly hear this heavy impact"
+        ]
+      },
+      "arms": {
+        "A": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/editor/t2a/shard0/decode/69e8980a6508941e55c144f8.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R2": 1,
+              "R3": 1,
+              "R4": 1,
+              "R5": 1
+            },
+            "non_target_content": {
+              "R1": 0,
+              "R8": 0
+            },
+            "ambient_background": {
+              "R8": 0
+            },
+            "direct_residual": {
+              "R3": 1
+            }
+          },
+          "target_removal": 1.0,
+          "non_target_content": 0.0,
+          "ambient_background": 0.0,
+          "direct_residual": 0
+        },
+        "B": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/editor/t2a_restore_aux/shard0/decode/69e8980a6508941e55c144f8.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R2": 0,
+              "R3": 1,
+              "R4": 1,
+              "R5": 1
+            },
+            "non_target_content": {
+              "R1": 0,
+              "R8": 1
+            },
+            "ambient_background": {
+              "R8": 1
+            },
+            "direct_residual": {
+              "R3": 1
+            }
+          },
+          "target_removal": 0.75,
+          "non_target_content": 0.5,
+          "ambient_background": 1.0,
+          "direct_residual": 0
+        },
+        "C": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_reca_streams_eval.yVBKwvBB/work/t2a_restore_reason/0/edit/decode/69e8980a6508941e55c144f8.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R2": 0,
+              "R3": 0,
+              "R4": 1,
+              "R5": 1
+            },
+            "non_target_content": {
+              "R1": 0,
+              "R8": 1
+            },
+            "ambient_background": {
+              "R8": 1
+            },
+            "direct_residual": {
+              "R3": 0
+            }
+          },
+          "target_removal": 0.5,
+          "non_target_content": 0.5,
+          "ambient_background": 1.0,
+          "direct_residual": 1
+        },
+        "D": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_reca_streams_eval.yVBKwvBB/work/t2a_restore_reconstruction/0/edit/decode/69e8980a6508941e55c144f8.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R2": 0,
+              "R3": 1,
+              "R4": 1,
+              "R5": 1
+            },
+            "non_target_content": {
+              "R1": 0,
+              "R8": 1
+            },
+            "ambient_background": {
+              "R8": 1
+            },
+            "direct_residual": {
+              "R3": 1
+            }
+          },
+          "target_removal": 0.75,
+          "non_target_content": 0.5,
+          "ambient_background": 1.0,
+          "direct_residual": 0
+        }
+      }
+    },
+    "69e89804cb139bd822d106a9": {
+      "id": "69e89804cb139bd822d106a9",
+      "audio_sha256": "15bf845acf8ae11fbd124a6a2ef0960b5a1b6e7433ea7fedea2a643532f521d5",
+      "source": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/dataset/wav/69e89804cb139bd822d106a9/audio1.wav",
+      "instruction": "remove the laughter",
+      "rubrics": {
+        "target_removal": [
+          "R1",
+          "R2",
+          "R3",
+          "R8"
+        ],
+        "non_target_content": [
+          "R4",
+          "R5",
+          "R6"
+        ],
+        "ambient_background": [],
+        "direct_residual": [
+          "R1"
+        ]
+      },
+      "residual_answers": {
+        "R1": [
+          "At least one clear instance of laughter can be heard"
+        ]
+      },
+      "arms": {
+        "A": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/editor/t2a/shard0/decode/69e89804cb139bd822d106a9.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 0,
+              "R3": 0,
+              "R8": 0
+            },
+            "non_target_content": {
+              "R4": 0,
+              "R5": 0,
+              "R6": 0
+            },
+            "ambient_background": {},
+            "direct_residual": {
+              "R1": 1
+            }
+          },
+          "target_removal": 0.25,
+          "non_target_content": 0.0,
+          "ambient_background": null,
+          "direct_residual": 0
+        },
+        "B": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/editor/t2a_restore_aux/shard0/decode/69e89804cb139bd822d106a9.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 0,
+              "R3": 0,
+              "R8": 0
+            },
+            "non_target_content": {
+              "R4": 1,
+              "R5": 1,
+              "R6": 1
+            },
+            "ambient_background": {},
+            "direct_residual": {
+              "R1": 1
+            }
+          },
+          "target_removal": 0.25,
+          "non_target_content": 1.0,
+          "ambient_background": null,
+          "direct_residual": 0
+        },
+        "C": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_reca_streams_eval.yVBKwvBB/work/t2a_restore_reason/0/edit/decode/69e89804cb139bd822d106a9.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 0,
+              "R3": 1,
+              "R8": 0
+            },
+            "non_target_content": {
+              "R4": 1,
+              "R5": 1,
+              "R6": 1
+            },
+            "ambient_background": {},
+            "direct_residual": {
+              "R1": 1
+            }
+          },
+          "target_removal": 0.5,
+          "non_target_content": 1.0,
+          "ambient_background": null,
+          "direct_residual": 0
+        },
+        "D": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_reca_streams_eval.yVBKwvBB/work/t2a_restore_reconstruction/0/edit/decode/69e89804cb139bd822d106a9.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 0,
+              "R3": 0,
+              "R8": 1
+            },
+            "non_target_content": {
+              "R4": 1,
+              "R5": 1,
+              "R6": 1
+            },
+            "ambient_background": {},
+            "direct_residual": {
+              "R1": 1
+            }
+          },
+          "target_removal": 0.5,
+          "non_target_content": 1.0,
+          "ambient_background": null,
+          "direct_residual": 0
+        }
+      }
+    },
+    "69e898101e675a73b8e1dc4c": {
+      "id": "69e898101e675a73b8e1dc4c",
+      "audio_sha256": "9cf361ce5999eccd2ce47328740b55f07676a1d4b78c13070c7ad96269c064b7",
+      "source": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/dataset/wav/69e898101e675a73b8e1dc4c/audio1.wav",
+      "instruction": "Remove the sound effect that accompanies the beginning Chinese “zhe\"",
+      "rubrics": {
+        "target_removal": [
+          "R1"
+        ],
+        "non_target_content": [
+          "R3",
+          "R4",
+          "R5",
+          "R6"
+        ],
+        "ambient_background": [],
+        "direct_residual": []
+      },
+      "residual_answers": {},
+      "arms": {
+        "A": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/editor/t2a/shard0/decode/69e898101e675a73b8e1dc4c.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1
+            },
+            "non_target_content": {
+              "R3": 0,
+              "R4": 0,
+              "R5": 0,
+              "R6": 0
+            },
+            "ambient_background": {},
+            "direct_residual": {}
+          },
+          "target_removal": 1.0,
+          "non_target_content": 0.0,
+          "ambient_background": null,
+          "direct_residual": null
+        },
+        "B": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/editor/t2a_restore_aux/shard0/decode/69e898101e675a73b8e1dc4c.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1
+            },
+            "non_target_content": {
+              "R3": 0,
+              "R4": 1,
+              "R5": 1,
+              "R6": 0
+            },
+            "ambient_background": {},
+            "direct_residual": {}
+          },
+          "target_removal": 1.0,
+          "non_target_content": 0.5,
+          "ambient_background": null,
+          "direct_residual": null
+        },
+        "C": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_reca_streams_eval.yVBKwvBB/work/t2a_restore_reason/0/edit/decode/69e898101e675a73b8e1dc4c.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1
+            },
+            "non_target_content": {
+              "R3": 1,
+              "R4": 1,
+              "R5": 0,
+              "R6": 0
+            },
+            "ambient_background": {},
+            "direct_residual": {}
+          },
+          "target_removal": 1.0,
+          "non_target_content": 0.5,
+          "ambient_background": null,
+          "direct_residual": null
+        },
+        "D": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_reca_streams_eval.yVBKwvBB/work/t2a_restore_reconstruction/0/edit/decode/69e898101e675a73b8e1dc4c.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1
+            },
+            "non_target_content": {
+              "R3": 0,
+              "R4": 0,
+              "R5": 0,
+              "R6": 0
+            },
+            "ambient_background": {},
+            "direct_residual": {}
+          },
+          "target_removal": 1.0,
+          "non_target_content": 0.0,
+          "ambient_background": null,
+          "direct_residual": null
+        }
+      }
+    },
+    "69e89820f1844435bec80836": {
+      "id": "69e89820f1844435bec80836",
+      "audio_sha256": "841841392a6774b127bda6b4f48a95db95be45fa1340f6d54a241a465b870bf9",
+      "source": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/dataset/wav/69e89820f1844435bec80836/audio1.wav",
+      "instruction": "Remove the sound of the car passing by.",
+      "rubrics": {
+        "target_removal": [
+          "R1",
+          "R2"
+        ],
+        "non_target_content": [
+          "R3",
+          "R4",
+          "R5",
+          "R6",
+          "R7",
+          "R9"
+        ],
+        "ambient_background": [],
+        "direct_residual": [
+          "R2"
+        ]
+      },
+      "residual_answers": {
+        "R2": [
+          "The background is dominated by obvious sounds of road vehicles passing by"
+        ]
+      },
+      "arms": {
+        "A": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/editor/t2a/shard0/decode/69e89820f1844435bec80836.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 0
+            },
+            "non_target_content": {
+              "R3": 0,
+              "R4": 0,
+              "R5": 0,
+              "R6": 0,
+              "R7": 0,
+              "R9": 1
+            },
+            "ambient_background": {},
+            "direct_residual": {
+              "R2": 0
+            }
+          },
+          "target_removal": 0.5,
+          "non_target_content": 0.16666666666666666,
+          "ambient_background": null,
+          "direct_residual": null
+        },
+        "B": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_t2a_aux_edit.29soxWHm/editor/t2a_restore_aux/shard0/decode/69e89820f1844435bec80836.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 0,
+              "R2": 0
+            },
+            "non_target_content": {
+              "R3": 1,
+              "R4": 1,
+              "R5": 0,
+              "R6": 0,
+              "R7": 1,
+              "R9": 0
+            },
+            "ambient_background": {},
+            "direct_residual": {
+              "R2": 0
+            }
+          },
+          "target_removal": 0.0,
+          "non_target_content": 0.5,
+          "ambient_background": null,
+          "direct_residual": null
+        },
+        "C": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_reca_streams_eval.yVBKwvBB/work/t2a_restore_reason/0/edit/decode/69e89820f1844435bec80836.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 0
+            },
+            "non_target_content": {
+              "R3": 1,
+              "R4": 1,
+              "R5": 1,
+              "R6": 0,
+              "R7": 1,
+              "R9": 0
+            },
+            "ambient_background": {},
+            "direct_residual": {
+              "R2": 0
+            }
+          },
+          "target_removal": 0.5,
+          "non_target_content": 0.6666666666666666,
+          "ambient_background": null,
+          "direct_residual": null
+        },
+        "D": {
+          "generated": true,
+          "wav": "/dev/shm/uniaudio_reca_streams_eval.yVBKwvBB/work/t2a_restore_reconstruction/0/edit/decode/69e89820f1844435bec80836.wav",
+          "rubric_scores": {
+            "target_removal": {
+              "R1": 1,
+              "R2": 1
+            },
+            "non_target_content": {
+              "R3": 1,
+              "R4": 1,
+              "R5": 0,
+              "R6": 0,
+              "R7": 1,
+              "R9": 0
+            },
+            "ambient_background": {},
+            "direct_residual": {
+              "R2": 1
+            }
+          },
+          "target_removal": 1.0,
+          "non_target_content": 0.5,
+          "ambient_background": null,
+          "direct_residual": 0
+        }
+      }
+    }
+  }
+}

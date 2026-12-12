@@ -1,0 +1,902 @@
+[
+  {
+    "sample_id": "69e897fecb139bd822d0f096",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "removal"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.5,
+    "consistency": 0.5,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e897fff1844435bec7956a",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "addition"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.0,
+    "consistency": 0.6666666666666666,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e897fff1844435bec79571",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "removal"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.3333333333333333,
+    "consistency": 1.0,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e897fff1844435bec79574",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "addition"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.5,
+    "consistency": 0.6666666666666666,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e897fff1844435bec795af",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "addition"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.0,
+    "consistency": 0.2857142857142857,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e897fff1844435bec795b6",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "extraction"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.75,
+    "consistency": 0.0,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e897fff1844435bec795df",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "addition"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.0,
+    "consistency": 0.6,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e897fff1844435bec795e1",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "removal"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.3333333333333333,
+    "consistency": 1.0,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e89804cb139bd822d1069c",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "removal"
+      }
+    ],
+    "has_prediction": false,
+    "instruction_following": 0.0,
+    "consistency": 0.0,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e89804cb139bd822d1069e",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "global",
+        "operation": "foreground change"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.5,
+    "consistency": 0.5,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e89804cb139bd822d106a9",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "removal"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.6,
+    "consistency": 1.0,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e89804cb139bd822d106da",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "addition"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.0,
+    "consistency": 0.6,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e89805bd490e32ff0d3c7c",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "replacement"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 1.0,
+    "consistency": 1.0,
+    "exact_match": 1
+  },
+  {
+    "sample_id": "69e89805bd490e32ff0d3c7d",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "addition"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.0,
+    "consistency": 0.5,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e89805bd490e32ff0d3cc8",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "addition"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.5,
+    "consistency": 0.6666666666666666,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e898073a050f39ac560820",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "addition"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.2,
+    "consistency": 0.7142857142857143,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e898073a050f39ac560825",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "addition"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.75,
+    "consistency": 0.0,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e898073a050f39ac560850",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "addition"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.3333333333333333,
+    "consistency": 1.0,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e898093a050f39ac56472c",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "addition"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.0,
+    "consistency": 0.3333333333333333,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e8980a6508941e55c144f8",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "removal"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.75,
+    "consistency": 0.8571428571428571,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e8980c910050e59545dcf1",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "addition"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.25,
+    "consistency": 0.0,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e8980c910050e59545dcf3",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "removal"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.5,
+    "consistency": 0.0,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e8980c910050e59545dcfe",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "addition"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.5,
+    "consistency": 1.0,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e8980c910050e59545dd0b",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "addition"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.0,
+    "consistency": 0.8333333333333334,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e8980c910050e59545dd0d",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "extraction"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.8,
+    "consistency": 0.5,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e8980c910050e59545dd0e",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "removal"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.5,
+    "consistency": 1.0,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e8980ebd490e32ff0d6850",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "global",
+        "operation": "foreground change"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.2,
+    "consistency": 0.5,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e8980ebd490e32ff0d6868",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "addition"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.0,
+    "consistency": 0.3333333333333333,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e8980ebd490e32ff0d6871",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "global",
+        "operation": "alteration"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.0,
+    "consistency": 0.6,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e898101e675a73b8e1dbed",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "replacement"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 1.0,
+    "consistency": 0.6666666666666666,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e898101e675a73b8e1dbf3",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "addition"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.0,
+    "consistency": 1.0,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e898101e675a73b8e1dc05",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "removal"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.6666666666666666,
+    "consistency": 1.0,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e898101e675a73b8e1dc33",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "extraction"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.25,
+    "consistency": 0.6666666666666666,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e898101e675a73b8e1dc48",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "global",
+        "operation": "alteration"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 1.0,
+    "consistency": 1.0,
+    "exact_match": 1
+  },
+  {
+    "sample_id": "69e898101e675a73b8e1dc4c",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "removal"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.25,
+    "consistency": 0.0,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e89812f1844435bec7d4f1",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "replacement"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.25,
+    "consistency": 0.25,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e89812f1844435bec7d50a",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "removal"
+      }
+    ],
+    "has_prediction": false,
+    "instruction_following": 0.0,
+    "consistency": 0.0,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e89812f1844435bec7d510",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "removal"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.0,
+    "consistency": 0.8571428571428571,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e89812f1844435bec7d534",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "addition"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.0,
+    "consistency": 0.8333333333333334,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e89812f1844435bec7d536",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "global",
+        "operation": "alteration"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.0,
+    "consistency": 1.0,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e89814cb139bd822d1407b",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "removal"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 1.0,
+    "consistency": 0.8,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e89814cb139bd822d14086",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "replacement"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.0,
+    "consistency": 1.0,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e89814cb139bd822d1409a",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "addition"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 1.0,
+    "consistency": 1.0,
+    "exact_match": 1
+  },
+  {
+    "sample_id": "69e89814cb139bd822d140b4",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "extraction"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.75,
+    "consistency": 0.5,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e89814cb139bd822d140c6",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "alteration"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.5,
+    "consistency": 0.4,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e89814cb139bd822d140e8",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "removal"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 1.0,
+    "consistency": 0.25,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e898163a050f39ac567535",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "global",
+        "operation": "alteration"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.5,
+    "consistency": 0.0,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e89817910050e595461402",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "addition"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.25,
+    "consistency": 0.6666666666666666,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e89817910050e59546145d",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "extraction"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.75,
+    "consistency": 0.25,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e898191e675a73b8e21686",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "removal"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 1.0,
+    "consistency": 1.0,
+    "exact_match": 1
+  },
+  {
+    "sample_id": "69e8981b3a050f39ac569442",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "global",
+        "operation": "background change"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.0,
+    "consistency": 1.0,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e8981d1b20a5f95709b3aa",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "replacement"
+      }
+    ],
+    "has_prediction": false,
+    "instruction_following": 0.0,
+    "consistency": 0.0,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e8981d1b20a5f95709b3b7",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "addition"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.0,
+    "consistency": 0.25,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e8981d1b20a5f95709b3c6",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "global",
+        "operation": "background change"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.3333333333333333,
+    "consistency": 0.6,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e8981d1b20a5f95709b3ee",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "removal"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.0,
+    "consistency": 0.6666666666666666,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e8981d1b20a5f95709b419",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "removal"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.5,
+    "consistency": 0.0,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e8981f6508941e55c185b2",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "removal"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 1.0,
+    "consistency": 0.3333333333333333,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e89820f1844435bec80822",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "global",
+        "operation": "background change"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 0.5,
+    "consistency": 0.8333333333333334,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e89820f1844435bec80835",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "removal"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 1.0,
+    "consistency": 0.2857142857142857,
+    "exact_match": 0
+  },
+  {
+    "sample_id": "69e89820f1844435bec80836",
+    "complexity": "single",
+    "modality": "sound",
+    "operations": [
+      {
+        "granularity": "local",
+        "operation": "removal"
+      }
+    ],
+    "has_prediction": true,
+    "instruction_following": 1.0,
+    "consistency": 0.42857142857142855,
+    "exact_match": 0
+  }
+]

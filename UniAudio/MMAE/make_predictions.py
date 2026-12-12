@@ -79,5 +79,6 @@ if __name__ == "__main__":
     for field in ("work", "editor", "judge_meta", "audio_out", "out"):
         parser.add_argument("--"+field.replace("_","-"), type=Path, required=True)
     parser.add_argument("--modes", nargs="+", choices=(*MODES, "reca", "t2a", "mix", "restore_reconstruction",
-                                                      "restore_both", "t2a_restore_aux"), default=MODES)
+                                                      "restore_both", "t2a_restore_aux", "t2a_restore_reason",
+                                                      "t2a_restore_reconstruction"), default=MODES)
     run(parser.parse_args())

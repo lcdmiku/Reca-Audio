@@ -224,7 +224,8 @@ if __name__ == "__main__":
     parser.add_argument("--interface-only", action="store_true")
     parser.add_argument("--preflight-report", type=Path)
     parser.add_argument("--modes", nargs="+", choices=(*MODES, "reca", "t2a", "mix", "restore_reconstruction",
-                                                      "restore_both", "t2a_restore_aux"), default=MODES)
+                                                      "restore_both", "t2a_restore_aux", "t2a_restore_reason",
+                                                      "t2a_restore_reconstruction"), default=MODES)
     opts = parser.parse_args()
     if opts.limit <= 0:
         parser.error("--limit must be positive")

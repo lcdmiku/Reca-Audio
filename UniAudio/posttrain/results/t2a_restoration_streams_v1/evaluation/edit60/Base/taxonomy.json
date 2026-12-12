@@ -1,0 +1,86 @@
+{
+  "overall": {
+    "samples": 60,
+    "instruction_following": 0.48166666666666663,
+    "consistency": 0.49523809523809526,
+    "exact_match": 0.03333333333333333
+  },
+  "by_modality": {
+    "sound": {
+      "samples": 60,
+      "instruction_following": 0.48166666666666663,
+      "consistency": 0.49523809523809526,
+      "exact_match": 0.03333333333333333
+    }
+  },
+  "by_complexity": {
+    "single": {
+      "samples": 60,
+      "instruction_following": 0.48166666666666663,
+      "consistency": 0.49523809523809526,
+      "exact_match": 0.03333333333333333
+    }
+  },
+  "by_complexity_modality": {
+    "single sound": {
+      "samples": 60,
+      "instruction_following": 0.48166666666666663,
+      "consistency": 0.49523809523809526,
+      "exact_match": 0.03333333333333333
+    }
+  },
+  "single_operations": {
+    "local": {
+      "addition": {
+        "samples": 20,
+        "instruction_following": 0.24083333333333332,
+        "consistency": 0.4588095238095238,
+        "exact_match": 0.05
+      },
+      "alteration": {
+        "samples": 1,
+        "instruction_following": 0.5,
+        "consistency": 0.6,
+        "exact_match": 0.0
+      },
+      "extraction": {
+        "samples": 5,
+        "instruction_following": 0.6599999999999999,
+        "consistency": 0.4333333333333333,
+        "exact_match": 0.0
+      },
+      "removal": {
+        "samples": 20,
+        "instruction_following": 0.7283333333333333,
+        "consistency": 0.5410714285714286,
+        "exact_match": 0.05
+      },
+      "replacement": {
+        "samples": 5,
+        "instruction_following": 0.39,
+        "consistency": 0.5566666666666666,
+        "exact_match": 0.0
+      }
+    },
+    "global": {
+      "alteration": {
+        "samples": 4,
+        "instruction_following": 0.41666666666666663,
+        "consistency": 0.6375,
+        "exact_match": 0.0
+      },
+      "background change": {
+        "samples": 3,
+        "instruction_following": 0.3333333333333333,
+        "consistency": 0.2888888888888889,
+        "exact_match": 0.0
+      },
+      "foreground change": {
+        "samples": 2,
+        "instruction_following": 0.55,
+        "consistency": 0.375,
+        "exact_match": 0.0
+      }
+    }
+  }
+}

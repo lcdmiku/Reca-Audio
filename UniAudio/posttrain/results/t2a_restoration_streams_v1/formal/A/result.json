@@ -1,0 +1,109 @@
+{
+  "protocol": {
+    "arm": "t2a",
+    "world_size": 4,
+    "effective_batch": 8,
+    "total_updates": 256,
+    "exposures": 2048,
+    "layout": "full_shard/use_orig_params/block_wrap",
+    "upstream": "dea57db2ee7cc5416dc5ef4f8ce08eb923a0a61c",
+    "base_sha256": "2f71136c7410e3958bc32abe7f82854f36f874a06f3fcd7a4a1eb84aa1801330",
+    "codec_sha256": "bbbf67435108466f7f36fd098238372148d5cb8d4e10e615a6ed83da1f1a9f45",
+    "config_sha256": "e0501123a254dddc65f3099434977478f9ec7263cc2bd8d060d6c2d8f44f56a5",
+    "manifest_sha256": "d61dc30ae8fe85cc8d9a74519b259bf06772155db6468969b81aae8fedc66428",
+    "token_files_sha256": "c436ad85669bf14c0986e174b09bd9ff437aff38b524b8d1a523e77ea5819310",
+    "trainable_counts": {
+      "audio_generation_expert": 201341952,
+      "projection": 6291456,
+      "decoder": 243288064,
+      "audio_head": 201785344
+    },
+    "lr": 2e-05,
+    "optimizer": "adamw/fp32/foreach_false",
+    "seed": 26061207,
+    "task_counts": {
+      "t2a": 2048
+    },
+    "tta_input_sha256": "412e770c2bcdaf4feea4fee3a1f697b8cd98e7d5e62afb2ed1f76bd584d5318a"
+  },
+  "successful_updates": 256,
+  "checkpoint": "/dev/shm/uniaudio_t2a_aux.3JExa002/t2a/step_0256-5d04ab49",
+  "resumed_after": 0,
+  "scope_audit": {
+    "audio_generation_expert": {
+      "grad_l2_after_clip": 0.6840559500757986,
+      "delta_l2": 3.733351553098442,
+      "nonzero_gradient_entries": 201339979,
+      "changed_entries": 201341381
+    },
+    "projection": {
+      "grad_l2_after_clip": 0.24786031246185303,
+      "delta_l2": 0.6538670063018799,
+      "nonzero_gradient_entries": 6291378,
+      "changed_entries": 6291444
+    },
+    "decoder": {
+      "grad_l2_after_clip": 0.668635044432216,
+      "delta_l2": 4.053456636107932,
+      "nonzero_gradient_entries": 243285407,
+      "changed_entries": 243287405
+    },
+    "audio_head": {
+      "grad_l2_after_clip": 0.1534901245447444,
+      "delta_l2": 7.703749444942403,
+      "nonzero_gradient_entries": 201741139,
+      "changed_entries": 201784996
+    }
+  },
+  "ranks": [
+    {
+      "rank": 0,
+      "frozen_sha256": {
+        "backbone_excluding_text_embedding": "3971eece19c8eb047f8e859c6cffdc4d632a7c4930904dd17b049d7d9e3488a7",
+        "text_embedding": "f5eb10ca563a595c23989394f9944c0e6851fc4ab550483aeba3187b3bc5f7ed",
+        "audio_embeddings": "c33fe976e0674e40a40adf8491bad49ed68cd8cc95ab5e8ebf358e07c79b870d",
+        "audio_understanding_expert": "11f3b2c1cb721d2de0d2f11adede4af3640ccfacc7a1db392d96983cac16c6ac"
+      },
+      "peak_allocated": 13560283136,
+      "peak_reserved": 24559747072,
+      "prompt_indices": []
+    },
+    {
+      "rank": 1,
+      "frozen_sha256": {
+        "backbone_excluding_text_embedding": "3971eece19c8eb047f8e859c6cffdc4d632a7c4930904dd17b049d7d9e3488a7",
+        "text_embedding": "f5eb10ca563a595c23989394f9944c0e6851fc4ab550483aeba3187b3bc5f7ed",
+        "audio_embeddings": "c33fe976e0674e40a40adf8491bad49ed68cd8cc95ab5e8ebf358e07c79b870d",
+        "audio_understanding_expert": "11f3b2c1cb721d2de0d2f11adede4af3640ccfacc7a1db392d96983cac16c6ac"
+      },
+      "peak_allocated": 13554402304,
+      "peak_reserved": 24668798976,
+      "prompt_indices": []
+    },
+    {
+      "rank": 2,
+      "frozen_sha256": {
+        "backbone_excluding_text_embedding": "3971eece19c8eb047f8e859c6cffdc4d632a7c4930904dd17b049d7d9e3488a7",
+        "text_embedding": "f5eb10ca563a595c23989394f9944c0e6851fc4ab550483aeba3187b3bc5f7ed",
+        "audio_embeddings": "c33fe976e0674e40a40adf8491bad49ed68cd8cc95ab5e8ebf358e07c79b870d",
+        "audio_understanding_expert": "11f3b2c1cb721d2de0d2f11adede4af3640ccfacc7a1db392d96983cac16c6ac"
+      },
+      "peak_allocated": 13557655552,
+      "peak_reserved": 24654118912,
+      "prompt_indices": []
+    },
+    {
+      "rank": 3,
+      "frozen_sha256": {
+        "backbone_excluding_text_embedding": "3971eece19c8eb047f8e859c6cffdc4d632a7c4930904dd17b049d7d9e3488a7",
+        "text_embedding": "f5eb10ca563a595c23989394f9944c0e6851fc4ab550483aeba3187b3bc5f7ed",
+        "audio_embeddings": "c33fe976e0674e40a40adf8491bad49ed68cd8cc95ab5e8ebf358e07c79b870d",
+        "audio_understanding_expert": "11f3b2c1cb721d2de0d2f11adede4af3640ccfacc7a1db392d96983cac16c6ac"
+      },
+      "peak_allocated": 13558487040,
+      "peak_reserved": 24800919552,
+      "prompt_indices": []
+    }
+  ],
+  "wall_seconds": 288.17708089901134
+}

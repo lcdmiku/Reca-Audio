@@ -71,6 +71,20 @@ def pack_restoration(source, target, instruction, cfg, *, supervise_reason):
     )
 
 
+def pack_stream_restoration(source, target, instruction, cfg, stream):
+    """Replace one source payload, with visibility separate from the native route."""
+    if stream not in STAGES:
+        raise ValueError("Expected the single source stream to retain")
+    omit = 1 - STAGES.index(stream)
+    substituted = tuple(torch.zeros_like(value) if i == omit else value
+                        for i, value in enumerate(source))
+    packed = pack_restoration(substituted, target, instruction, cfg, supervise_reason=True)
+    keep = torch.ones_like(packed[2], dtype=torch.bool)
+    start = len(instruction[0]) + 1 + (len(source[0]) + 2 if omit else 0)
+    keep[:, start:start + len(source[omit])] = False
+    return packed, keep
+
+
 def audio_objective(logits, labels, stages, stage_weights=None):
     """Equal weight per supervised codebook token over the full audio vocabulary."""
     if logits.ndim != 3 or logits.shape[1] != CODEBOOKS or labels.shape != logits.shape[:2]:
@@ -95,7 +109,22 @@ def audio_objective(logits, labels, stages, stage_weights=None):
     return (losses * stage_weights[stages[active] - 1, None]).sum(), stats
 
 
-def model_objective(model, packed, stage_weights=None):
+def boundary_statistics(logits, labels, stages, cfg):
+    """First-codebook teacher-forced statistics at target BOS and EOS."""
+    reason = torch.where(stages == 1)[0]
+    reconstruction = torch.where(stages == 2)[0]
+    indices = torch.stack((reason[0], reason[-1], reconstruction[0], reconstruction[-1]))
+    ids = labels.new_tensor((cfg.reason_bos, cfg.reason_eos, cfg.semantic_bos + cfg.audio_reason_card,
+                             cfg.semantic_eos + cfg.audio_reason_card))
+    if not labels[indices].eq(ids[:, None]).all():
+        raise ValueError("Target audio stage boundary changed")
+    rows = logits[indices, 0].float()
+    nll = -rows.log_softmax(dim=-1).gather(1, ids[:, None]).squeeze(1)
+    margin = rows.gather(1, ids[:, None]).squeeze(1) - rows[:, ids[-1]]
+    return torch.stack((rows.argmax(-1).eq(ids), nll, margin), dim=-1).double()
+
+
+def model_objective(model, packed, stage_weights=None, *, boundary_cfg=None):
     tokens, route, stage = packed
     loss_mask = route & (stage != 0).unsqueeze(-1)
     labels = tokens[:, 1:, :CODEBOOKS].contiguous()
@@ -103,7 +132,12 @@ def model_objective(model, packed, stage_weights=None):
     _, logits, native_labels, native_mask = model(tokens[:, :-1].contiguous(), labels, route, loss_mask)
     if not (torch.equal(native_labels, labels[selected]) and torch.equal(native_mask, loss_mask[:, 1:][selected])):
         raise ValueError("Model_stage3 selected different next-frame labels or loss mask")
-    return audio_objective(logits, native_labels, stage[:, 1:][selected], stage_weights)
+    stages = stage[:, 1:][selected]
+    loss, stats = audio_objective(logits, native_labels, stages, stage_weights)
+    if boundary_cfg is not None:
+        with torch.no_grad():
+            stats["boundaries"] = boundary_statistics(logits, native_labels, stages, boundary_cfg)
+    return loss, stats
 
 
 def save_checkpoint(path, named, optimizer, scaler, protocol, cursor, updates):

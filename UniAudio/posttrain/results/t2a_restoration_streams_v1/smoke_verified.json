@@ -1,0 +1,708 @@
+{
+  "mode": "smoke",
+  "updates": 2,
+  "arms": {
+    "reason": {
+      "checkpoint": "/dev/shm/uniaudio_reca_streams.CSlwn6kC/smoke/reason/step_0002-225f0f5f",
+      "protocol": {
+        "arm": "t2a_restore_aux",
+        "world_size": 4,
+        "effective_batch": 8,
+        "total_updates": 256,
+        "exposures": 2048,
+        "layout": "full_shard/use_orig_params/block_wrap",
+        "upstream": "dea57db2ee7cc5416dc5ef4f8ce08eb923a0a61c",
+        "base_sha256": "2f71136c7410e3958bc32abe7f82854f36f874a06f3fcd7a4a1eb84aa1801330",
+        "codec_sha256": "bbbf67435108466f7f36fd098238372148d5cb8d4e10e615a6ed83da1f1a9f45",
+        "config_sha256": "e0501123a254dddc65f3099434977478f9ec7263cc2bd8d060d6c2d8f44f56a5",
+        "manifest_sha256": "d61dc30ae8fe85cc8d9a74519b259bf06772155db6468969b81aae8fedc66428",
+        "token_files_sha256": "c436ad85669bf14c0986e174b09bd9ff437aff38b524b8d1a523e77ea5819310",
+        "trainable_counts": {
+          "audio_generation_expert": 201341952,
+          "projection": 6291456,
+          "decoder": 243288064,
+          "audio_head": 201785344
+        },
+        "lr": 2e-05,
+        "optimizer": "adamw/fp32/foreach_false",
+        "seed": 26061207,
+        "task_counts": {
+          "t2a": 2048,
+          "restore_both": 2048
+        },
+        "tta_input_sha256": "412e770c2bcdaf4feea4fee3a1f697b8cd98e7d5e62afb2ed1f76bd584d5318a",
+        "restoration_aux_weight": 0.1,
+        "source_stream": "reason",
+        "source_slots": "zero_payload_and_block_causal_keys",
+        "diagnostic_updates": [
+          1,
+          64,
+          128,
+          192,
+          256
+        ],
+        "reca_prompt_bank": {
+          "count": 8,
+          "prompt_sha256": "b354ba3e761871413e3f9997fb6ba761bd7906aeffd7b43c071039034bd7b010",
+          "token_sha256": "76cf35417666bc985a4c00579e6c9bb5c2f3fd726c2f081a95b77c3678fcca49",
+          "sampling": "reca-prompt-v1:seed:global_exposure_position"
+        },
+        "source_manifest_sha256": "626a5d22e3c6b676b21f583fea87255da5b8bbdc5d0b4da2381d43bcab46d8a1",
+        "source_tokens_sha256": "8b99f200f4ac13a8f3a446e12cdd4f9eda95c2ee7c67fab8c7bf3f12cd9e2aaa",
+        "restoration_loss": "global_token_mean_per_stage / sum_active_stages",
+        "source_lowpass": "native->16000->4000->16000->24000"
+      },
+      "isolation": {
+        "occluded_max_abs_logit_change": 0.0,
+        "visible_positive_control_max_abs_change": 12.83203125
+      },
+      "probes": [
+        {
+          "arm": "t2a_restore_aux",
+          "update": 1,
+          "exposure": 8,
+          "elapsed": 121.61928764398908,
+          "tasks": {
+            "t2a": {
+              "reason_tokens": 3376,
+              "reconstruction_tokens": 8152,
+              "reason_nll": 4.620725441882961,
+              "reconstruction_nll": 6.133751986188205,
+              "boundary": {
+                "reason_bos": {
+                  "samples": 8,
+                  "top1": 1.0,
+                  "nll": 1.4498418067887542e-05,
+                  "mean_margin_vs_reconstruction_eos": 22.96490478515625
+                },
+                "reason_eos": {
+                  "samples": 8,
+                  "top1": 0.625,
+                  "nll": 1.3265714464941993,
+                  "mean_margin_vs_reconstruction_eos": 13.765487670898438
+                },
+                "reconstruction_bos": {
+                  "samples": 8,
+                  "top1": 1.0,
+                  "nll": 7.182180109310821e-06,
+                  "mean_margin_vs_reconstruction_eos": 19.819580078125
+                },
+                "reconstruction_eos": {
+                  "samples": 8,
+                  "top1": 1.0,
+                  "nll": 0.0005099536065245047,
+                  "mean_margin_vs_reconstruction_eos": 0.0
+                }
+              }
+            },
+            "restore_both": {
+              "reason_tokens": 3376,
+              "reconstruction_tokens": 8152,
+              "reason_nll": 4.897662917584604,
+              "reconstruction_nll": 6.55686529906388,
+              "boundary": {
+                "reason_bos": {
+                  "samples": 8,
+                  "top1": 0.5,
+                  "nll": 2.5680154422298074,
+                  "mean_margin_vs_reconstruction_eos": 8.1314697265625
+                },
+                "reason_eos": {
+                  "samples": 8,
+                  "top1": 0.5,
+                  "nll": 2.686951742041856,
+                  "mean_margin_vs_reconstruction_eos": 13.0880126953125
+                },
+                "reconstruction_bos": {
+                  "samples": 8,
+                  "top1": 1.0,
+                  "nll": 0.0006815003100655304,
+                  "mean_margin_vs_reconstruction_eos": 17.318115234375
+                },
+                "reconstruction_eos": {
+                  "samples": 8,
+                  "top1": 0.5,
+                  "nll": 3.207677613296255,
+                  "mean_margin_vs_reconstruction_eos": 0.0
+                }
+              }
+            }
+          },
+          "gradient_norm_before_clip": 3.6806375980377197,
+          "scale": 128.0,
+          "lr": 2e-05,
+          "task_gradient": {
+            "overall": {
+              "tta_norm": 2.8364233564726717,
+              "restore_norm": 15.528882464598519,
+              "weighted_restore_norm": 1.552888246459852,
+              "cosine": 0.35080357756815017,
+              "weighted_norm_ratio": 0.5474811236891652
+            },
+            "by_module": {
+              "audio_generation_expert": {
+                "tta_norm": 1.9242891236550224,
+                "restore_norm": 13.075517144886245,
+                "weighted_restore_norm": 1.3075517144886246,
+                "cosine": 0.2305207762510355,
+                "weighted_norm_ratio": 0.6794985734810173
+              },
+              "projection": {
+                "tta_norm": 0.71174556016922,
+                "restore_norm": 2.5959569215774536,
+                "weighted_restore_norm": 0.25959569215774536,
+                "cosine": 0.5700238446501004,
+                "weighted_norm_ratio": 0.36473103126351164
+              },
+              "decoder": {
+                "tta_norm": 1.9143297964572008,
+                "restore_norm": 7.906500279798044,
+                "weighted_restore_norm": 0.7906500279798044,
+                "cosine": 0.5466516942949269,
+                "weighted_norm_ratio": 0.4130166230724922
+              },
+              "audio_head": {
+                "tta_norm": 0.41372516687073485,
+                "restore_norm": 0.9619267019730696,
+                "weighted_restore_norm": 0.09619267019730697,
+                "cosine": 0.8150670751242136,
+                "weighted_norm_ratio": 0.23250379213058994
+              }
+            },
+            "reconstructed_norm": 3.6806374802689
+          },
+          "masked_source_frames": 1003,
+          "clipped": true,
+          "gradient_norm_after_clip": 0.9999997283080168,
+          "module_drift": {
+            "audio_generation_expert": {
+              "grad_l2_after_clip": 0.6965394895832662,
+              "delta_l2": 0.28219864637218656,
+              "nonzero_gradient_entries": 201341375,
+              "changed_entries": 201341375
+            },
+            "projection": {
+              "grad_l2_after_clip": 0.24066048860549927,
+              "delta_l2": 0.05012786015868187,
+              "nonzero_gradient_entries": 6291436,
+              "changed_entries": 6291436
+            },
+            "decoder": {
+              "grad_l2_after_clip": 0.662425582879139,
+              "delta_l2": 0.31075423475679226,
+              "nonzero_gradient_entries": 243287483,
+              "changed_entries": 243287483
+            },
+            "audio_head": {
+              "grad_l2_after_clip": 0.13456202479437393,
+              "delta_l2": 0.25838167501871856,
+              "nonzero_gradient_entries": 201734846,
+              "changed_entries": 201734846
+            }
+          }
+        },
+        {
+          "arm": "t2a_restore_aux",
+          "update": 2,
+          "exposure": 16,
+          "elapsed": 121.27660969999852,
+          "tasks": {
+            "t2a": {
+              "reason_tokens": 3360,
+              "reconstruction_tokens": 8112,
+              "reason_nll": 4.683102525983538,
+              "reconstruction_nll": 5.6212663819804,
+              "boundary": {
+                "reason_bos": {
+                  "samples": 8,
+                  "top1": 1.0,
+                  "nll": 9.670791342841767e-06,
+                  "mean_margin_vs_reconstruction_eos": 22.51319122314453
+                },
+                "reason_eos": {
+                  "samples": 8,
+                  "top1": 0.75,
+                  "nll": 1.044320506236545,
+                  "mean_margin_vs_reconstruction_eos": 14.398895263671875
+                },
+                "reconstruction_bos": {
+                  "samples": 8,
+                  "top1": 1.0,
+                  "nll": 6.109472803217386e-07,
+                  "mean_margin_vs_reconstruction_eos": 20.43896484375
+                },
+                "reconstruction_eos": {
+                  "samples": 8,
+                  "top1": 1.0,
+                  "nll": 0.001200259430333972,
+                  "mean_margin_vs_reconstruction_eos": 0.0
+                }
+              }
+            },
+            "restore_both": {
+              "reason_tokens": 3360,
+              "reconstruction_tokens": 8112,
+              "reason_nll": 4.816254279727027,
+              "reconstruction_nll": 5.958731566660503,
+              "boundary": {
+                "reason_bos": {
+                  "samples": 8,
+                  "top1": 0.75,
+                  "nll": 1.0956021282327129,
+                  "mean_margin_vs_reconstruction_eos": 10.68994140625
+                },
+                "reason_eos": {
+                  "samples": 8,
+                  "top1": 0.375,
+                  "nll": 3.8144870882188116,
+                  "mean_margin_vs_reconstruction_eos": 12.332382202148438
+                },
+                "reconstruction_bos": {
+                  "samples": 8,
+                  "top1": 0.875,
+                  "nll": 0.1951988367619606,
+                  "mean_margin_vs_reconstruction_eos": 16.7462158203125
+                },
+                "reconstruction_eos": {
+                  "samples": 8,
+                  "top1": 0.375,
+                  "nll": 4.22313248714363,
+                  "mean_margin_vs_reconstruction_eos": 0.0
+                }
+              }
+            }
+          },
+          "gradient_norm_before_clip": 6.361283302307129,
+          "scale": 128.0,
+          "lr": 2e-05,
+          "task_gradient": {
+            "overall": {
+              "tta_norm": 5.308085671891565,
+              "restore_norm": 14.813774134056775,
+              "weighted_restore_norm": 1.4813774134056776,
+              "cosine": 0.6419503975314992,
+              "weighted_norm_ratio": 0.27907940922094815
+            },
+            "by_module": {
+              "audio_generation_expert": {
+                "tta_norm": 3.9244264509582236,
+                "restore_norm": 11.242450522136913,
+                "weighted_restore_norm": 1.1242450522136913,
+                "cosine": 0.523442811724822,
+                "weighted_norm_ratio": 0.28647372202355464
+              },
+              "projection": {
+                "tta_norm": 0.9937726855278015,
+                "restore_norm": 2.712763547897339,
+                "weighted_restore_norm": 0.2712763547897339,
+                "cosine": 0.7403487909229136,
+                "weighted_norm_ratio": 0.2729762638280369
+              },
+              "decoder": {
+                "tta_norm": 3.4052995289466255,
+                "restore_norm": 9.20087635516752,
+                "weighted_restore_norm": 0.920087635516752,
+                "cosine": 0.7983836347933632,
+                "weighted_norm_ratio": 0.27019286488474226
+              },
+              "audio_head": {
+                "tta_norm": 0.4370371824166866,
+                "restore_norm": 1.0198032076198766,
+                "weighted_restore_norm": 0.10198032076198768,
+                "cosine": 0.8376349646177205,
+                "weighted_norm_ratio": 0.23334472412179352
+              }
+            },
+            "reconstructed_norm": 6.361283023344844
+          },
+          "masked_source_frames": 998,
+          "clipped": true,
+          "gradient_norm_after_clip": 0.9999998427990398,
+          "module_drift": {
+            "audio_generation_expert": {
+              "grad_l2_after_clip": 0.725238880649534,
+              "delta_l2": 0.4323557045117703,
+              "nonzero_gradient_entries": 201341455,
+              "changed_entries": 201341835
+            },
+            "projection": {
+              "grad_l2_after_clip": 0.1899695247411728,
+              "delta_l2": 0.07691042125225067,
+              "nonzero_gradient_entries": 6291445,
+              "changed_entries": 6291456
+            },
+            "decoder": {
+              "grad_l2_after_clip": 0.6565954216543493,
+              "delta_l2": 0.4750016799669159,
+              "nonzero_gradient_entries": 243287624,
+              "changed_entries": 243287977
+            },
+            "audio_head": {
+              "grad_l2_after_clip": 0.08259664150072815,
+              "delta_l2": 0.4392021354102867,
+              "nonzero_gradient_entries": 201731446,
+              "changed_entries": 201783812
+            }
+          }
+        }
+      ],
+      "clip_count": 2,
+      "median_gradient_norm": 5.020960450172424,
+      "scale_counts": {
+        "128.0": 2
+      },
+      "resume": 1
+    },
+    "reconstruction": {
+      "checkpoint": "/dev/shm/uniaudio_reca_streams.CSlwn6kC/smoke/reconstruction/step_0002-9a93377a",
+      "protocol": {
+        "arm": "t2a_restore_aux",
+        "world_size": 4,
+        "effective_batch": 8,
+        "total_updates": 256,
+        "exposures": 2048,
+        "layout": "full_shard/use_orig_params/block_wrap",
+        "upstream": "dea57db2ee7cc5416dc5ef4f8ce08eb923a0a61c",
+        "base_sha256": "2f71136c7410e3958bc32abe7f82854f36f874a06f3fcd7a4a1eb84aa1801330",
+        "codec_sha256": "bbbf67435108466f7f36fd098238372148d5cb8d4e10e615a6ed83da1f1a9f45",
+        "config_sha256": "e0501123a254dddc65f3099434977478f9ec7263cc2bd8d060d6c2d8f44f56a5",
+        "manifest_sha256": "d61dc30ae8fe85cc8d9a74519b259bf06772155db6468969b81aae8fedc66428",
+        "token_files_sha256": "c436ad85669bf14c0986e174b09bd9ff437aff38b524b8d1a523e77ea5819310",
+        "trainable_counts": {
+          "audio_generation_expert": 201341952,
+          "projection": 6291456,
+          "decoder": 243288064,
+          "audio_head": 201785344
+        },
+        "lr": 2e-05,
+        "optimizer": "adamw/fp32/foreach_false",
+        "seed": 26061207,
+        "task_counts": {
+          "t2a": 2048,
+          "restore_both": 2048
+        },
+        "tta_input_sha256": "412e770c2bcdaf4feea4fee3a1f697b8cd98e7d5e62afb2ed1f76bd584d5318a",
+        "restoration_aux_weight": 0.1,
+        "source_stream": "reconstruction",
+        "source_slots": "zero_payload_and_block_causal_keys",
+        "diagnostic_updates": [
+          1,
+          64,
+          128,
+          192,
+          256
+        ],
+        "reca_prompt_bank": {
+          "count": 8,
+          "prompt_sha256": "b354ba3e761871413e3f9997fb6ba761bd7906aeffd7b43c071039034bd7b010",
+          "token_sha256": "76cf35417666bc985a4c00579e6c9bb5c2f3fd726c2f081a95b77c3678fcca49",
+          "sampling": "reca-prompt-v1:seed:global_exposure_position"
+        },
+        "source_manifest_sha256": "626a5d22e3c6b676b21f583fea87255da5b8bbdc5d0b4da2381d43bcab46d8a1",
+        "source_tokens_sha256": "8b99f200f4ac13a8f3a446e12cdd4f9eda95c2ee7c67fab8c7bf3f12cd9e2aaa",
+        "restoration_loss": "global_token_mean_per_stage / sum_active_stages",
+        "source_lowpass": "native->16000->4000->16000->24000"
+      },
+      "isolation": {
+        "occluded_max_abs_logit_change": 0.0,
+        "visible_positive_control_max_abs_change": 8.306640625
+      },
+      "probes": [
+        {
+          "arm": "t2a_restore_aux",
+          "update": 1,
+          "exposure": 8,
+          "elapsed": 113.76928283501184,
+          "tasks": {
+            "t2a": {
+              "reason_tokens": 3376,
+              "reconstruction_tokens": 8152,
+              "reason_nll": 4.620725441882961,
+              "reconstruction_nll": 6.133751986188205,
+              "boundary": {
+                "reason_bos": {
+                  "samples": 8,
+                  "top1": 1.0,
+                  "nll": 1.4498418067887542e-05,
+                  "mean_margin_vs_reconstruction_eos": 22.96490478515625
+                },
+                "reason_eos": {
+                  "samples": 8,
+                  "top1": 0.625,
+                  "nll": 1.3265714464941993,
+                  "mean_margin_vs_reconstruction_eos": 13.765487670898438
+                },
+                "reconstruction_bos": {
+                  "samples": 8,
+                  "top1": 1.0,
+                  "nll": 7.182180109310821e-06,
+                  "mean_margin_vs_reconstruction_eos": 19.819580078125
+                },
+                "reconstruction_eos": {
+                  "samples": 8,
+                  "top1": 1.0,
+                  "nll": 0.0005099536065245047,
+                  "mean_margin_vs_reconstruction_eos": 0.0
+                }
+              }
+            },
+            "restore_both": {
+              "reason_tokens": 3376,
+              "reconstruction_tokens": 8152,
+              "reason_nll": 5.0501113096119665,
+              "reconstruction_nll": 6.543818929595498,
+              "boundary": {
+                "reason_bos": {
+                  "samples": 8,
+                  "top1": 0.5,
+                  "nll": 2.9917978015728295,
+                  "mean_margin_vs_reconstruction_eos": 2.05126953125
+                },
+                "reason_eos": {
+                  "samples": 8,
+                  "top1": 0.375,
+                  "nll": 3.381722478196025,
+                  "mean_margin_vs_reconstruction_eos": 12.186981201171875
+                },
+                "reconstruction_bos": {
+                  "samples": 8,
+                  "top1": 1.0,
+                  "nll": 0.002914452019467717,
+                  "mean_margin_vs_reconstruction_eos": 16.22119140625
+                },
+                "reconstruction_eos": {
+                  "samples": 8,
+                  "top1": 0.625,
+                  "nll": 3.3780332322057802,
+                  "mean_margin_vs_reconstruction_eos": 0.0
+                }
+              }
+            }
+          },
+          "gradient_norm_before_clip": 3.8050005435943604,
+          "scale": 128.0,
+          "lr": 2e-05,
+          "task_gradient": {
+            "overall": {
+              "tta_norm": 2.8364233564726717,
+              "restore_norm": 18.159197847867194,
+              "weighted_restore_norm": 1.8159197847867194,
+              "cosine": 0.30434289227253,
+              "weighted_norm_ratio": 0.6402146494255945
+            },
+            "by_module": {
+              "audio_generation_expert": {
+                "tta_norm": 1.9242891236550224,
+                "restore_norm": 15.853044207811813,
+                "weighted_restore_norm": 1.5853044207811813,
+                "cosine": 0.20081827787629195,
+                "weighted_norm_ratio": 0.8238389965900921
+              },
+              "projection": {
+                "tta_norm": 0.71174556016922,
+                "restore_norm": 2.7743738889694214,
+                "weighted_restore_norm": 0.27743738889694214,
+                "cosine": 0.5247985748892096,
+                "weighted_norm_ratio": 0.3897985522115241
+              },
+              "decoder": {
+                "tta_norm": 1.9143297964572008,
+                "restore_norm": 8.35613559924746,
+                "weighted_restore_norm": 0.8356135599247461,
+                "cosine": 0.5121344181089581,
+                "weighted_norm_ratio": 0.4365044944038346
+              },
+              "audio_head": {
+                "tta_norm": 0.41372516687073485,
+                "restore_norm": 0.9567147925807579,
+                "weighted_restore_norm": 0.09567147925807579,
+                "cosine": 0.8112646300368112,
+                "weighted_norm_ratio": 0.23124404053468564
+              }
+            },
+            "reconstructed_norm": 3.8050007249928406
+          },
+          "masked_source_frames": 406,
+          "clipped": true,
+          "gradient_norm_after_clip": 0.9999997371880173,
+          "module_drift": {
+            "audio_generation_expert": {
+              "grad_l2_after_clip": 0.7169183818983607,
+              "delta_l2": 0.2821724720268228,
+              "nonzero_gradient_entries": 201341360,
+              "changed_entries": 201341360
+            },
+            "projection": {
+              "grad_l2_after_clip": 0.23371239006519318,
+              "delta_l2": 0.05012674257159233,
+              "nonzero_gradient_entries": 6291442,
+              "changed_entries": 6291442
+            },
+            "decoder": {
+              "grad_l2_after_clip": 0.6438287519288227,
+              "delta_l2": 0.3107276806454923,
+              "nonzero_gradient_entries": 243287544,
+              "changed_entries": 243287544
+            },
+            "audio_head": {
+              "grad_l2_after_clip": 0.12996419002548457,
+              "delta_l2": 0.2581702163743425,
+              "nonzero_gradient_entries": 201736490,
+              "changed_entries": 201736490
+            }
+          }
+        },
+        {
+          "arm": "t2a_restore_aux",
+          "update": 2,
+          "exposure": 16,
+          "elapsed": 115.6546868099831,
+          "tasks": {
+            "t2a": {
+              "reason_tokens": 3360,
+              "reconstruction_tokens": 8112,
+              "reason_nll": 4.680908457438151,
+              "reconstruction_nll": 5.619693613146419,
+              "boundary": {
+                "reason_bos": {
+                  "samples": 8,
+                  "top1": 1.0,
+                  "nll": 9.685692504035615e-06,
+                  "mean_margin_vs_reconstruction_eos": 22.50879669189453
+                },
+                "reason_eos": {
+                  "samples": 8,
+                  "top1": 0.75,
+                  "nll": 0.9679853139787156,
+                  "mean_margin_vs_reconstruction_eos": 14.527496337890625
+                },
+                "reconstruction_bos": {
+                  "samples": 8,
+                  "top1": 1.0,
+                  "nll": 4.172323615492246e-07,
+                  "mean_margin_vs_reconstruction_eos": 20.61328125
+                },
+                "reconstruction_eos": {
+                  "samples": 8,
+                  "top1": 1.0,
+                  "nll": 0.0011920089600607753,
+                  "mean_margin_vs_reconstruction_eos": 0.0
+                }
+              }
+            },
+            "restore_both": {
+              "reason_tokens": 3360,
+              "reconstruction_tokens": 8112,
+              "reason_nll": 4.915759168352399,
+              "reconstruction_nll": 5.902817163711939,
+              "boundary": {
+                "reason_bos": {
+                  "samples": 8,
+                  "top1": 1.0,
+                  "nll": 0.019040524020965677,
+                  "mean_margin_vs_reconstruction_eos": 11.087890625
+                },
+                "reason_eos": {
+                  "samples": 8,
+                  "top1": 0.375,
+                  "nll": 3.4798984856897732,
+                  "mean_margin_vs_reconstruction_eos": 12.62335205078125
+                },
+                "reconstruction_bos": {
+                  "samples": 8,
+                  "top1": 0.75,
+                  "nll": 0.4047237249412774,
+                  "mean_margin_vs_reconstruction_eos": 16.50994873046875
+                },
+                "reconstruction_eos": {
+                  "samples": 8,
+                  "top1": 0.375,
+                  "nll": 6.305305685747953,
+                  "mean_margin_vs_reconstruction_eos": 0.0
+                }
+              }
+            }
+          },
+          "gradient_norm_before_clip": 6.215332984924316,
+          "scale": 128.0,
+          "lr": 2e-05,
+          "task_gradient": {
+            "overall": {
+              "tta_norm": 5.236461528391102,
+              "restore_norm": 14.144279813815698,
+              "weighted_restore_norm": 1.4144279813815699,
+              "cosine": 0.6216911130793339,
+              "weighted_norm_ratio": 0.27011140513738324
+            },
+            "by_module": {
+              "audio_generation_expert": {
+                "tta_norm": 3.838657197148333,
+                "restore_norm": 10.881229416796,
+                "weighted_restore_norm": 1.0881229416796,
+                "cosine": 0.4970487134087356,
+                "weighted_norm_ratio": 0.2834644735893443
+              },
+              "projection": {
+                "tta_norm": 0.99197918176651,
+                "restore_norm": 2.560494542121887,
+                "weighted_restore_norm": 0.2560494542121887,
+                "cosine": 0.7447798958559535,
+                "weighted_norm_ratio": 0.25811978609895575
+              },
+              "decoder": {
+                "tta_norm": 3.392656667530913,
+                "restore_norm": 8.6080821149776,
+                "weighted_restore_norm": 0.8608082114977601,
+                "cosine": 0.7883800847206335,
+                "weighted_norm_ratio": 0.25372688599351667
+              },
+              "audio_head": {
+                "tta_norm": 0.43714791581484036,
+                "restore_norm": 1.0021416227930753,
+                "weighted_restore_norm": 0.10021416227930754,
+                "cosine": 0.8423185480715663,
+                "weighted_norm_ratio": 0.22924543078859044
+              }
+            },
+            "reconstructed_norm": 6.2153332815499684
+          },
+          "masked_source_frames": 404,
+          "clipped": true,
+          "gradient_norm_after_clip": 0.9999998391076002,
+          "module_drift": {
+            "audio_generation_expert": {
+              "grad_l2_after_clip": 0.7208190677115588,
+              "delta_l2": 0.43294178393606647,
+              "nonzero_gradient_entries": 201341481,
+              "changed_entries": 201341846
+            },
+            "projection": {
+              "grad_l2_after_clip": 0.19225972890853882,
+              "delta_l2": 0.07671930640935898,
+              "nonzero_gradient_entries": 6291451,
+              "changed_entries": 6291455
+            },
+            "decoder": {
+              "grad_l2_after_clip": 0.6605592664108405,
+              "delta_l2": 0.47366114601889464,
+              "nonzero_gradient_entries": 243287635,
+              "changed_entries": 243287973
+            },
+            "audio_head": {
+              "grad_l2_after_clip": 0.08436385756922993,
+              "delta_l2": 0.43894430188024813,
+              "nonzero_gradient_entries": 201731819,
+              "changed_entries": 201783617
+            }
+          }
+        }
+      ],
+      "clip_count": 2,
+      "median_gradient_norm": 5.010166764259338,
+      "scale_counts": {
+        "128.0": 2
+      },
+      "resume": 1
+    }
+  }
+}

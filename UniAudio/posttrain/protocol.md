@@ -287,3 +287,32 @@ B 成功生成了 A 的失败样本 `69e897fc1e675a73b8e1a41c`。B 在另一条 
 - **整体编辑成功仍缺乏充分证据。** B 的 EMR 由 1/60 升到 3/60。新增两条均为 Remove，一条属于两组共同出音，另一条为 A 没有出音。整体 EMR 配对差 +3.33［0.00, +8.33］。分项为 20 条的小样本诊断，区间未作多重比较校正。
 
 本轮以相同 T2A 曝光下的 A/B 权重检验音频条件下的编辑迁移。它在新样本上确认恢复辅助监督能提高源内容保留，同时留下了纯文本 T2A 收益和编辑指令执行两个待验证问题。最有判别力的后续检查是对已生成的 Remove 案例做配对试听，分别评价目标声残留和非目标声损伤。 [完整指标与逐样本差值](results/t2a_restoration_aux_edit_extension_v1/edit_extension_results.json) · [分母敏感性与试听候选](results/t2a_restoration_aux_edit_extension_v1/paired_sensitivity.json)
+
+### 恢复源流消融
+
+复用 A（原生 T2A）和 B（T2A + 双流恢复辅助）的终点。C 的恢复条件只保留低通 Reasoning Token 内容，D 只保留低通 Reconstruction Token 内容。两臂都使用 B 的八种恢复指令、原始双流目标和 `0.1 × (L_R + L_S)`。槽位、两段源 BOS/EOS、RoPE 位置、模态路由与监督边界沿用 B；被消融段的有效载荷替换为合法零号 Codec 占位，并从理解专家、共享主干及生成专家的因果注意力键中屏蔽。源段长度仍可见。实际比较的是两个 Codec 流的贡献，每个流都可能携带语义与声学信息。
+
+C、D 使用相同原始 ep3、四张 V100、2,048 条有序 AudioCaps、有效 batch 8、256 更新、FP16 和 AdamW `2e-5`，裁剪阈值为 1。仅更新 Audio Generation Expert、Projection、Decoder 和 Audio Head。复用 A/B 的原生 T2A 批次哈希并核对每步目标 Token 计数。Smoke 先跑一步，重新加载已提交的模型、AdamW、GradScaler 和 RNG 后跑第二步，再核对冻结参数和 checkpoint SHA256。两臂都通过后才从原始 ep3 开始正式训练。正式诊断点是 1、64、128、192、256 次更新，记录拆分后的任务梯度、余弦、加权恢复梯度范数、模块参数漂移、裁剪、两段 NLL 和目标段首码本 BOS/EOS 预测。历史 A/B 的逐阶段 NLL、整体梯度与终点保持原有口径。
+
+评测沿用 100 条 AudioCaps 开发集和两套独立 MMAE 样本（20 + 60），并复用 A/B 已验证结果。独立恢复采用此前冻结的 20 条低通音源。Base 与四个训练组分别评联合源流、只见 R′、只见 S′，记录两阶段 teacher-forced NLL、自由生成覆盖率和原始波形对齐后的 Log Spectral Distance（LSD）。MMAE 同时报官方失败计零和共同出音口径，按源音频作 Bootstrap，列出 Remove 中 CR 上升而 IFR 下降的试听案例。T2A 的 FD 是集合级估计，配对区间用于可逐样本计算的 CLAP 与 KL。
+
+所有训练组同时与原始、未经 post-training 的 `llm_ep3`（Base）做同清单、同协议逐样本配对。A 是原生 T2A 后训练控制，用来估计加入恢复监督的额外变化，Base 用来估计相对原始模型的变化。两种参照同时保留。可复用通过清单、seed、生成前缀及评分配置核验的历史 Base 结果。 [Base 补评入口](run_restoration_base.sh) · [已核验的同集对照](results/t2a_restoration_streams_v1/evaluation/base_comparison.md)
+
+服务器训练和评测目录分别为 `~/Reca-Audio/UniAudio/posttrain/t2a_restoration_streams_v1` 和 `~/Reca-Audio/UniAudio/posttrain/t2a_restoration_streams_eval_v1`。 [训练入口](run_restoration_streams.sh) · [评测入口](run_restoration_streams_evaluation.sh) · [独立恢复实现](evaluate_restoration_streams.py)
+
+两组均通过两步 Smoke 和从第 1 步恢复测试。首步原生 T2A 的 3,376 个 Reasoning 与 8,152 个 Reconstruction Token，以及对应 NLL，和 A/B 一致。扰动被遮蔽槽位时两组的目标 logits 最大变化均为 0；开放遮蔽时 C 和 D 分别变化 12.832 和 8.307。首步加权恢复梯度与 T2A 梯度的范数比分别是 0.547 和 0.640，余弦分别是 +0.351 和 +0.304。两组均保持 GradScaler 128。独立恢复入口已在一个冻结样本上验证三种源条件可通过训练前缀对齐、Teacher Forcing 和原生 KV 自由生成。正式结果单独归档。 [训练 Smoke](results/t2a_restoration_streams_v1/smoke_verified.json) · [独立恢复 Smoke](results/t2a_restoration_streams_v1/heldout_smoke_verified.json)
+
+C 和 D 均完成 256 次更新、2,048 次原生 T2A 曝光和 2,048 次恢复曝光。与 A/B 的原生 T2A 批次、逐更新目标 Token 分母和冻结参数摘要匹配。每组终点的 4 个分片均已校验 SHA256。四组训练全程 GradScaler 为 128，均触发 256 次梯度裁剪。C、D 单卡训练 allocated 峰值均约 14.06 GiB。 [终点核验](results/t2a_restoration_streams_v1/formal/verified.json) · [训练轨迹](results/t2a_restoration_streams_v1/formal/training_diagnostics.json)
+
+| 组别 | T2A R / S NLL | 恢复 R / S NLL | 裁剪前梯度范数中位数 |
+| --- | ---: | ---: | ---: |
+| A · 原生 T2A | 4.780 / 5.916 | — | 3.166 |
+| B · R′ + S′ | 4.786 / 5.913 | 4.638 / 5.747 | 3.721 |
+| C · R′ | 4.786 / 5.913 | 4.646 / 6.015 | 3.705 |
+| D · S′ | 4.787 / 5.912 | 4.857 / 5.602 | 3.709 |
+
+NLL 为最后 32 次更新按各段监督 Token 数加权的训练值。C 的目标 Reasoning NLL 接近 B，目标 Reconstruction NLL 上升。D 的目标 Reasoning NLL 上升，目标 Reconstruction NLL 下降。各组分别在自己的恢复条件下测量，这一读数支持在独立音频上进一步查看两条源流各自帮助预测的目标段。C/D 从首步到终点的梯度探针中，T2A 与恢复余弦分别由 +0.351/+0.304 变为 +0.757/+0.736，加权恢复梯度与 T2A 梯度的范数比从 0.547/0.640 降至 0.242/0.245。两个终点音频头的每参数漂移 RMS 约为 `5.5e-4`，其余三个生成模块约为 `2.6e-4` 至 `2.8e-4`。这些是固定曝光窗口的训练诊断。迁移与过度复制需要用独立恢复、T2A 生成和 MMAE 分项验证。
+
+首次评测在 360 条 C/D 自回归记录写完后，因加载旧版 Teacher Forcing 模块而中止。恢复时绑定与历史 A/B 字节一致的评测模块，核对两个清单、终点导出摘要及各分片音频 Token 的覆盖，再复用原生成记录并补齐 Teacher Forcing。首次日志留存于服务器 `first_attempt/`。 [恢复评测源码哈希](results/t2a_restoration_streams_v1/evaluation_recovery_source.sha256)
+
+五组同协议评测已完成。MMAE 60 条中，B 的 CR 相对原始 Base 提高 17.47 [+7.60, +27.38] 个百分点，整体 IFR、EMR 区间均包含零。独立恢复中，B、C、D 相对 Base 的双流输入 LSD 均降低。四个训练组在 AudioCaps 开发集上的 CLAP 点估计均低于 Base，配对区间均包含零。 [五组评测总表](results/t2a_restoration_streams_v1/evaluation/base_comparison.md)
